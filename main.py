@@ -2,6 +2,7 @@ import os
 
 import pandas as pd
 
+from io_handler import IOHandler, StandardIOHandler
 from ner import NER
 from retriever import Retriever, RetrieverDisease, RetrieverSymptomInput
 from utils import load_doc_df, load_entities_dict
@@ -72,31 +73,6 @@ class DiseasePrediction(Response):
 
     def handle(self):
         self.io_handler.tell_diseases([d.name for d in self.diseases])
-
-class IOHandler:
-    def ask_complaint(self) -> str:
-        raise NotImplementedError
-
-    def ask_symptom_occurence(self, symptom_name: str) -> bool:
-        raise NotImplementedError
-
-    def tell_diseases(self, diseases: list[str]) -> None:
-        raise NotImplementedError
-
-class StandardIOHandler(IOHandler):
-    def ask_complaint(self) -> str:
-        return input("Masukkan komplain: ")
-
-    def ask_symptom_occurence(self, asked_symptom: str) -> bool:
-        occured_input = ""
-        while occured_input != "y" and occured_input != "t":
-            occured_input = input(f"{asked_symptom}? (y/t) ")
-        return occured_input == "y"
-
-    def tell_diseases(self, diseases: list[str]) -> None:
-        print(f"Prediksi: ({len(diseases)})")
-        for d in diseases:
-            print(f"- {d}")
 
 class App:
     def __init__(
