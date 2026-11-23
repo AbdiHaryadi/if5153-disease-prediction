@@ -19,25 +19,31 @@ class RetrieverDisease:
         return self.symptoms
 
 class Retriever:
-    def __init__(self, doc_df: pd.DataFrame, entities: dict):
+    def __init__(self, doc_df: pd.DataFrame, entities: dict, use_bm25: bool = False):
         # Used process: Fusion
         # Use the best result from Nihal
-        self.process = FusionRetrieveProcess(
-            processes=[
-                BM25RetrieveProcess(doc_df),
-                EmbeddingBasedRetrieveProcess(
-                    doc_df,
-                    config=EmbeddingModelConfig(
-                        name="intfloat/multilingual-e5-base",
-                        translate=False,
-                        q_prefix="query: ",
-                        d_prefix="passage: "
-                    )
-                ),
-                EntityBasedRetrieveProcess(doc_df, entities)
-            ],
-            weights=[0.3, 0.4, 0.3]
+        embed_process = EmbeddingBasedRetrieveProcess(
+            doc_df,
+            config=EmbeddingModelConfig(
+                name="intfloat/multilingual-e5-base",
+                translate=False,
+                q_prefix="query: ",
+                d_prefix="passage: "
+            )
         )
+        entity_process = EntityBasedRetrieveProcess(doc_df, entities)
+        
+        if use_bm25:
+            bm25_process = BM25RetrieveProcess(doc_df)
+            self.process = FusionRetrieveProcess(
+                processes=[bm25_process, embed_process, entity_process],
+                weights=[0.3, 0.4, 0.3]
+            )
+        else:
+            self.process = FusionRetrieveProcess(
+                processes=[embed_process, entity_process],
+                weights=[0.7, 0.3]
+            )
 
         self.doc_df = doc_df
         self.entities = entities
