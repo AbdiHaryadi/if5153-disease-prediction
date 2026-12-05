@@ -46,6 +46,47 @@ class Session:
 
         return DiseasePrediction(retriever_diseases, self.io_handler)
 
+class CustomSession(Session):
+    def __init__(
+            self,
+            retriever: Retriever,
+            symptom_presences: dict[str, bool | None],
+            io_handler: IOHandler,
+            no_streak_for_reset: int = 3,
+    ):
+        super().__init__(retriever, symptom_presences, io_handler)
+        self.no_streak_for_reset = no_streak_for_reset
+        self.current_no_streak = 0
+        self.processed_no_symptoms: list[str] = []
+
+    def make_response(self):
+        self.update_no_streak()
+        if self.current_no_streak == self.no_streak_for_reset:
+            self.remove_unasked_symptoms()
+        return super().make_response()
+
+    def remove_unasked_symptoms(self):
+        new_symptom_presences: dict[str, bool | None] = {
+            s: presence
+            for s, presence in self.symptom_presences.items()
+            if presence is not None
+        }
+        self.symptom_presences = new_symptom_presences
+
+    def update_no_streak(self):
+        answered_no = False
+        for s, presence in self.symptom_presences.items():
+            if presence is False and s not in self.processed_no_symptoms:
+                answered_no = True
+                self.processed_no_symptoms.append(s)
+                break
+
+        if answered_no:
+            self.current_no_streak += 1
+        else:
+            self.current_no_streak = 0
+
+
 class AskSymptomOccurence(Response):
     def __init__(
             self,
@@ -125,3 +166,23 @@ class App:
         response = self.tell(complaint)
         while response is not None:
             response = response.handle()
+
+class CustomApp(App):
+    def __init__(
+            self,
+            doc_df: pd.DataFrame,
+            entities: dict,
+            use_ner: bool = True,
+            io_handler: IOHandler | None = None,
+            no_streak_for_reset: int = 3,
+    ):
+        super().__init__(doc_df, entities, use_ner, io_handler)
+        self.no_streak_for_reset = no_streak_for_reset
+
+    def make_session(self, symptom_presences: dict[str, bool | None]):
+        return CustomSession(
+            self.retriever,
+            symptom_presences,
+            self.io_handler,
+            self.no_streak_for_reset,
+        )
