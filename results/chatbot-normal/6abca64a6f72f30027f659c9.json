@@ -1,0 +1,190 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 31 tahun. Saya ingin bertanya tentang sakit kepala yang terasa hampir setiap bangun tidur. Rasanya seperti kepala berat dan berdenyut ringan, kadang disertai hidung tersumbat. Saya belum tahu apakah ini karena sinus, kualitas tidur yang buruk, atau tekanan darah. Apakah keluhan seperti ini perlu dicek ke dokter?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.672727823257446,
+        "llm_duration": 0.4896090030670166
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada lapisan sinus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.16234827041626,
+        "llm_duration": 0.17325687408447266
+      }
+    ],
+    [
+      {
+        "symptom": "pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.335612297058105,
+        "llm_duration": 0.10941958427429199
+      }
+    ],
+    [
+      {
+        "symptom": "hidung tersumbat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.445037126541138,
+        "llm_duration": 0.10145878791809082
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di area wajah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.546500444412231,
+        "llm_duration": 0.18015646934509277
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.726661682128906,
+        "llm_duration": 0.11131787300109863
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.837984323501587,
+        "llm_duration": 0.18645191192626953
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada sinus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.024442434310913,
+        "llm_duration": 0.20067954063415527
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada sinusitis parah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.225127220153809,
+        "llm_duration": 0.24290108680725098
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan atau iritasi pada lapisan lendir hidung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.468032598495483,
+        "llm_duration": 0.17703843116760254
+      }
+    ],
+    [
+      {
+        "symptom": "bersin-bersin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.64507794380188,
+        "llm_duration": 0.19479846954345703
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.839881658554077,
+        "llm_duration": 0.1219630241394043
+      }
+    ],
+    [
+      {
+        "symptom": "batuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.961849689483643,
+        "llm_duration": 0.20988726615905762
+      }
+    ],
+    [
+      {
+        "symptom": "flu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.171742916107178,
+        "llm_duration": 0.10503363609313965
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.276787042617798,
+        "llm_duration": 0.175933837890625
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.452725887298584,
+        "llm_duration": 0.19639039039611816
+      }
+    ]
+  ],
+  "steps": 17,
+  "diseases": [
+    "Flu",
+    "Sinusitis",
+    "Rhinitis"
+  ],
+  "duration": 22.13928508758545
+}

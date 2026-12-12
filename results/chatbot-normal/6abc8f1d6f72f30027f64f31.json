@@ -1,0 +1,465 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat siang, Dok, saya pria umur 36 tahun, izin bertanya. Saya dijadwalkan kolonoskopi karena dicurigai ada polip usus, dan saya ingin tahu jenis bius yang biasanya digunakan. Apakah saat kolonoskopi pasien dibius total, sedasi ringan, atau hanya diberi obat penenang saja? Saya agak cemas karena takut terasa sakit saat alat dimasukkan atau saat polip diambil.\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "benjolan kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.04947113990784,
+        "llm_duration": 4.357299327850342
+      }
+    ],
+    [
+      {
+        "symptom": "sel di dalam usus menjadi abnormal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.4067804813385,
+        "llm_duration": 2.1839776039123535
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan frekuensi buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.590763330459595,
+        "llm_duration": 1.598909616470337
+      }
+    ],
+    [
+      {
+        "symptom": "frekuensi buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.189682483673096,
+        "llm_duration": 1.5674402713775635
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan warna feses",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.757128953933716,
+        "llm_duration": 1.5604968070983887
+      }
+    ],
+    [
+      {
+        "symptom": "feses berubah warna",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.31763172149658,
+        "llm_duration": 1.5410614013671875
+      }
+    ],
+    [
+      {
+        "symptom": "bergaris",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.85869812965393,
+        "llm_duration": 1.583216667175293
+      }
+    ],
+    [
+      {
+        "symptom": "kram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.44192051887512,
+        "llm_duration": 1.549438714981079
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.99136567115784,
+        "llm_duration": 1.531738519668579
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.523108959198,
+        "llm_duration": 1.5925824642181396
+      }
+    ],
+    [
+      {
+        "symptom": "polip usus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.1156976222992,
+        "llm_duration": 1.587662696838379
+      }
+    ],
+    [
+      {
+        "symptom": "zat besi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.70336532592773,
+        "llm_duration": 1.613281011581421
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.31665110588074,
+        "llm_duration": 1.5572946071624756
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan pada frekuensi buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.87395215034485,
+        "llm_duration": 1.5430505275726318
+      }
+    ],
+    [
+      {
+        "symptom": "darah di tinja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.41700983047485,
+        "llm_duration": 1.6068711280822754
+      }
+    ],
+    [
+      {
+        "symptom": "sulit buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.02388954162598,
+        "llm_duration": 1.5514600276947021
+      }
+    ],
+    [
+      {
+        "symptom": "sembelit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.57535743713379,
+        "llm_duration": 1.5778393745422363
+      }
+    ],
+    [
+      {
+        "symptom": "konstipasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.15320587158203,
+        "llm_duration": 1.5453534126281738
+      }
+    ],
+    [
+      {
+        "symptom": "darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.698566198349,
+        "llm_duration": 1.5158722400665283
+      }
+    ],
+    [
+      {
+        "symptom": "buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.21444511413574,
+        "llm_duration": 1.566525936126709
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.78097820281982,
+        "llm_duration": 1.5678691864013672
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.34885334968567,
+        "llm_duration": 1.5238983631134033
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.87275719642639,
+        "llm_duration": 1.524233341217041
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.39699625968933,
+        "llm_duration": 1.5943293571472168
+      }
+    ],
+    [
+      {
+        "symptom": "kelumpuhan permanen",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.99133610725403,
+        "llm_duration": 1.5792322158813477
+      }
+    ],
+    [
+      {
+        "symptom": "sulit bernapas dan menelan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.57057428359985,
+        "llm_duration": 1.5243494510650635
+      }
+    ],
+    [
+      {
+        "symptom": "otot dan sendi makin lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.09493041038513,
+        "llm_duration": 1.5644333362579346
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.4816677570343,
+        "llm_duration": 1.554927110671997
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.03660106658936,
+        "llm_duration": 1.5517685413360596
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.58838200569153,
+        "llm_duration": 1.588754653930664
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.1771445274353,
+        "llm_duration": 1.5708959102630615
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.74804782867432,
+        "llm_duration": 1.5535609722137451
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.30161476135254,
+        "llm_duration": 1.5197043418884277
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.8213255405426,
+        "llm_duration": 1.5641834735870361
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.38551640510559,
+        "llm_duration": 1.5607318878173828
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 109.94625449180603,
+        "llm_duration": 1.5334587097167969
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 111.4797191619873,
+        "llm_duration": 1.5765516757965088
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.05627679824829,
+        "llm_duration": 1.547555923461914
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.60383892059326,
+        "llm_duration": 1.577451229095459
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 116.1812961101532,
+        "llm_duration": 1.5435097217559814
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 117.72481489181519,
+        "llm_duration": 1.5638890266418457
+      }
+    ]
+  ],
+  "steps": 42,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 124.07108640670776
+}

@@ -1,0 +1,234 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, Dokter, mau tanya seputar komedo. Komedo di area T-zone saya cukup banyak, Dok, terutama di hidung, dahi, dan dagu. Kulit saya cenderung berminyak, jadi komedo cepat muncul lagi meski sudah rutin cuci muka. Saya ingin tahu cara mengurangi komedo di area T-zone yang aman, apakah perlu pakai skincare tertentu atau sebaiknya facial di klinik?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "benjolan kecil di pori-pori kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.70618939399719,
+        "llm_duration": 2.3738081455230713
+      }
+    ],
+    [
+      {
+        "symptom": "jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.0800051689148,
+        "llm_duration": 2.2913002967834473
+      }
+    ],
+    [
+      {
+        "symptom": "komedo",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.3713173866272,
+        "llm_duration": 2.4844441413879395
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik di wajah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.855783700943,
+        "llm_duration": 2.210721254348755
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.06651163101196,
+        "llm_duration": 3.437441349029541
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.50396275520325,
+        "llm_duration": 2.2213752269744873
+      }
+    ],
+    [
+      {
+        "symptom": "bisul",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.72534537315369,
+        "llm_duration": 3.0027196407318115
+      }
+    ],
+    [
+      {
+        "symptom": "kulit meradang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.72807836532593,
+        "llm_duration": 2.0989601612091064
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.82704854011536,
+        "llm_duration": 3.349837064743042
+      }
+    ],
+    [
+      {
+        "symptom": "pori-pori yang terbuka",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.17689251899719,
+        "llm_duration": 2.174231767654419
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik kecil berwarna hitam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.35113191604614,
+        "llm_duration": 2.3083043098449707
+      }
+    ],
+    [
+      {
+        "symptom": "kulit tampak bertekstur dan tidak halus",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.65944528579712,
+        "llm_duration": 2.147125720977783
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik hitam di hidung, dagu, dada, dan punggung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.80657839775085,
+        "llm_duration": 3.4645023345947266
+      }
+    ],
+    [
+      {
+        "symptom": "pori-pori terlihat besar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 112.27108812332153,
+        "llm_duration": 2.112243890762329
+      }
+    ],
+    [
+      {
+        "symptom": "tekstur kulit terasa kasar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.3833396434784,
+        "llm_duration": 2.1145596504211426
+      }
+    ],
+    [
+      {
+        "symptom": "kulit yang kelihatan mengilap",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 116.49790692329407,
+        "llm_duration": 2.1060712337493896
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan pada kulit di sekitar komedo hitam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 118.60398650169373,
+        "llm_duration": 3.3756251335144043
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada pori-pori",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 121.9796199798584,
+        "llm_duration": 2.0898213386535645
+      }
+    ],
+    [
+      {
+        "symptom": "bintik komedo",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.06945657730103,
+        "llm_duration": 2.0946006774902344
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.16406416893005,
+        "llm_duration": 2.1039040088653564
+      }
+    ]
+  ],
+  "steps": 21,
+  "diseases": [
+    "Komedo",
+    "Jerawat",
+    "Komedo Hitam"
+  ],
+  "duration": 204.15182828903198
+}

@@ -1,0 +1,388 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 36 tahun. Saya baru tahu kalau pasangan saya pernah didiagnosis chlamydia, sementara kami sempat berhubungan tanpa kondom beberapa minggu lalu. Saya belum merasakan keluhan yang jelas, hanya kadang agak tidak nyaman saat buang air kecil. Apakah chlamydia bisa tidak bergejala, dan kapan sebaiknya saya melakukan tes?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "benjolan merah berukuran kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.606454849243164,
+        "llm_duration": 3.799170732498169
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di area kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.40562963485718,
+        "llm_duration": 3.4580347537994385
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan warna kulit di area selangkangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.86366868019104,
+        "llm_duration": 3.562335729598999
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.42600870132446,
+        "llm_duration": 3.413332462310791
+      }
+    ],
+    [
+      {
+        "symptom": "pembentukan jaringan parut permanen di kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.839345932006836,
+        "llm_duration": 3.5634148120880127
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan permanen di alat kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.40276527404785,
+        "llm_duration": 3.552374839782715
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.95514464378357,
+        "llm_duration": 3.3620615005493164
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.31721091270447,
+        "llm_duration": 3.4109137058258057
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dalam jangka panjang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.72813010215759,
+        "llm_duration": 3.3678197860717773
+      }
+    ],
+    [
+      {
+        "symptom": "kronis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.09595489501953,
+        "llm_duration": 3.3856091499328613
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.48156881332397,
+        "llm_duration": 3.3512513637542725
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.83282494544983,
+        "llm_duration": 3.3884198665618896
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.22124981880188,
+        "llm_duration": 3.3466432094573975
+      }
+    ],
+    [
+      {
+        "symptom": "penis gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.56789827346802,
+        "llm_duration": 3.3529813289642334
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.92088389396667,
+        "llm_duration": 3.395486831665039
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.31637573242188,
+        "llm_duration": 3.345024347305298
+      }
+    ],
+    [
+      {
+        "symptom": "kutil kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.66140532493591,
+        "llm_duration": 3.352375030517578
+      }
+    ],
+    [
+      {
+        "symptom": "penis lecet",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.01378631591797,
+        "llm_duration": 3.361604928970337
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.37539863586426,
+        "llm_duration": 3.428928852081299
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.80433368682861,
+        "llm_duration": 3.830040454864502
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.71887016296387,
+        "llm_duration": 3.6689577102661133
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.38783431053162,
+        "llm_duration": 3.654928207397461
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 138.04276871681213,
+        "llm_duration": 3.931551456451416
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 141.97432661056519,
+        "llm_duration": 3.5512866973876953
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 145.52561902999878,
+        "llm_duration": 3.4819254875183105
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 149.007550239563,
+        "llm_duration": 3.5345852375030518
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 152.54214119911194,
+        "llm_duration": 3.5855064392089844
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 156.12765431404114,
+        "llm_duration": 3.6518630981445312
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 159.77952313423157,
+        "llm_duration": 3.8346946239471436
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 163.61422491073608,
+        "llm_duration": 3.827899694442749
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 167.44212985038757,
+        "llm_duration": 3.8051328659057617
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 171.24727416038513,
+        "llm_duration": 3.7396981716156006
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 174.98697996139526,
+        "llm_duration": 3.831496238708496
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 178.81848168373108,
+        "llm_duration": 3.7327468395233154
+      }
+    ]
+  ],
+  "steps": 35,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 207.68789219856262
+}

@@ -1,0 +1,399 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, Dokter, saya wanita usia 31 tahun. Saya mau tanya, apakah peeling glycolic acid 30% bisa membantu memudarkan bekas jerawat kehitaman? Saya punya noda hitam bekas jerawat di pipi sejak beberapa bulan lalu, dan warna kulit jadi terlihat tidak rata. Saya tertarik mencoba chemical peeling, tapi khawatir kulit malah iritasi atau bekasnya makin gelap. Apakah konsentrasi 30% aman untuk pemula?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "penumpukan lemak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.66514229774475,
+        "llm_duration": 2.358266830444336
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan dengan beragam ukuran pada kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.02341389656067,
+        "llm_duration": 1.9736671447753906
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.99708580970764,
+        "llm_duration": 2.006706953048706
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan datar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.00380277633667,
+        "llm_duration": 2.1627559661865234
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan padat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.16656303405762,
+        "llm_duration": 2.04947566986084
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan kecil berwarna kuning kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.21604347229004,
+        "llm_duration": 2.059453010559082
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.27550148963928,
+        "llm_duration": 2.0249624252319336
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan tipis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.30046844482422,
+        "llm_duration": 2.0427143573760986
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada pori-pori",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.34318733215332,
+        "llm_duration": 2.10972261428833
+      }
+    ],
+    [
+      {
+        "symptom": "jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.45292115211487,
+        "llm_duration": 1.1256213188171387
+      }
+    ],
+    [
+      {
+        "symptom": "bintik komedo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.57854771614075,
+        "llm_duration": 2.0901148319244385
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan kecil di pori-pori kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.66866755485535,
+        "llm_duration": 2.1139755249023438
+      }
+    ],
+    [
+      {
+        "symptom": "komedo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.78265333175659,
+        "llm_duration": 2.043755054473877
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik di wajah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.82641410827637,
+        "llm_duration": 2.0885026454925537
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.91492414474487,
+        "llm_duration": 2.0150721073150635
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.93000197410583,
+        "llm_duration": 2.0403828620910645
+      }
+    ],
+    [
+      {
+        "symptom": "bisul",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.97039604187012,
+        "llm_duration": 2.0179171562194824
+      }
+    ],
+    [
+      {
+        "symptom": "kulit meradang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.98831868171692,
+        "llm_duration": 2.058375358581543
+      }
+    ],
+    [
+      {
+        "symptom": "pori-pori yang terbuka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.04670095443726,
+        "llm_duration": 2.0319883823394775
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 132.0257384777069,
+        "llm_duration": 2.288714647293091
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.3144588470459,
+        "llm_duration": 2.1551826000213623
+      }
+    ],
+    [
+      {
+        "symptom": "kista",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 136.46964740753174,
+        "llm_duration": 2.060314416885376
+      }
+    ],
+    [
+      {
+        "symptom": "bentol",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 138.52996826171875,
+        "llm_duration": 2.1033573150634766
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan pada area kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 140.63333082199097,
+        "llm_duration": 2.1263580322265625
+      }
+    ],
+    [
+      {
+        "symptom": "sekitarnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.759699344635,
+        "llm_duration": 1.1596555709838867
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.91936492919922,
+        "llm_duration": 2.0312068462371826
+      }
+    ],
+    [
+      {
+        "symptom": "disentuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 145.95058631896973,
+        "llm_duration": 2.0602400302886963
+      }
+    ],
+    [
+      {
+        "symptom": "kulit kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 148.01083254814148,
+        "llm_duration": 2.0361075401306152
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik menyerupai jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 150.04694628715515,
+        "llm_duration": 1.0956940650939941
+      }
+    ],
+    [
+      {
+        "symptom": "kulit wajah menebal dan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 151.14264631271362,
+        "llm_duration": 2.1030421257019043
+      }
+    ],
+    [
+      {
+        "symptom": "pembuluh darah di wajah membengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 153.24569463729858,
+        "llm_duration": 2.0400333404541016
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan dan kemerahan permanen",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 155.28573441505432,
+        "llm_duration": 2.098205327987671
+      }
+    ],
+    [
+      {
+        "symptom": "kulit wajah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 157.3839464187622,
+        "llm_duration": 1.0993130207061768
+      }
+    ],
+    [
+      {
+        "symptom": "merasa rendah diri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 158.48326563835144,
+        "llm_duration": 2.048973321914673
+      }
+    ],
+    [
+      {
+        "symptom": "mengisolasi diri dari lingkungan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 160.53224754333496,
+        "llm_duration": 2.0193262100219727
+      }
+    ]
+  ],
+  "steps": 36,
+  "diseases": [
+    "Rosacea",
+    "Jerawat",
+    "Jerawat Batu"
+  ],
+  "duration": 209.47327303886414
+}

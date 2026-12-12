@@ -1,0 +1,234 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003ePemulihan pasca operasi bypass jantung biasanya membutuhkan waktu berapa lama ya, Dok? Ayah saya usia 62 tahun baru 2 minggu pulang dari rumah sakit setelah operasi bypass. Beliau masih mudah lelah saat berjalan pelan dan kadang dada terasa tidak nyaman di bekas luka operasi. Apakah ini masih wajar dalam masa pemulihan, dan aktivitas apa yang aman dilakukan di rumah?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "jantung melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 3.7456212043762207,
+        "llm_duration": 0.8420774936676025
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 4.587703466415405,
+        "llm_duration": 1.5570712089538574
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dada",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 6.144779205322266,
+        "llm_duration": 0.7934041023254395
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 6.9381890296936035,
+        "llm_duration": 0.7664361000061035
+      }
+    ],
+    [
+      {
+        "symptom": "jantung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.704630374908447,
+        "llm_duration": 0.7761077880859375
+      }
+    ],
+    [
+      {
+        "symptom": "berdenyut terlalu kuat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.480743885040283,
+        "llm_duration": 1.5474324226379395
+      }
+    ],
+    [
+      {
+        "symptom": "terlalu cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.028181314468384,
+        "llm_duration": 1.5486259460449219
+      }
+    ],
+    [
+      {
+        "symptom": "tidak beraturan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.576813220977783,
+        "llm_duration": 0.80344557762146
+      }
+    ],
+    [
+      {
+        "symptom": "gelisah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.380264282226562,
+        "llm_duration": 1.5614583492279053
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdebar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.941729068756104,
+        "llm_duration": 0.7834000587463379
+      }
+    ],
+    [
+      {
+        "symptom": "serangan panik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.72513461112976,
+        "llm_duration": 1.5500433444976807
+      }
+    ],
+    [
+      {
+        "symptom": "rasa cemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.27518391609192,
+        "llm_duration": 0.782343864440918
+      }
+    ],
+    [
+      {
+        "symptom": "denyut jantung tidak beraturan dan cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.760608434677124,
+        "llm_duration": 1.4978303909301758
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.258444786071777,
+        "llm_duration": 0.78070068359375
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.039150714874268,
+        "llm_duration": 0.7592885494232178
+      }
+    ],
+    [
+      {
+        "symptom": "stres",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.798445463180542,
+        "llm_duration": 0.7793364524841309
+      }
+    ],
+    [
+      {
+        "symptom": "sakit berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.57778763771057,
+        "llm_duration": 1.5203356742858887
+      }
+    ],
+    [
+      {
+        "symptom": "jantung yang berdetak lebih lambat dari normal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.80467700958252,
+        "llm_duration": 0.7500946521759033
+      }
+    ],
+    [
+      {
+        "symptom": "pusing berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.554777145385742,
+        "llm_duration": 1.5286822319030762
+      }
+    ],
+    [
+      {
+        "symptom": "pingsan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.083465814590454,
+        "llm_duration": 1.509145975112915
+      }
+    ]
+  ],
+  "steps": 21,
+  "diseases": [
+    "Bradikardia",
+    "Atrial Fibrilasi",
+    "Broken Heart Syndrome"
+  ],
+  "duration": 37.294692039489746
+}

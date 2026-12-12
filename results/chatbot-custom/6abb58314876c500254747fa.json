@@ -1,0 +1,223 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 46 tahun, saya pasien penyakit ginjal kronis dan hasil lab terakhir menunjukkan kalium saya tinggi. Beberapa hari ini saya merasa badan lemas dan kadang jantung berdebar, tapi tidak sampai sesak. Apakah kalium tinggi pada pasien penyakit ginjal kronis berbahaya, dan apa yang sebaiknya saya lakukan sambil menunggu jadwal kontrol ke dokter?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "denyut jantung tidak beraturan dan cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.67306089401245,
+        "llm_duration": 1.6857707500457764
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.35883903503418,
+        "llm_duration": 0.8489105701446533
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdebar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.20775651931763,
+        "llm_duration": 0.8465166091918945
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.0542848110199,
+        "llm_duration": 1.6597576141357422
+      }
+    ],
+    [
+      {
+        "symptom": "kadar kolesterol, ldl, hdl,",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.7140679359436,
+        "llm_duration": 1.6491501331329346
+      }
+    ],
+    [
+      {
+        "symptom": "trigliserida yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.363226652145386,
+        "llm_duration": 1.59446120262146
+      }
+    ],
+    [
+      {
+        "symptom": "jantung yang berdetak lebih lambat dari normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.96159815788269,
+        "llm_duration": 1.5678527355194092
+      }
+    ],
+    [
+      {
+        "symptom": "pusing berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.52945733070374,
+        "llm_duration": 1.6277830600738525
+      }
+    ],
+    [
+      {
+        "symptom": "pingsan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.15725374221802,
+        "llm_duration": 1.584294319152832
+      }
+    ],
+    [
+      {
+        "symptom": "jantung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.7415554523468,
+        "llm_duration": 0.8560342788696289
+      }
+    ],
+    [
+      {
+        "symptom": "berdenyut terlalu kuat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.59759855270386,
+        "llm_duration": 1.5755462646484375
+      }
+    ],
+    [
+      {
+        "symptom": "terlalu cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.17315316200256,
+        "llm_duration": 0.8298442363739014
+      }
+    ],
+    [
+      {
+        "symptom": "tidak beraturan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.0030152797699,
+        "llm_duration": 0.8663780689239502
+      }
+    ],
+    [
+      {
+        "symptom": "gelisah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.86940288543701,
+        "llm_duration": 1.6599094867706299
+      }
+    ],
+    [
+      {
+        "symptom": "serangan panik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.5293197631836,
+        "llm_duration": 1.6247584819793701
+      }
+    ],
+    [
+      {
+        "symptom": "rasa cemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.15409541130066,
+        "llm_duration": 0.8550307750701904
+      }
+    ],
+    [
+      {
+        "symptom": "ventrikel (bilik) jantung berdetak terlalu cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.98159289360046,
+        "llm_duration": 1.595705509185791
+      }
+    ],
+    [
+      {
+        "symptom": "kehilangan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.57730674743652,
+        "llm_duration": 1.6122605800628662
+      }
+    ],
+    [
+      {
+        "symptom": "tidak memililiki denyut nadi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.18957805633545,
+        "llm_duration": 1.495203971862793
+      }
+    ]
+  ],
+  "steps": 20,
+  "diseases": [
+    "Atrial Fibrilasi",
+    "Jantung Berdebar",
+    "Bradikardia"
+  ],
+  "duration": 163.60173535346985
+}

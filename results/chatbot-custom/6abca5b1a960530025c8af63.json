@@ -1,0 +1,190 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat sore, Dokter. Anak saya usia 8 tahun didiagnosis influenza A setelah periksa karena demam tinggi, batuk, pilek, dan lemas sejak 2 hari lalu. Dokter menyebut kemungkinan bisa diberi oseltamivir, tapi saya masih ragu. Apakah obat ini memang wajib untuk flu A pada anak, dan apakah ada batas waktu terbaik untuk mulai diminum?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.86535239219666,
+        "llm_duration": 0.34909486770629883
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.21445393562317,
+        "llm_duration": 0.43534207344055176
+      }
+    ],
+    [
+      {
+        "symptom": "pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.64980411529541,
+        "llm_duration": 0.2102961540222168
+      }
+    ],
+    [
+      {
+        "symptom": "hidung tersumbat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.86010789871216,
+        "llm_duration": 0.4104795455932617
+      }
+    ],
+    [
+      {
+        "symptom": "batuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.2705945968628,
+        "llm_duration": 0.22000527381896973
+      }
+    ],
+    [
+      {
+        "symptom": "flu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.49060773849487,
+        "llm_duration": 0.2063302993774414
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.69694638252258,
+        "llm_duration": 0.4129981994628906
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.10996294021606,
+        "llm_duration": 0.4195418357849121
+      }
+    ],
+    [
+      {
+        "symptom": "batuk pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.52951622009277,
+        "llm_duration": 0.27260875701904297
+      }
+    ],
+    [
+      {
+        "symptom": "batuk berdahak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.80213260650635,
+        "llm_duration": 0.4606931209564209
+      }
+    ],
+    [
+      {
+        "symptom": "demam tinggi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.26283359527588,
+        "llm_duration": 0.23020386695861816
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dada",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.49304556846619,
+        "llm_duration": 0.46498870849609375
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan yang terjadi di saluran pernapasan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.95804595947266,
+        "llm_duration": 0.4739069938659668
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan kadar karbondioksida dalam darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.43196988105774,
+        "llm_duration": 0.42806148529052734
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan nanah di rongga selaput paru",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 176.57663249969482,
+        "llm_duration": 0.4646117687225342
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 177.04125332832336,
+        "llm_duration": 0.43292999267578125
+      }
+    ]
+  ],
+  "steps": 17,
+  "diseases": [
+    "Flu",
+    "Batuk Pilek",
+    "ISPA"
+  ],
+  "duration": 261.06727933883667
+}

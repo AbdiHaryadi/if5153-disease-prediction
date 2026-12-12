@@ -1,0 +1,322 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat siang, Dok, mau tanya seputar physical sunscreen. Saya perempuan umur 25 tahun, wajah saya tipe berminyak dan berjerawat, terutama di pipi dan rahang. Setiap kali pakai sunscreen, kadang beberapa hari kemudian muncul bruntusan kecil. Saya ingin mencoba physical sunscreen, tapi takut makin lengket dan memicu jerawat baru. Apakah ada tips memilih physical sunscreen untuk kulit berjerawat dan berminyak?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan pada pori-pori",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.81862235069275,
+        "llm_duration": 1.4264025688171387
+      }
+    ],
+    [
+      {
+        "symptom": "jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.24502921104431,
+        "llm_duration": 0.7000656127929688
+      }
+    ],
+    [
+      {
+        "symptom": "bintik komedo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.94510006904602,
+        "llm_duration": 1.4436450004577637
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.388752937316895,
+        "llm_duration": 1.342264175415039
+      }
+    ],
+    [
+      {
+        "symptom": "kulit kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.731021881103516,
+        "llm_duration": 1.371889352798462
+      }
+    ],
+    [
+      {
+        "symptom": "bintik-bintik menyerupai jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.10291576385498,
+        "llm_duration": 0.6613824367523193
+      }
+    ],
+    [
+      {
+        "symptom": "kulit wajah menebal dan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.76430296897888,
+        "llm_duration": 1.2813496589660645
+      }
+    ],
+    [
+      {
+        "symptom": "pembuluh darah di wajah membengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.04565763473511,
+        "llm_duration": 1.258354663848877
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan dan kemerahan permanen",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.30401682853699,
+        "llm_duration": 1.2852275371551514
+      }
+    ],
+    [
+      {
+        "symptom": "kulit wajah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.5892493724823,
+        "llm_duration": 0.6724083423614502
+      }
+    ],
+    [
+      {
+        "symptom": "merasa rendah diri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.26166319847107,
+        "llm_duration": 1.3195135593414307
+      }
+    ],
+    [
+      {
+        "symptom": "mengisolasi diri dari lingkungan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.58118295669556,
+        "llm_duration": 1.3141021728515625
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.8952910900116,
+        "llm_duration": 1.3292531967163086
+      }
+    ],
+    [
+      {
+        "symptom": "badan lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.224549531936646,
+        "llm_duration": 1.3083441257476807
+      }
+    ],
+    [
+      {
+        "symptom": "mata dan kulit kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.532899141311646,
+        "llm_duration": 1.3352560997009277
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.86816096305847,
+        "llm_duration": 1.3486669063568115
+      }
+    ],
+    [
+      {
+        "symptom": "bibir kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.21683359146118,
+        "llm_duration": 1.3444263935089111
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.43312740325928,
+        "llm_duration": 1.3059146404266357
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.73904800415039,
+        "llm_duration": 1.2768731117248535
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.01592755317688,
+        "llm_duration": 1.2986469268798828
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.31458020210266,
+        "llm_duration": 1.3076374530792236
+      }
+    ],
+    [
+      {
+        "symptom": "kista",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.6222243309021,
+        "llm_duration": 1.3090057373046875
+      }
+    ],
+    [
+      {
+        "symptom": "bisul",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.931236267089844,
+        "llm_duration": 1.3086416721343994
+      }
+    ],
+    [
+      {
+        "symptom": "bentol",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.23988485336304,
+        "llm_duration": 1.281984806060791
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan pada area kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.52187633514404,
+        "llm_duration": 1.2825825214385986
+      }
+    ],
+    [
+      {
+        "symptom": "sekitarnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.8044650554657,
+        "llm_duration": 0.6682310104370117
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.472702741622925,
+        "llm_duration": 1.3134992122650146
+      }
+    ],
+    [
+      {
+        "symptom": "disentuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.78620791435242,
+        "llm_duration": 1.3483765125274658
+      }
+    ]
+  ],
+  "steps": 29,
+  "diseases": [
+    "Rosacea",
+    "Jerawat",
+    "Jerawat Batu"
+  ],
+  "duration": 71.07790422439575
+}

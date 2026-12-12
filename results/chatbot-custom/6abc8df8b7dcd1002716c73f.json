@@ -1,0 +1,190 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, apakah jika terkena influenza A perlu minum oseltamivir? Saya laki-laki umur 32 tahun, baru tes dan hasilnya positif influenza A, gejalanya demam, badan pegal, batuk, pilek, dan sakit tenggorokan sejak kemarin. Saya bingung apakah obat antivirus harus diminum semua pasien, atau cukup obat demam dan istirahat saja?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.443536281585693,
+        "llm_duration": 0.9470071792602539
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.390551328659058,
+        "llm_duration": 1.5941989421844482
+      }
+    ],
+    [
+      {
+        "symptom": "pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.984756469726562,
+        "llm_duration": 0.7758693695068359
+      }
+    ],
+    [
+      {
+        "symptom": "hidung tersumbat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.760640144348145,
+        "llm_duration": 1.4870431423187256
+      }
+    ],
+    [
+      {
+        "symptom": "batuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.247692823410034,
+        "llm_duration": 0.8049507141113281
+      }
+    ],
+    [
+      {
+        "symptom": "flu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.052660942077637,
+        "llm_duration": 0.8313674926757812
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.88403582572937,
+        "llm_duration": 1.5339171886444092
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.41796064376831,
+        "llm_duration": 1.5024259090423584
+      }
+    ],
+    [
+      {
+        "symptom": "batuk pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.92039680480957,
+        "llm_duration": 0.7993955612182617
+      }
+    ],
+    [
+      {
+        "symptom": "batuk berdahak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.71979999542236,
+        "llm_duration": 1.533524990081787
+      }
+    ],
+    [
+      {
+        "symptom": "demam tinggi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.253649950027466,
+        "llm_duration": 0.799053430557251
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dada",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.0527138710022,
+        "llm_duration": 1.5535814762115479
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan yang terjadi di saluran pernapasan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.60630416870117,
+        "llm_duration": 0.7875876426696777
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan kadar karbondioksida dalam darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.39389944076538,
+        "llm_duration": 1.4597792625427246
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan nanah di rongga selaput paru",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.85368847846985,
+        "llm_duration": 1.5053915977478027
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.359092712402344,
+        "llm_duration": 1.5574405193328857
+      }
+    ]
+  ],
+  "steps": 17,
+  "diseases": [
+    "Flu",
+    "ISPA",
+    "Batuk Pilek"
+  ],
+  "duration": 56.947678327560425
+}

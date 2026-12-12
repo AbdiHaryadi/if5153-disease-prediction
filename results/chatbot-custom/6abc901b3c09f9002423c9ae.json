@@ -1,0 +1,201 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSiang, Dok, saya laki-laki usia 29 tahun. Saya ingin bertanya tentang nyeri menusuk setelah ruam herpes zoster mengering. Ruam di pinggang saya sudah kering sejak sekitar 2 minggu lalu, tapi sampai sekarang masih terasa nyeri seperti ditusuk-tusuk dan kadang panas. Apakah ini termasuk nyeri saraf pascaherpes, dan berapa lama biasanya bisa membaik?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.546506643295288,
+        "llm_duration": 1.621124505996704
+      }
+    ],
+    [
+      {
+        "symptom": "membengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.16763734817505,
+        "llm_duration": 1.6216294765472412
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.78927969932556,
+        "llm_duration": 1.6955177783966064
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.536893606185913,
+        "llm_duration": 1.5664942264556885
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.10339665412903,
+        "llm_duration": 1.6144607067108154
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.71786713600159,
+        "llm_duration": 1.6143970489501953
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.332271337509155,
+        "llm_duration": 1.6054155826568604
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.93769550323486,
+        "llm_duration": 1.572141170501709
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.50984454154968,
+        "llm_duration": 1.569011926651001
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.078864097595215,
+        "llm_duration": 1.5853891372680664
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.664262533187866,
+        "llm_duration": 1.5676281452178955
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.23190712928772,
+        "llm_duration": 1.5758717060089111
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.80778670310974,
+        "llm_duration": 1.5653719902038574
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.373167276382446,
+        "llm_duration": 1.6401069164276123
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.01328229904175,
+        "llm_duration": 1.612989902496338
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.62628102302551,
+        "llm_duration": 1.6539397239685059
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.28023147583008,
+        "llm_duration": 1.5623764991760254
+      }
+    ]
+  ],
+  "steps": 18,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 63.88695192337036
+}

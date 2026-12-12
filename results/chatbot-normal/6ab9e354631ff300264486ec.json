@@ -1,0 +1,333 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 33 tahun. Keluhan saya setiap kali membaca buku cukup lama, penglihatan jadi ganda seperti tulisan bertumpuk. Mata juga terasa berat, agak perih, dan kadang kepala ikut pusing ringan. Keluhan ini tidak muncul terus-menerus, tapi cukup mengganggu saat belajar. Apakah kondisi seperti ini bisa disebabkan oleh mata kering atau perlu cek kacamata?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "pusing",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 4.960598707199097,
+        "llm_duration": 0.8110620975494385
+      }
+    ],
+    [
+      {
+        "symptom": "merasa dirinya atau sekelilingnya berputar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 5.771665334701538,
+        "llm_duration": 1.4172296524047852
+      }
+    ],
+    [
+      {
+        "symptom": "anggota tubuh terasa lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.188899517059326,
+        "llm_duration": 1.3818602561950684
+      }
+    ],
+    [
+      {
+        "symptom": "sulit berbicara atau berjalan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.570764541625977,
+        "llm_duration": 1.3686609268188477
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan mata yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.939430236816406,
+        "llm_duration": 1.4383115768432617
+      }
+    ],
+    [
+      {
+        "symptom": "mati rasa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.377746343612671,
+        "llm_duration": 1.3547935485839844
+      }
+    ],
+    [
+      {
+        "symptom": "kesemutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.732544660568237,
+        "llm_duration": 0.7041270732879639
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.436676025390625,
+        "llm_duration": 0.7145719528198242
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.15125298500061,
+        "llm_duration": 0.7514057159423828
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.902663230895996,
+        "llm_duration": 0.7328746318817139
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.635542869567871,
+        "llm_duration": 1.3693270683288574
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.00487470626831,
+        "llm_duration": 0.7204174995422363
+      }
+    ],
+    [
+      {
+        "symptom": "kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.725297212600708,
+        "llm_duration": 0.7611114978790283
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala cluster",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.486413717269897,
+        "llm_duration": 1.3943068981170654
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi seperti melayang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.880726099014282,
+        "llm_duration": 1.4084219932556152
+      }
+    ],
+    [
+      {
+        "symptom": "berputar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.289153814315796,
+        "llm_duration": 1.389878511428833
+      }
+    ],
+    [
+      {
+        "symptom": "kliyengan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.67903757095337,
+        "llm_duration": 1.3998119831085205
+      }
+    ],
+    [
+      {
+        "symptom": "akan pingsan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.078855276107788,
+        "llm_duration": 1.3913280963897705
+      }
+    ],
+    [
+      {
+        "symptom": "vertigo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.4701886177063,
+        "llm_duration": 1.3955533504486084
+      }
+    ],
+    [
+      {
+        "symptom": "sulit untuk bergerak dengan seimbang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.865747928619385,
+        "llm_duration": 1.373211145401001
+      }
+    ],
+    [
+      {
+        "symptom": "berjalan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.23896598815918,
+        "llm_duration": 1.3582134246826172
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.46031165122986,
+        "llm_duration": 1.4050724506378174
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.86539006233215,
+        "llm_duration": 1.407644271850586
+      }
+    ],
+    [
+      {
+        "symptom": "berat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.27304029464722,
+        "llm_duration": 0.7449169158935547
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala primer",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.01796293258667,
+        "llm_duration": 0.7377266883850098
+      }
+    ],
+    [
+      {
+        "symptom": "kepala tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.755695819854736,
+        "llm_duration": 0.7391238212585449
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ringan sampai sedang di kepala dan leher",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.49482560157776,
+        "llm_duration": 1.406221628189087
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.90105319023132,
+        "llm_duration": 0.7232961654663086
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala yang terasa berdenyut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.62435531616211,
+        "llm_duration": 1.3669631481170654
+      }
+    ]
+  ],
+  "steps": 30,
+  "diseases": [
+    "Sakit Kepala",
+    "Sakit Kepala Tegang",
+    "Migrain"
+  ],
+  "duration": 47.846882820129395
+}

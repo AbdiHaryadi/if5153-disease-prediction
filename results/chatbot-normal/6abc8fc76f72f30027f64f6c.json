@@ -1,0 +1,190 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, mau bertanya, apakah insulin suntik harus disimpan di kulkas? Ibu saya baru mulai memakai insulin untuk diabetes, tapi kami masih bingung cara menyimpannya di rumah. Kalau insulin yang belum dipakai disimpan di kulkas, apakah yang sudah dibuka juga harus tetap masuk kulkas atau boleh ditaruh di suhu ruangan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "tingginya kadar gula di dalam darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.73702335357666,
+        "llm_duration": 1.743689775466919
+      }
+    ],
+    [
+      {
+        "symptom": "kadar gula darah meningkat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.480717420578,
+        "llm_duration": 1.6095738410949707
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.624419927597046,
+        "llm_duration": 1.6012754440307617
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.225701332092285,
+        "llm_duration": 1.6289608478546143
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.854668378829956,
+        "llm_duration": 1.6153531074523926
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.47002625465393,
+        "llm_duration": 1.6486129760742188
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.11865043640137,
+        "llm_duration": 1.6067941188812256
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.72545146942139,
+        "llm_duration": 1.6100590229034424
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.33551549911499,
+        "llm_duration": 1.56728196144104
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.90280246734619,
+        "llm_duration": 1.6030800342559814
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.50589394569397,
+        "llm_duration": 1.640650987625122
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.14655089378357,
+        "llm_duration": 1.592851161956787
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.739408016204834,
+        "llm_duration": 1.5952229499816895
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.33464002609253,
+        "llm_duration": 1.6141691207885742
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.948814153671265,
+        "llm_duration": 1.614619255065918
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.56343984603882,
+        "llm_duration": 1.6069042682647705
+      }
+    ]
+  ],
+  "steps": 17,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 74.63989353179932
+}

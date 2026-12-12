@@ -1,0 +1,223 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 45 tahun, baru menjalani tindakan pengangkatan keratosis seboroik sekitar 1 minggu lalu. Awalnya luka bekas operasi tampak mengering, tapi sekarang muncul nanah pada bekas operasi keratosis seboroik dan area sekitarnya agak merah serta nyeri kalau tersentuh. Apakah ini tanda infeksi luka operasi, dan apakah perlu segera kontrol lagi?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 5.131763935089111,
+        "llm_duration": 5.020672559738159
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.152445316314697,
+        "llm_duration": 5.826862812042236
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.97932243347168,
+        "llm_duration": 4.576588869094849
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.55592155456543,
+        "llm_duration": 2.193687677383423
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.749619007110596,
+        "llm_duration": 2.2546193599700928
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.004247188568115,
+        "llm_duration": 2.1862082481384277
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.19046664237976,
+        "llm_duration": 4.410237550735474
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan seperti",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.600717306137085,
+        "llm_duration": 4.363771677017212
+      }
+    ],
+    [
+      {
+        "symptom": "kutil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.96449685096741,
+        "llm_duration": 4.30603814125061
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.08303785324097,
+        "llm_duration": 4.66668176651001
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.749728202819824,
+        "llm_duration": 2.1707308292388916
+      }
+    ],
+    [
+      {
+        "symptom": "kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.92046761512756,
+        "llm_duration": 4.435195207595825
+      }
+    ],
+    [
+      {
+        "symptom": "membengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.35567021369934,
+        "llm_duration": 4.3088202476501465
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.66449809074402,
+        "llm_duration": 4.616036891937256
+      }
+    ],
+    [
+      {
+        "symptom": "bercak kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.09004998207092,
+        "llm_duration": 2.160590410232544
+      }
+    ],
+    [
+      {
+        "symptom": "bentol",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.25064778327942,
+        "llm_duration": 2.2574028968811035
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.50806093215942,
+        "llm_duration": 4.450639009475708
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.95870876312256,
+        "llm_duration": 2.205195903778076
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.16391277313232,
+        "llm_duration": 4.401206970214844
+      }
+    ]
+  ],
+  "steps": 20,
+  "diseases": [
+    "Infeksi Kulit",
+    "Infeksi Kelenjar Getah Bening",
+    "Reactive Arthritis"
+  ],
+  "duration": 90.43326449394226
+}

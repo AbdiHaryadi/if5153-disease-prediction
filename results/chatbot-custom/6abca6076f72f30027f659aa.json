@@ -1,0 +1,289 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat sore Dok, mau tanya. Saya pria umur 29 tahun. Gigi saya terasa sakit saat menggigit dan kadang nyerinya menjalar ke gusi. Saya tidak melihat lubang yang jelas, tapi kalau gigi diketuk pelan atau dipakai mengunyah, rasanya tidak nyaman. Apakah kondisi seperti ini bisa menandakan radang saraf gigi atau masalah pada gusi?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.26364064216614,
+        "llm_duration": 8.323896169662476
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.58754587173462,
+        "llm_duration": 7.676781892776489
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri memburuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.26433539390564,
+        "llm_duration": 13.697696447372437
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 101.96203970909119,
+        "llm_duration": 7.2577574253082275
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 109.21980690956116,
+        "llm_duration": 13.643584728240967
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.86340045928955,
+        "llm_duration": 5.100703477859497
+      }
+    ],
+    [
+      {
+        "symptom": "kering pada tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.96411418914795,
+        "llm_duration": 15.672745704650879
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.6368808746338,
+        "llm_duration": 10.216718673706055
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 153.85361528396606,
+        "llm_duration": 9.415035724639893
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kering",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 163.26865887641907,
+        "llm_duration": 6.797177314758301
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 170.0658519268036,
+        "llm_duration": 18.18913173675537
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 188.2549979686737,
+        "llm_duration": 10.437961339950562
+      }
+    ],
+    [
+      {
+        "symptom": "batuk ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 198.69297552108765,
+        "llm_duration": 17.369500160217285
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 287.8890128135681,
+        "llm_duration": 19.971412658691406
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan kelenjar leher",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 307.86044335365295,
+        "llm_duration": 20.454317808151245
+      }
+    ],
+    [
+      {
+        "symptom": "suara serak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 328.3147704601288,
+        "llm_duration": 19.597484350204468
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 347.9122803211212,
+        "llm_duration": 10.240773439407349
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 358.15306282043457,
+        "llm_duration": 20.421469926834106
+      }
+    ],
+    [
+      {
+        "symptom": "perut terasa penuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 378.57455110549927,
+        "llm_duration": 20.31360936164856
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas di perut bagian atas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 398.8881685733795,
+        "llm_duration": 19.217220067977905
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 489.0034351348877,
+        "llm_duration": 17.852816343307495
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 506.8562626838684,
+        "llm_duration": 4.801145792007446
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 511.65742015838623,
+        "llm_duration": 7.644551515579224
+      }
+    ],
+    [
+      {
+        "symptom": "berat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 519.3019804954529,
+        "llm_duration": 4.446876525878906
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala primer",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 523.7488868236542,
+        "llm_duration": 7.944819211959839
+      }
+    ]
+  ],
+  "steps": 26,
+  "diseases": [
+    "Sakit Gigi",
+    "Sakit Tenggorokan",
+    "Sakit Kepala"
+  ],
+  "duration": 603.6603405475616
+}

@@ -1,0 +1,377 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eAlo, selamat sore, Dokter. Saya pria umur 35 tahun. Gigi bungsu saya bagian bawah mulai tumbuh miring dan sering terasa ngilu sampai ke rahang, terutama saat mengunyah. Dokter gigi menyarankan rontgen panoramic sebelum menentukan apakah perlu dicabut. Sebenarnya, apa fungsi rontgen panoramic untuk gigi bungsu, dan apakah hasilnya bisa menunjukkan posisi akar serta risiko tindakan pencabutan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "gigi geraham",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.84696888923645,
+        "llm_duration": 1.9303011894226074
+      }
+    ],
+    [
+      {
+        "symptom": "erupsi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.777275800704956,
+        "llm_duration": 1.9423959255218506
+      }
+    ],
+    [
+      {
+        "symptom": "tumbuh dan keluar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.719680070877075,
+        "llm_duration": 1.954681396484375
+      }
+    ],
+    [
+      {
+        "symptom": "impaksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.67436766624451,
+        "llm_duration": 1.855278730392456
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.529661893844604,
+        "llm_duration": 1.83738112449646
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.36705732345581,
+        "llm_duration": 2.902817487716675
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.26988196372986,
+        "llm_duration": 2.8429226875305176
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada wajah dan mulut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.11281657218933,
+        "llm_duration": 2.903130292892456
+      }
+    ],
+    [
+      {
+        "symptom": "mulut terasa kesemutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.61926984786987,
+        "llm_duration": 2.0046591758728027
+      }
+    ],
+    [
+      {
+        "symptom": "rahang terasa kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.62394380569458,
+        "llm_duration": 1.9518771171569824
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.57582902908325,
+        "llm_duration": 1.8304457664489746
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri memburuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.40629076957703,
+        "llm_duration": 1.9541244506835938
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.36042428016663,
+        "llm_duration": 1.9981284141540527
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gusi di sekitar gigi bungsu yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.35856223106384,
+        "llm_duration": 2.9121944904327393
+      }
+    ],
+    [
+      {
+        "symptom": "tumbuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.27076411247253,
+        "llm_duration": 1.908693790435791
+      }
+    ],
+    [
+      {
+        "symptom": "celah antara operkulum dan gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.17946696281433,
+        "llm_duration": 2.8421339988708496
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan di sekitar gigi geraham",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.02160859107971,
+        "llm_duration": 2.8629167079925537
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat membuka mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.88454222679138,
+        "llm_duration": 1.9788634777069092
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan yang parah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.86341547966003,
+        "llm_duration": 2.9035167694091797
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.76694917678833,
+        "llm_duration": 2.8795549869537354
+      }
+    ],
+    [
+      {
+        "symptom": "kematian",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.64651226997375,
+        "llm_duration": 2.830024480819702
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada pulpa gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 150.1891462802887,
+        "llm_duration": 2.8414599895477295
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi parah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 153.03062868118286,
+        "llm_duration": 1.936225414276123
+      }
+    ],
+    [
+      {
+        "symptom": "bau mulut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 154.9668641090393,
+        "llm_duration": 2.809673309326172
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat mengonsumsi makanan atau minuman yang manis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 157.77654671669006,
+        "llm_duration": 2.9183759689331055
+      }
+    ],
+    [
+      {
+        "symptom": "dingin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 160.6949338912964,
+        "llm_duration": 1.8289313316345215
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 162.52387380599976,
+        "llm_duration": 2.7534563541412354
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada enamel",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 165.27733945846558,
+        "llm_duration": 2.818678379058838
+      }
+    ],
+    [
+      {
+        "symptom": "dentin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 168.09603667259216,
+        "llm_duration": 2.7271580696105957
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 204.48392963409424,
+        "llm_duration": 1.9921801090240479
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak pada pipi atau wajah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 206.4761323928833,
+        "llm_duration": 2.8390469551086426
+      }
+    ],
+    [
+      {
+        "symptom": "gigi sensitif",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 209.31519150733948,
+        "llm_duration": 1.9207911491394043
+      }
+    ],
+    [
+      {
+        "symptom": "berlubang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 211.2359938621521,
+        "llm_duration": 1.918208122253418
+      }
+    ]
+  ],
+  "steps": 34,
+  "diseases": [
+    "Sakit Gigi",
+    "Infeksi Gigi",
+    "Gigi Bungsu"
+  ],
+  "duration": 246.79178190231323
+}

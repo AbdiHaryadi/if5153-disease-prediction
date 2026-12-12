@@ -1,0 +1,223 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eIzin bertanya di sini ya Dok. Sakit gigi saya muncul saat menggigit makanan, Dok, terutama kalau mengunyah di sisi kanan. Kalau sedang diam tidak terlalu sakit, tapi begitu kena tekanan rasanya ngilu tajam sampai saya berhenti makan. Kondisi ini sudah beberapa hari. Apakah bisa karena gigi berlubang, tambalan bermasalah, atau ada retak pada gigi?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.89155554771423,
+        "llm_duration": 1.3204622268676758
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.21202564239502,
+        "llm_duration": 0.9583795070648193
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri memburuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.17042064666748,
+        "llm_duration": 0.9301562309265137
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.10058403015137,
+        "llm_duration": 0.9317586421966553
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit pada rahang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.03235125541687,
+        "llm_duration": 0.9527513980865479
+      }
+    ],
+    [
+      {
+        "symptom": "bunyi klik saat membuka atau menutup mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.985113859176636,
+        "llm_duration": 0.9450922012329102
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan untuk membuka dan menutup mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.93021249771118,
+        "llm_duration": 1.0522198677062988
+      }
+    ],
+    [
+      {
+        "symptom": "menggertakkan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.98243975639343,
+        "llm_duration": 0.9597749710083008
+      }
+    ],
+    [
+      {
+        "symptom": "mengatupkan gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.942222118377686,
+        "llm_duration": 0.9819366931915283
+      }
+    ],
+    [
+      {
+        "symptom": "tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.92416572570801,
+        "llm_duration": 1.1027772426605225
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di rahang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.0269513130188,
+        "llm_duration": 1.0015931129455566
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.02855181694031,
+        "llm_duration": 2.004185438156128
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit pada pergelangan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.0327525138855,
+        "llm_duration": 2.0011708736419678
+      }
+    ],
+    [
+      {
+        "symptom": "pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.03393840789795,
+        "llm_duration": 1.0133769512176514
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.04732465744019,
+        "llm_duration": 1.0640289783477783
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.96922612190247,
+        "llm_duration": 1.0002038478851318
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak pada pipi atau wajah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.9694435596466,
+        "llm_duration": 1.8258171081542969
+      }
+    ],
+    [
+      {
+        "symptom": "gigi sensitif",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.79527711868286,
+        "llm_duration": 0.9657728672027588
+      }
+    ],
+    [
+      {
+        "symptom": "berlubang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.76106381416321,
+        "llm_duration": 0.9991779327392578
+      }
+    ]
+  ],
+  "steps": 20,
+  "diseases": [
+    "TMJ Disorder",
+    "Sakit Gigi",
+    "Infeksi Gigi"
+  ],
+  "duration": 104.5409984588623
+}

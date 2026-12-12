@@ -1,0 +1,344 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat sore Dok, mau tanya. Saya pria umur 29 tahun. Gigi saya terasa sakit saat menggigit dan kadang nyerinya menjalar ke gusi. Saya tidak melihat lubang yang jelas, tapi kalau gigi diketuk pelan atau dipakai mengunyah, rasanya tidak nyaman. Apakah kondisi seperti ini bisa menandakan radang saraf gigi atau masalah pada gusi?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.95388913154602,
+        "llm_duration": 2.3134543895721436
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.26734828948975,
+        "llm_duration": 2.1508941650390625
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri memburuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.41824746131897,
+        "llm_duration": 3.3084373474121094
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.72668981552124,
+        "llm_duration": 2.1644837856292725
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.89117813110352,
+        "llm_duration": 3.2917320728302
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.18291544914246,
+        "llm_duration": 2.18807053565979
+      }
+    ],
+    [
+      {
+        "symptom": "kering pada tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.37099123001099,
+        "llm_duration": 3.3556525707244873
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.72664999961853,
+        "llm_duration": 2.3288686275482178
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.05552530288696,
+        "llm_duration": 2.3158581256866455
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kering",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.37138938903809,
+        "llm_duration": 2.402117967605591
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.77351403236389,
+        "llm_duration": 3.6393988132476807
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.41292309761047,
+        "llm_duration": 3.6111133098602295
+      }
+    ],
+    [
+      {
+        "symptom": "batuk ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.02404189109802,
+        "llm_duration": 3.5951478481292725
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.61919736862183,
+        "llm_duration": 3.7512598037719727
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan kelenjar leher",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 117.37046337127686,
+        "llm_duration": 5.198757648468018
+      }
+    ],
+    [
+      {
+        "symptom": "suara serak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.56922698020935,
+        "llm_duration": 3.5340774059295654
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.10331177711487,
+        "llm_duration": 2.5051655769348145
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada pulpa gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 128.6084861755371,
+        "llm_duration": 3.5364394187927246
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi parah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 132.1449315547943,
+        "llm_duration": 2.2426979541778564
+      }
+    ],
+    [
+      {
+        "symptom": "bau mulut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.38763689994812,
+        "llm_duration": 3.328453779220581
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat mengonsumsi makanan atau minuman yang manis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 137.71609735488892,
+        "llm_duration": 3.192349433898926
+      }
+    ],
+    [
+      {
+        "symptom": "dingin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 140.90845251083374,
+        "llm_duration": 3.3444337844848633
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.2528941631317,
+        "llm_duration": 3.331906795501709
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada enamel",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.58480668067932,
+        "llm_duration": 3.373450756072998
+      }
+    ],
+    [
+      {
+        "symptom": "dentin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 150.95826315879822,
+        "llm_duration": 3.4353582859039307
+      }
+    ],
+    [
+      {
+        "symptom": "kebersihan mulut yang tidak terjaga",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 154.39362812042236,
+        "llm_duration": 3.6301493644714355
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 235.47065567970276,
+        "llm_duration": 2.354083776473999
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak pada pipi atau wajah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 237.82474827766418,
+        "llm_duration": 3.7372326850891113
+      }
+    ],
+    [
+      {
+        "symptom": "gigi sensitif",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 241.56199479103088,
+        "llm_duration": 2.2434585094451904
+      }
+    ],
+    [
+      {
+        "symptom": "berlubang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 243.80546140670776,
+        "llm_duration": 3.4830498695373535
+      }
+    ]
+  ],
+  "steps": 31,
+  "diseases": [
+    "Sakit Gigi",
+    "Sakit Tenggorokan",
+    "Infeksi Gigi"
+  ],
+  "duration": 325.96108746528625
+}

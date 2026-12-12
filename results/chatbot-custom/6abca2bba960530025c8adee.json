@@ -1,0 +1,201 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, Dokter, saya wanita usia 31 tahun. Saya mau tanya, apakah peeling glycolic acid 30% bisa membantu memudarkan bekas jerawat kehitaman? Saya punya noda hitam bekas jerawat di pipi sejak beberapa bulan lalu, dan warna kulit jadi terlihat tidak rata. Saya tertarik mencoba chemical peeling, tapi khawatir kulit malah iritasi atau bekasnya makin gelap. Apakah konsentrasi 30% aman untuk pemula?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "penumpukan lemak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.50701522827148,
+        "llm_duration": 0.4719507694244385
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan dengan beragam ukuran pada kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.97897577285767,
+        "llm_duration": 0.4801056385040283
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.45908975601196,
+        "llm_duration": 0.4942595958709717
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 193.123126745224,
+        "llm_duration": 0.4287567138671875
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 193.5518913269043,
+        "llm_duration": 0.43062520027160645
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 193.98252367973328,
+        "llm_duration": 0.41491222381591797
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 194.39744305610657,
+        "llm_duration": 0.43019866943359375
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 194.82765555381775,
+        "llm_duration": 0.41216444969177246
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 195.2398271560669,
+        "llm_duration": 0.41820240020751953
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 195.65803837776184,
+        "llm_duration": 0.4135324954986572
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 196.0715787410736,
+        "llm_duration": 0.4002847671508789
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 196.47187304496765,
+        "llm_duration": 0.408236026763916
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 196.8801236152649,
+        "llm_duration": 0.4124147891998291
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 197.29255390167236,
+        "llm_duration": 0.4206066131591797
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 197.71316838264465,
+        "llm_duration": 0.4114234447479248
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 198.12460017204285,
+        "llm_duration": 0.40254783630371094
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 198.5271646976471,
+        "llm_duration": 0.3985249996185303
+      }
+    ]
+  ],
+  "steps": 18,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 294.8816637992859
+}

@@ -1,0 +1,267 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya wanita usia 27 tahun dan beberapa bulan ini haid jadi sangat jarang, bahkan pernah tidak haid sampai 4 bulan. Setelah periksa hormon, dokter menyebut kemungkinan hipogonadisme. Saya ingin tahu, bagaimana pengobatan hipogonadisme pada wanita usia muda, dan apakah kondisi ini masih bisa membaik sampai siklus haid kembali normal?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "impotensi pada pria",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.877920627593994,
+        "llm_duration": 7.397750616073608
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan menstruasi pada wanita",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.27568221092224,
+        "llm_duration": 3.6780104637145996
+      }
+    ],
+    [
+      {
+        "symptom": "mudah lelah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.95369911193848,
+        "llm_duration": 3.6250319480895996
+      }
+    ],
+    [
+      {
+        "symptom": "sulit untuk berkonsentrasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.57873821258545,
+        "llm_duration": 5.777317762374878
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan menurun",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.35606265068054,
+        "llm_duration": 3.6563260555267334
+      }
+    ],
+    [
+      {
+        "symptom": "kemandulan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.01240062713623,
+        "llm_duration": 3.553393840789795
+      }
+    ],
+    [
+      {
+        "symptom": "jumlah sel darah merah dalam tubuh rendah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.26162481307983,
+        "llm_duration": 5.7955451011657715
+      }
+    ],
+    [
+      {
+        "symptom": "berfungsi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 101.05718445777893,
+        "llm_duration": 3.541414976119995
+      }
+    ],
+    [
+      {
+        "symptom": "lebih pucat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.59860873222351,
+        "llm_duration": 3.707549571990967
+      }
+    ],
+    [
+      {
+        "symptom": "tubuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.30616974830627,
+        "llm_duration": 3.6095008850097656
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 111.91567850112915,
+        "llm_duration": 3.6609325408935547
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 115.57662558555603,
+        "llm_duration": 5.552473783493042
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan dalam lambung atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 121.12910866737366,
+        "llm_duration": 5.780784368515015
+      }
+    ],
+    [
+      {
+        "symptom": "usususg panggul",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.90990853309631,
+        "llm_duration": 3.6775643825531006
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.58748412132263,
+        "llm_duration": 3.665626287460327
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya darah dari vagina",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.25312113761902,
+        "llm_duration": 3.6450631618499756
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi tidak normal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 137.89819502830505,
+        "llm_duration": 3.68224835395813
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika menjelang atau saat menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 141.5804533958435,
+        "llm_duration": 5.769065856933594
+      }
+    ],
+    [
+      {
+        "symptom": "jadwal haid tidak teratur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.34952783584595,
+        "llm_duration": 3.6963086128234863
+      }
+    ],
+    [
+      {
+        "symptom": "tidak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 151.0458483695984,
+        "llm_duration": 5.553451776504517
+      }
+    ],
+    [
+      {
+        "symptom": "haid",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 156.5993092060089,
+        "llm_duration": 3.4980268478393555
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan siklus menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 193.772212266922,
+        "llm_duration": 3.6701629161834717
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 197.44238352775574,
+        "llm_duration": 3.72067928314209
+      }
+    ]
+  ],
+  "steps": 24,
+  "diseases": [
+    "Menstruasi",
+    "Amenorrhea",
+    "Oligomenorea"
+  ],
+  "duration": 234.84188055992126
+}

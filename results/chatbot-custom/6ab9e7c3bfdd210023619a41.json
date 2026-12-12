@@ -1,0 +1,410 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSaya sedang hamil 24 minggu, Dok. Perut kencang setelah olahraga saat hamil sering saya rasakan beberapa minggu ini. Saya biasanya ikut senam hamil ringan, tapi kadang setelahnya perut terasa tegang selama beberapa menit. Tidak ada keluar cairan atau perdarahan, hanya jadi khawatir apakah latihan saya terlalu berat. Dok, bagaimana membedakan perut kencang yang normal dan yang berbahaya?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "perdarahan pascamelahirkan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.419311046600342,
+        "llm_duration": 1.6858751773834229
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.105193853378296,
+        "llm_duration": 1.5411617755889893
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pembekuan darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.646363496780396,
+        "llm_duration": 1.602952003479004
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.389343738555908,
+        "llm_duration": 1.561305284500122
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.950664281845093,
+        "llm_duration": 1.6107783317565918
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.56145167350769,
+        "llm_duration": 1.577772855758667
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.139232873916626,
+        "llm_duration": 1.6306443214416504
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.76989221572876,
+        "llm_duration": 1.6035473346710205
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.37344741821289,
+        "llm_duration": 1.5876445770263672
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.96110010147095,
+        "llm_duration": 0.8048193454742432
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.76592707633972,
+        "llm_duration": 1.559736728668213
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.32568335533142,
+        "llm_duration": 1.5944545269012451
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.92014527320862,
+        "llm_duration": 1.5717647075653076
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran organ hati melebihi ukuran normalnya",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.6498486995697,
+        "llm_duration": 1.5536258220672607
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada hati atau organ",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.20348310470581,
+        "llm_duration": 1.5788025856018066
+      }
+    ],
+    [
+      {
+        "symptom": "kantong",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.782299757003784,
+        "llm_duration": 0.8408076763153076
+      }
+    ],
+    [
+      {
+        "symptom": "warna kulit dan mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.62311625480652,
+        "llm_duration": 0.8332598209381104
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran pada perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.45638608932495,
+        "llm_duration": 0.8078532218933105
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran pada hati atau organ di",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.26424980163574,
+        "llm_duration": 1.56416916847229
+      }
+    ],
+    [
+      {
+        "symptom": "pertumbuhan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.82842826843262,
+        "llm_duration": 0.8092944622039795
+      }
+    ],
+    [
+      {
+        "symptom": "kantong berisi nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.63774013519287,
+        "llm_duration": 1.5988373756408691
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pada perut bagian kanan atas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.2365882396698,
+        "llm_duration": 1.5855133533477783
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.8221161365509,
+        "llm_duration": 1.5235354900360107
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.5339605808258,
+        "llm_duration": 1.5837454795837402
+      }
+    ],
+    [
+      {
+        "symptom": "hepatomegali",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.11771845817566,
+        "llm_duration": 1.5731604099273682
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.69088888168335,
+        "llm_duration": 1.5727145671844482
+      }
+    ],
+    [
+      {
+        "symptom": "kantong zakar tampak membesar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.26361465454102,
+        "llm_duration": 1.585991382598877
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.84961867332458,
+        "llm_duration": 1.571427822113037
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan tumor",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.42105627059937,
+        "llm_duration": 1.5900771617889404
+      }
+    ],
+    [
+      {
+        "symptom": "kantong berisi kumpulan nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.19924831390381,
+        "llm_duration": 1.6115407943725586
+      }
+    ],
+    [
+      {
+        "symptom": "kantung berisi nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.81080031394958,
+        "llm_duration": 1.6191160678863525
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.4299304485321,
+        "llm_duration": 1.5834650993347168
+      }
+    ],
+    [
+      {
+        "symptom": "hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.01340746879578,
+        "llm_duration": 0.7943234443664551
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.80774259567261,
+        "llm_duration": 1.539860725402832
+      }
+    ],
+    [
+      {
+        "symptom": "batuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.34763145446777,
+        "llm_duration": 1.5714452266693115
+      }
+    ],
+    [
+      {
+        "symptom": "sakit maag",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.91908884048462,
+        "llm_duration": 1.5869839191436768
+      }
+    ]
+  ],
+  "steps": 37,
+  "diseases": [
+    "Hepatomegali",
+    "Abses",
+    "Abses Hati"
+  ],
+  "duration": 107.74459028244019
+}

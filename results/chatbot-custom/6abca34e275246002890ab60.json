@@ -1,0 +1,707 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eAlo, selamat siang, Dok. Saya sedang hamil 18 minggu dan mengalami keputihan berbau sejak beberapa hari terakhir. Warnanya agak putih kekuningan, jumlahnya lebih banyak dari biasanya, dan kadang terasa gatal ringan. Apakah keputihan berbau saat hamil seperti ini berbahaya untuk janin, atau bisa karena infeksi yang perlu diobati?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "puting gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.995811939239502,
+        "llm_duration": 0.8271355628967285
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.822962760925293,
+        "llm_duration": 0.09884071350097656
+      }
+    ],
+    [
+      {
+        "symptom": "parah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.921815156936646,
+        "llm_duration": 0.07834529876708984
+      }
+    ],
+    [
+      {
+        "symptom": "terbangun dari tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.000171184539795,
+        "llm_duration": 0.08310437202453613
+      }
+    ],
+    [
+      {
+        "symptom": "sulit tidur pada malam hari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.083287715911865,
+        "llm_duration": 0.07585525512695312
+      }
+    ],
+    [
+      {
+        "symptom": "kulit puting",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.159151554107666,
+        "llm_duration": 0.08533358573913574
+      }
+    ],
+    [
+      {
+        "symptom": "areola bersisik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.244494438171387,
+        "llm_duration": 0.17136359214782715
+      }
+    ],
+    [
+      {
+        "symptom": "berkerak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.415868282318115,
+        "llm_duration": 0.07056736946105957
+      }
+    ],
+    [
+      {
+        "symptom": "mengelupas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.486443519592285,
+        "llm_duration": 0.13992643356323242
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.626378774642944,
+        "llm_duration": 0.13163518905639648
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak di puting atau payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.758023262023926,
+        "llm_duration": 0.16350698471069336
+      }
+    ],
+    [
+      {
+        "symptom": "pengelupasan kulit di puting",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.23193097114563,
+        "llm_duration": 0.1780686378479004
+      }
+    ],
+    [
+      {
+        "symptom": "keluar nanah atau darah dari puting payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.410013437271118,
+        "llm_duration": 0.16856956481933594
+      }
+    ],
+    [
+      {
+        "symptom": "puting payudara tertarik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.578590393066406,
+        "llm_duration": 0.14178013801574707
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.720380306243896,
+        "llm_duration": 0.1324141025543213
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan di bawah ketiak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.852805376052856,
+        "llm_duration": 0.19556331634521484
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.048377752304077,
+        "llm_duration": 0.20897293090820312
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tajam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.25735902786255,
+        "llm_duration": 0.1935131549835205
+      }
+    ],
+    [
+      {
+        "symptom": "tertusuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.450881958007812,
+        "llm_duration": 0.10225582122802734
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.55315327644348,
+        "llm_duration": 0.20978188514709473
+      }
+    ],
+    [
+      {
+        "symptom": "bentol berwarna kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.76294732093811,
+        "llm_duration": 0.07373881340026855
+      }
+    ],
+    [
+      {
+        "symptom": "sulit tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.836695432662964,
+        "llm_duration": 0.0787811279296875
+      }
+    ],
+    [
+      {
+        "symptom": "sering terbangun saat tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.915485382080078,
+        "llm_duration": 0.1336073875427246
+      }
+    ],
+    [
+      {
+        "symptom": "sulit untuk tertidur kembali",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.04910159111023,
+        "llm_duration": 0.08300304412841797
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kualitas tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.431627988815308,
+        "llm_duration": 0.21654200553894043
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.64818239212036,
+        "llm_duration": 0.07431650161743164
+      }
+    ],
+    [
+      {
+        "symptom": "mengantuk di siang hari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.722513914108276,
+        "llm_duration": 0.153242826461792
+      }
+    ],
+    [
+      {
+        "symptom": "sulit tidur di malam hari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.875768661499023,
+        "llm_duration": 0.07921290397644043
+      }
+    ],
+    [
+      {
+        "symptom": "siklus tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.95499849319458,
+        "llm_duration": 0.07613301277160645
+      }
+    ],
+    [
+      {
+        "symptom": "bangun tidur yang tidak teratur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.031144618988037,
+        "llm_duration": 0.0797429084777832
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan tungkai yang tidak disengaja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.11090898513794,
+        "llm_duration": 0.16755342483520508
+      }
+    ],
+    [
+      {
+        "symptom": "irama napas yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.278473615646362,
+        "llm_duration": 0.1372511386871338
+      }
+    ],
+    [
+      {
+        "symptom": "ketakutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.41573429107666,
+        "llm_duration": 0.07614898681640625
+      }
+    ],
+    [
+      {
+        "symptom": "bermimpi buruk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.491893768310547,
+        "llm_duration": 0.07284307479858398
+      }
+    ],
+    [
+      {
+        "symptom": "berteriak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.564749002456665,
+        "llm_duration": 0.1303393840789795
+      }
+    ],
+    [
+      {
+        "symptom": "berjalan ketika tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.6951003074646,
+        "llm_duration": 0.07972455024719238
+      }
+    ],
+    [
+      {
+        "symptom": "mendengkur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.774845361709595,
+        "llm_duration": 0.07367181777954102
+      }
+    ],
+    [
+      {
+        "symptom": "tersedak, mengertakkan gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.848525762557983,
+        "llm_duration": 0.12929153442382812
+      }
+    ],
+    [
+      {
+        "symptom": "berhenti",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.977832317352295,
+        "llm_duration": 0.07674670219421387
+      }
+    ],
+    [
+      {
+        "symptom": "sering terbangun saat sudah tertidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.054588556289673,
+        "llm_duration": 0.1478431224822998
+      }
+    ],
+    [
+      {
+        "symptom": "sulit untuk tidur kembali",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.202443838119507,
+        "llm_duration": 0.06987762451171875
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menggerakkan badan ketika bangun tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.272337675094604,
+        "llm_duration": 0.14373421669006348
+      }
+    ],
+    [
+      {
+        "symptom": "ketindihan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.416088104248047,
+        "llm_duration": 0.07543778419494629
+      }
+    ],
+    [
+      {
+        "symptom": "sleep paralysis",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.491551637649536,
+        "llm_duration": 0.07746148109436035
+      }
+    ],
+    [
+      {
+        "symptom": "sering mengantuk di siang hari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.56902313232422,
+        "llm_duration": 0.14755582809448242
+      }
+    ],
+    [
+      {
+        "symptom": "tertidur di waktu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.71659278869629,
+        "llm_duration": 0.07644057273864746
+      }
+    ],
+    [
+      {
+        "symptom": "wajar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.793048620224,
+        "llm_duration": 0.08004903793334961
+      }
+    ],
+    [
+      {
+        "symptom": "kesemutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.873109102249146,
+        "llm_duration": 0.07654809951782227
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi yang menjalar di tangan dan kaki",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.94967007637024,
+        "llm_duration": 0.1558215618133545
+      }
+    ],
+    [
+      {
+        "symptom": "lemah otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.105512619018555,
+        "llm_duration": 0.0776679515838623
+      }
+    ],
+    [
+      {
+        "symptom": "badan lemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.183191061019897,
+        "llm_duration": 0.07586860656738281
+      }
+    ],
+    [
+      {
+        "symptom": "merasa lelah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.25907254219055,
+        "llm_duration": 0.07492446899414062
+      }
+    ],
+    [
+      {
+        "symptom": "tertidur ketika sedang mengemudi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.33401083946228,
+        "llm_duration": 0.1359102725982666
+      }
+    ],
+    [
+      {
+        "symptom": "sulit terjaga ketika sedang menonton televisi atau membaca buku",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.469932556152344,
+        "llm_duration": 0.14598608016967773
+      }
+    ],
+    [
+      {
+        "symptom": "sulit berkonsentrasi saat di sekolah, kantor, atau di rumah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.615942239761353,
+        "llm_duration": 0.14599323272705078
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan performa di tempat kerja atau sekolah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.13188815116882,
+        "llm_duration": 0.1377546787261963
+      }
+    ],
+    [
+      {
+        "symptom": "sulit mengingat sesuatu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.269657135009766,
+        "llm_duration": 0.07512712478637695
+      }
+    ],
+    [
+      {
+        "symptom": "lambat dalam merespons sesuatu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.34479880332947,
+        "llm_duration": 0.09779787063598633
+      }
+    ],
+    [
+      {
+        "symptom": "tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.44260931015015,
+        "llm_duration": 0.09012579917907715
+      }
+    ],
+    [
+      {
+        "symptom": "sering terbangun ketika sedang tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.53274655342102,
+        "llm_duration": 0.15023207664489746
+      }
+    ],
+    [
+      {
+        "symptom": "sering tertidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.683003187179565,
+        "llm_duration": 0.07193970680236816
+      }
+    ],
+    [
+      {
+        "symptom": "merasa tidak bisa bergerak atau berbicara saat bangun tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.75495433807373,
+        "llm_duration": 0.14499258995056152
+      }
+    ],
+    [
+      {
+        "symptom": "sleep apnea",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.89996409416199,
+        "llm_duration": 0.14139413833618164
+      }
+    ]
+  ],
+  "steps": 64,
+  "diseases": [
+    "Gangguan Tidur",
+    "Sleep Paralysis",
+    "Insomnia"
+  ],
+  "duration": 45.55544328689575
+}

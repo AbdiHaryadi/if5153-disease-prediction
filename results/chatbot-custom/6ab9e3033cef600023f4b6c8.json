@@ -1,0 +1,432 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eMasturbasi pada perempuan apakah bisa menimbulkan efek buruk kalau dilakukan cukup sering, Dok? Saya perempuan usia 24 tahun, dan akhir-akhir ini masturbasi beberapa kali dalam seminggu karena stres. Setelah itu kadang muncul rasa bersalah dan takut apakah bisa memengaruhi kesuburan, siklus haid, atau kesehatan organ intim. Apakah kebiasaan ini masih termasuk normal?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.60350513458252,
+        "llm_duration": 2.462210178375244
+      }
+    ],
+    [
+      {
+        "symptom": "tidak bisa ereksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.06572198867798,
+        "llm_duration": 2.383155107498169
+      }
+    ],
+    [
+      {
+        "symptom": "tidak mampu mempertahankan ereksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.448885917663574,
+        "llm_duration": 2.448173999786377
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.257540464401245,
+        "llm_duration": 1.5555484294891357
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.8131058216095,
+        "llm_duration": 2.4083714485168457
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.22148442268372,
+        "llm_duration": 2.3754630088806152
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.59695672988892,
+        "llm_duration": 2.3858397006988525
+      }
+    ],
+    [
+      {
+        "symptom": "dapat melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.34725260734558,
+        "llm_duration": 1.605545997619629
+      }
+    ],
+    [
+      {
+        "symptom": "rusaknya saluran kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.95280599594116,
+        "llm_duration": 2.436661720275879
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menunda buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.38947558403015,
+        "llm_duration": 2.422258138656616
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan kuat untuk buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.81175136566162,
+        "llm_duration": 2.4254214763641357
+      }
+    ],
+    [
+      {
+        "symptom": "kelumpuhan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.6262354850769,
+        "llm_duration": 2.3593392372131348
+      }
+    ],
+    [
+      {
+        "symptom": "kedutan otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 136.98558259010315,
+        "llm_duration": 1.5843253135681152
+      }
+    ],
+    [
+      {
+        "symptom": "otot melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 138.56991696357727,
+        "llm_duration": 1.5952777862548828
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan bicara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 140.16521072387695,
+        "llm_duration": 2.3990046977996826
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan untuk makankomplikasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.56422567367554,
+        "llm_duration": 2.419609308242798
+      }
+    ],
+    [
+      {
+        "symptom": "kekurangan nutrisi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.98384714126587,
+        "llm_duration": 2.379314661026001
+      }
+    ],
+    [
+      {
+        "symptom": "cairan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 174.71192932128906,
+        "llm_duration": 2.358755350112915
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan daya ingat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 177.07069540023804,
+        "llm_duration": 2.351050615310669
+      }
+    ],
+    [
+      {
+        "symptom": "kemampuan dalam membuat keputusan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 179.42175698280334,
+        "llm_duration": 1.6350257396697998
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan dalam bergerak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 181.05679178237915,
+        "llm_duration": 2.36820650100708
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan bernapas atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 183.4250066280365,
+        "llm_duration": 2.4054934978485107
+      }
+    ],
+    [
+      {
+        "symptom": "hipoventilasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 185.8305115699768,
+        "llm_duration": 2.373277187347412
+      }
+    ],
+    [
+      {
+        "symptom": "otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 215.60124015808105,
+        "llm_duration": 1.5787022113800049
+      }
+    ],
+    [
+      {
+        "symptom": "kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 217.17995476722717,
+        "llm_duration": 1.5887479782104492
+      }
+    ],
+    [
+      {
+        "symptom": "kram mendadak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 218.7687132358551,
+        "llm_duration": 2.3819737434387207
+      }
+    ],
+    [
+      {
+        "symptom": "sulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 221.15069913864136,
+        "llm_duration": 2.3656344413757324
+      }
+    ],
+    [
+      {
+        "symptom": "depresi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 223.51634407043457,
+        "llm_duration": 1.6042428016662598
+      }
+    ],
+    [
+      {
+        "symptom": "fobia",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 225.12060570716858,
+        "llm_duration": 1.5634050369262695
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan fungsi saraf",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 226.68402361869812,
+        "llm_duration": 2.396151304244995
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 229.08018803596497,
+        "llm_duration": 2.367792844772339
+      }
+    ],
+    [
+      {
+        "symptom": "vertigo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 231.44799733161926,
+        "llm_duration": 2.385329246520996
+      }
+    ],
+    [
+      {
+        "symptom": "otot menjadi kaku dan tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 261.18720412254333,
+        "llm_duration": 1.606363296508789
+      }
+    ],
+    [
+      {
+        "symptom": "tegang dan kaku pada otot rahang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 262.7935791015625,
+        "llm_duration": 2.3903980255126953
+      }
+    ],
+    [
+      {
+        "symptom": "tegang pada otot sekitar bibir",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 265.1839997768402,
+        "llm_duration": 2.4020252227783203
+      }
+    ],
+    [
+      {
+        "symptom": "kaku pada otot leher dan otot perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 267.58603525161743,
+        "llm_duration": 2.392709255218506
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 297.3824739456177,
+        "llm_duration": 2.3791184425354004
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 299.7616181373596,
+        "llm_duration": 2.377704620361328
+      }
+    ]
+  ],
+  "steps": 39,
+  "diseases": [
+    "Amyotrophic Lateral Sclerosis (ALS)",
+    "Stiff Person Syndrome",
+    "Tetanus"
+  ],
+  "duration": 329.5872120857239
+}

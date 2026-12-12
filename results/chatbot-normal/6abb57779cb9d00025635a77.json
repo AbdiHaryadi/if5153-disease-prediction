@@ -1,0 +1,201 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya sedang hamil 9 minggu dan sudah beberapa hari ini muntah terus saat hamil, terutama setiap habis makan atau minum. Badan jadi lemas, mulut terasa kering, dan makanan susah masuk. Apakah ini masih termasuk mual muntah hamil yang wajar, atau sudah mengarah ke hiperemesis gravidarum?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "mual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.04849863052368,
+        "llm_duration": 1.0459420680999756
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.094449043273926,
+        "llm_duration": 0.8390898704528809
+      }
+    ],
+    [
+      {
+        "symptom": "morning sickness",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.933544397354126,
+        "llm_duration": 0.7994327545166016
+      }
+    ],
+    [
+      {
+        "symptom": "nafsu makan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.73298358917236,
+        "llm_duration": 1.558642864227295
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.29163217544556,
+        "llm_duration": 0.8135678768157959
+      }
+    ],
+    [
+      {
+        "symptom": "muntah-muntah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.10520553588867,
+        "llm_duration": 0.8589656352996826
+      }
+    ],
+    [
+      {
+        "symptom": "mual muntah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.96417570114136,
+        "llm_duration": 0.8178839683532715
+      }
+    ],
+    [
+      {
+        "symptom": "sickness",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.78206825256348,
+        "llm_duration": 0.8180115222930908
+      }
+    ],
+    [
+      {
+        "symptom": "rasa ingin muntah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.7491455078125,
+        "llm_duration": 0.818967342376709
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman di perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.56811833381653,
+        "llm_duration": 0.8094649314880371
+      }
+    ],
+    [
+      {
+        "symptom": "sakit maag",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.37759470939636,
+        "llm_duration": 0.8439538478851318
+      }
+    ],
+    [
+      {
+        "symptom": "asam lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.22155404090881,
+        "llm_duration": 1.610534906387329
+      }
+    ],
+    [
+      {
+        "symptom": "isi perut naik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.83209443092346,
+        "llm_duration": 0.8139510154724121
+      }
+    ],
+    [
+      {
+        "symptom": "rasa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.64605283737183,
+        "llm_duration": 0.8276517391204834
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di dinding saluran pencernaan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.47370934486389,
+        "llm_duration": 1.6001458168029785
+      }
+    ],
+    [
+      {
+        "symptom": "khususnya lambung dan usus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.07386040687561,
+        "llm_duration": 1.6064229011535645
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.68028903007507,
+        "llm_duration": 1.5921556949615479
+      }
+    ]
+  ],
+  "steps": 18,
+  "diseases": [
+    "Mual",
+    "Morning Sickness",
+    "Muntah"
+  ],
+  "duration": 141.36583518981934
+}

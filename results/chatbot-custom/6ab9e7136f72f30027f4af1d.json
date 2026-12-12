@@ -1,0 +1,179 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo Dokter, mau bertanya. Berat badan saya naik setelah minum obat pelancar ASI sekitar 2 minggu terakhir. Saya baru melahirkan 2 bulan lalu dan minum obat tersebut karena ASI sempat seret. Nafsu makan memang jadi lebih meningkat, tapi saya khawatir kenaikan berat badan ini karena efek obat atau ada masalah hormon setelah melahirkan. Apakah obat pelancar ASI bisa menyebabkan berat badan naik?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "berat badan melebihi ukuran berat badan normal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.36780834197998,
+        "llm_duration": 0.9419412612915039
+      }
+    ],
+    [
+      {
+        "symptom": "menurunkan berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.309756517410278,
+        "llm_duration": 0.8141162395477295
+      }
+    ],
+    [
+      {
+        "symptom": "khawatir",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.123880386352539,
+        "llm_duration": 0.8432433605194092
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.967134475708008,
+        "llm_duration": 0.836317777633667
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan aktivitas fisik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.803464651107788,
+        "llm_duration": 0.8434305191040039
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan menurun",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.646915197372437,
+        "llm_duration": 0.8427438735961914
+      }
+    ],
+    [
+      {
+        "symptom": "kemandulan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.489667177200317,
+        "llm_duration": 1.5942130088806152
+      }
+    ],
+    [
+      {
+        "symptom": "makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.08388900756836,
+        "llm_duration": 0.8473255634307861
+      }
+    ],
+    [
+      {
+        "symptom": "rasa takut yang berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.931223154067993,
+        "llm_duration": 1.5955150127410889
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.526746034622192,
+        "llm_duration": 0.8228332996368408
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.349587202072144,
+        "llm_duration": 0.8385477066040039
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan pada anggota keluarga",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.18814206123352,
+        "llm_duration": 0.8154473304748535
+      }
+    ],
+    [
+      {
+        "symptom": "makan dan suasana",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.003596305847168,
+        "llm_duration": 0.8151781558990479
+      }
+    ],
+    [
+      {
+        "symptom": "pengalaman buruk terhadap makanan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.81878399848938,
+        "llm_duration": 1.5843029022216797
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan sangat berlebih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.62948656082153,
+        "llm_duration": 0.8230199813842773
+      }
+    ]
+  ],
+  "steps": 16,
+  "diseases": [
+    "Berat Badan Berlebih",
+    "Obesitas Morbid",
+    "Anoreksia Nervosa"
+  ],
+  "duration": 42.66274452209473
+}

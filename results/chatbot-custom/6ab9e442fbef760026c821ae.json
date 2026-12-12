@@ -1,0 +1,410 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSiang, Dok, saya perempuan umur 42 tahun. Saya didiagnosis ada tumor kelenjar air liur setelah USG karena muncul benjolan di bawah telinga. Ukurannya belum besar dan tidak terlalu nyeri, tapi saya khawatir jika operasi bisa mengenai saraf wajah. Apakah terapi non-operasi untuk tumor kelenjar air liur bisa menjadi pilihan, atau operasi tetap biasanya dianjurkan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "benjolan abnormal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.741201877593994,
+        "llm_duration": 2.126655101776123
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.867862939834595,
+        "llm_duration": 1.847238302230835
+      }
+    ],
+    [
+      {
+        "symptom": "kutil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.71511387825012,
+        "llm_duration": 2.8341758251190186
+      }
+    ],
+    [
+      {
+        "symptom": "tahi lalat dengan bentuk dan ukuran yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.54930281639099,
+        "llm_duration": 2.9595303535461426
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.50883960723877,
+        "llm_duration": 2.8174221515655518
+      }
+    ],
+    [
+      {
+        "symptom": "aliran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.93411755561829,
+        "llm_duration": 1.8660767078399658
+      }
+    ],
+    [
+      {
+        "symptom": "kematian jaringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.80020928382874,
+        "llm_duration": 3.04705810546875
+      }
+    ],
+    [
+      {
+        "symptom": "robekan pada otot perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.84727501869202,
+        "llm_duration": 2.991525650024414
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan pada fibroma",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.83880972862244,
+        "llm_duration": 2.9201767444610596
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.29249286651611,
+        "llm_duration": 2.934364080429077
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pembuluh darah di ujung usus besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.22687292098999,
+        "llm_duration": 3.0981380939483643
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada sistem pencernaan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.32501864433289,
+        "llm_duration": 2.970428228378296
+      }
+    ],
+    [
+      {
+        "symptom": "besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 133.29545903205872,
+        "llm_duration": 2.942530632019043
+      }
+    ],
+    [
+      {
+        "symptom": "anus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 136.23799800872803,
+        "llm_duration": 3.3081753253936768
+      }
+    ],
+    [
+      {
+        "symptom": "buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.54618334770203,
+        "llm_duration": 2.983377695083618
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.52956914901733,
+        "llm_duration": 1.906785249710083
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.43636274337769,
+        "llm_duration": 2.9741506576538086
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.41052985191345,
+        "llm_duration": 2.9845168590545654
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan atau",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 183.94785690307617,
+        "llm_duration": 1.8808586597442627
+      }
+    ],
+    [
+      {
+        "symptom": "bintik berwarna kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 185.8287239074707,
+        "llm_duration": 2.90519118309021
+      }
+    ],
+    [
+      {
+        "symptom": "mata yang kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 188.7339243888855,
+        "llm_duration": 2.9564452171325684
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 191.6903781890869,
+        "llm_duration": 2.9107666015625
+      }
+    ],
+    [
+      {
+        "symptom": "darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 228.15107583999634,
+        "llm_duration": 2.8822529315948486
+      }
+    ],
+    [
+      {
+        "symptom": "nanah di kelopak mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 231.0333378314972,
+        "llm_duration": 3.007993698120117
+      }
+    ],
+    [
+      {
+        "symptom": "lesi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 234.04134917259216,
+        "llm_duration": 3.2484140396118164
+      }
+    ],
+    [
+      {
+        "symptom": "bergerak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 237.2897753715515,
+        "llm_duration": 2.932278871536255
+      }
+    ],
+    [
+      {
+        "symptom": "yang berdebu",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 273.8174378871918,
+        "llm_duration": 2.960385799407959
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan tumor",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 310.36755299568176,
+        "llm_duration": 1.871070146560669
+      }
+    ],
+    [
+      {
+        "symptom": "gusi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 312.2386403083801,
+        "llm_duration": 2.987581729888916
+      }
+    ],
+    [
+      {
+        "symptom": "sering tergigit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 315.2262353897095,
+        "llm_duration": 2.88661527633667
+      }
+    ],
+    [
+      {
+        "symptom": "gusi berdarah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 318.1128680706024,
+        "llm_duration": 2.9073233604431152
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan yang berdenyut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 354.60888624191284,
+        "llm_duration": 2.8955070972442627
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 357.5044062137604,
+        "llm_duration": 2.86301589012146
+      }
+    ],
+    [
+      {
+        "symptom": "bercak merah atau putih di gusi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 360.3674328327179,
+        "llm_duration": 2.9424796104431152
+      }
+    ],
+    [
+      {
+        "symptom": "keluar cairan atau darah dari benjolan di gusi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 363.30992317199707,
+        "llm_duration": 2.929560899734497
+      }
+    ],
+    [
+      {
+        "symptom": "sulit makan dan membuka mulut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 366.2394971847534,
+        "llm_duration": 2.974761486053467
+      }
+    ]
+  ],
+  "steps": 37,
+  "diseases": [
+    "Tumor",
+    "Hernia",
+    "Tumor Gusi"
+  ],
+  "duration": 402.85220766067505
+}

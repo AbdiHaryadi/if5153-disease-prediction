@@ -1,0 +1,553 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eAlo, selamat siang, Dok. Saya pria usia 43 tahun. Keluhan saya setelah olahraga lari dan latihan kaki, muncul rasa nyeri di area antara anus dan skrotum. Nyeri ini muncul terutama saat duduk atau jongkok, tetapi berkurang kalau berbaring. Saya tidak demam dan tidak ada keluhan keluar cairan, tapi saya khawatir apakah ini berhubungan dengan prostat, saraf terjepit, atau cedera otot.\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "nyeri anus",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 4.938415765762329,
+        "llm_duration": 0.7490839958190918
+      }
+    ],
+    [
+      {
+        "symptom": "proctalgia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 5.687503814697266,
+        "llm_duration": 1.229898452758789
+      }
+    ],
+    [
+      {
+        "symptom": "sakit di bagian anus atau rektum",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 6.917406320571899,
+        "llm_duration": 0.6257262229919434
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.543137073516846,
+        "llm_duration": 0.6092891693115234
+      }
+    ],
+    [
+      {
+        "symptom": "sulit bab",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.152430295944214,
+        "llm_duration": 1.2184362411499023
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.370871305465698,
+        "llm_duration": 1.194192886352539
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.565068483352661,
+        "llm_duration": 1.2327089309692383
+      }
+    ],
+    [
+      {
+        "symptom": "keluar cairan dari anus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.797783851623535,
+        "llm_duration": 1.2168684005737305
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan dari rektum",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.014657258987427,
+        "llm_duration": 1.174225091934204
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.188887596130371,
+        "llm_duration": 1.2095069885253906
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.398400068283081,
+        "llm_duration": 1.2332775592803955
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.631682872772217,
+        "llm_duration": 1.2513821125030518
+      }
+    ],
+    [
+      {
+        "symptom": "penis gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.88306999206543,
+        "llm_duration": 1.2344210147857666
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.117496013641357,
+        "llm_duration": 1.2517991065979004
+      }
+    ],
+    [
+      {
+        "symptom": "kutil kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.369301080703735,
+        "llm_duration": 1.224377155303955
+      }
+    ],
+    [
+      {
+        "symptom": "penis lecet",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.59368324279785,
+        "llm_duration": 1.2056787014007568
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.79936718940735,
+        "llm_duration": 1.2205612659454346
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.01993417739868,
+        "llm_duration": 1.2593777179718018
+      }
+    ],
+    [
+      {
+        "symptom": "rasa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.279317140579224,
+        "llm_duration": 0.6371636390686035
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada dinding usus besar bagian akhir (rektum",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.559767484664917,
+        "llm_duration": 1.2650914192199707
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.824865102767944,
+        "llm_duration": 1.23032546043396
+      }
+    ],
+    [
+      {
+        "symptom": "perut mulas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.055196046829224,
+        "llm_duration": 1.25913667678833
+      }
+    ],
+    [
+      {
+        "symptom": "sakit perut dan dubur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.31433892250061,
+        "llm_duration": 0.6395256519317627
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.95386981964111,
+        "llm_duration": 1.2272839546203613
+      }
+    ],
+    [
+      {
+        "symptom": "bab berdarah dan berlendir",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.18115973472595,
+        "llm_duration": 1.204916000366211
+      }
+    ],
+    [
+      {
+        "symptom": "rektum",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.3860867023468,
+        "llm_duration": 1.2195019721984863
+      }
+    ],
+    [
+      {
+        "symptom": "borok",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.60559439659119,
+        "llm_duration": 1.2564737796783447
+      }
+    ],
+    [
+      {
+        "symptom": "luka di sekitar organ kelamin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.86207365989685,
+        "llm_duration": 0.63791823387146
+      }
+    ],
+    [
+      {
+        "symptom": "anus gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.49999737739563,
+        "llm_duration": 1.2289650440216064
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.728967905044556,
+        "llm_duration": 0.650824785232544
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di lubang anus atau dubur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.379798412323,
+        "llm_duration": 1.22249436378479
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.602298736572266,
+        "llm_duration": 1.2453534603118896
+      }
+    ],
+    [
+      {
+        "symptom": "ruam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.84765887260437,
+        "llm_duration": 1.2486522197723389
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.096317291259766,
+        "llm_duration": 1.2179796695709229
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.31430411338806,
+        "llm_duration": 1.2188692092895508
+      }
+    ],
+    [
+      {
+        "symptom": "sakit perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.203054666519165,
+        "llm_duration": 1.249748706817627
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.45280957221985,
+        "llm_duration": 0.6558880805969238
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri yang muncul di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.10870432853699,
+        "llm_duration": 1.263575553894043
+      }
+    ],
+    [
+      {
+        "symptom": "kram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.372286558151245,
+        "llm_duration": 1.2284197807312012
+      }
+    ],
+    [
+      {
+        "symptom": "mulas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.6007137298584,
+        "llm_duration": 1.2259392738342285
+      }
+    ],
+    [
+      {
+        "symptom": "tertusuk di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.82665944099426,
+        "llm_duration": 1.2190065383911133
+      }
+    ],
+    [
+      {
+        "symptom": "tiba-tiba",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.04567241668701,
+        "llm_duration": 0.6279902458190918
+      }
+    ],
+    [
+      {
+        "symptom": "sakit perut ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.6736695766449,
+        "llm_duration": 1.2158560752868652
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri anus atau dubur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.590367555618286,
+        "llm_duration": 0.6141877174377441
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan dari anus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.20456218719482,
+        "llm_duration": 1.2219207286834717
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di anus",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.42648983001709,
+        "llm_duration": 0.6694903373718262
+      }
+    ],
+    [
+      {
+        "symptom": "luka robek",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.09598636627197,
+        "llm_duration": 1.2137868404388428
+      }
+    ],
+    [
+      {
+        "symptom": "abses",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.30977964401245,
+        "llm_duration": 1.2338454723358154
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan tertentu",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.54363346099854,
+        "llm_duration": 1.2123229503631592
+      }
+    ]
+  ],
+  "steps": 50,
+  "diseases": [
+    "Anus Gatal",
+    "Sakit Perut",
+    "Proctalgia Fugax"
+  ],
+  "duration": 73.43848705291748
+}

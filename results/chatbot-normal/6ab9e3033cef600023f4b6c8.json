@@ -1,0 +1,333 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eMasturbasi pada perempuan apakah bisa menimbulkan efek buruk kalau dilakukan cukup sering, Dok? Saya perempuan usia 24 tahun, dan akhir-akhir ini masturbasi beberapa kali dalam seminggu karena stres. Setelah itu kadang muncul rasa bersalah dan takut apakah bisa memengaruhi kesuburan, siklus haid, atau kesehatan organ intim. Apakah kebiasaan ini masih termasuk normal?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.427557945251465,
+        "llm_duration": 3.8600573539733887
+      }
+    ],
+    [
+      {
+        "symptom": "tidak bisa ereksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.28761959075928,
+        "llm_duration": 3.8389198780059814
+      }
+    ],
+    [
+      {
+        "symptom": "tidak mampu mempertahankan ereksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.126545429229736,
+        "llm_duration": 3.7617220878601074
+      }
+    ],
+    [
+      {
+        "symptom": "psikologis",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.88827586174011,
+        "llm_duration": 2.4638307094573975
+      }
+    ],
+    [
+      {
+        "symptom": "masalah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.35211110115051,
+        "llm_duration": 2.4183130264282227
+      }
+    ],
+    [
+      {
+        "symptom": "terpuaskan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.7704291343689,
+        "llm_duration": 2.4413692951202393
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.21180295944214,
+        "llm_duration": 3.719209671020508
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.93101787567139,
+        "llm_duration": 3.6940879821777344
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan kerja organ jantung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.62511110305786,
+        "llm_duration": 3.6724047660827637
+      }
+    ],
+    [
+      {
+        "symptom": "hilangnya hasrat seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.29752111434937,
+        "llm_duration": 2.4508159160614014
+      }
+    ],
+    [
+      {
+        "symptom": "kehilangan atau turunnya hasrat untuk berhubungan seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.74834179878235,
+        "llm_duration": 2.4847915172576904
+      }
+    ],
+    [
+      {
+        "symptom": "laki-laki",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.23313856124878,
+        "llm_duration": 2.4446022510528564
+      }
+    ],
+    [
+      {
+        "symptom": "ereksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.6777458190918,
+        "llm_duration": 2.4215352535247803
+      }
+    ],
+    [
+      {
+        "symptom": "ejakulasi terlalu cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.09928607940674,
+        "llm_duration": 3.670534372329712
+      }
+    ],
+    [
+      {
+        "symptom": "ejakulasi dini",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.76982617378235,
+        "llm_duration": 3.6988492012023926
+      }
+    ],
+    [
+      {
+        "symptom": "terlalu lama",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.46868085861206,
+        "llm_duration": 3.6637673377990723
+      }
+    ],
+    [
+      {
+        "symptom": "berhubungan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.13245344161987,
+        "llm_duration": 2.423672676086426
+      }
+    ],
+    [
+      {
+        "symptom": "rangsangan seksual yang kuat dan berulang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 121.92890048027039,
+        "llm_duration": 2.4763965606689453
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan seks",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.40530705451965,
+        "llm_duration": 2.466245174407959
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan seksualnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.87155747413635,
+        "llm_duration": 2.4571382999420166
+      }
+    ],
+    [
+      {
+        "symptom": "hasrat seksual yang ekstrem",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 129.3287012577057,
+        "llm_duration": 2.4343068599700928
+      }
+    ],
+    [
+      {
+        "symptom": "perilaku agresif",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 131.7630136013031,
+        "llm_duration": 2.472677707672119
+      }
+    ],
+    [
+      {
+        "symptom": "alat kelaminnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 168.70002722740173,
+        "llm_duration": 2.4750208854675293
+      }
+    ],
+    [
+      {
+        "symptom": "seksual terhadap anak-anak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 171.175053358078,
+        "llm_duration": 3.872044563293457
+      }
+    ],
+    [
+      {
+        "symptom": "perilaku eksibionis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 175.0471031665802,
+        "llm_duration": 3.697307825088501
+      }
+    ],
+    [
+      {
+        "symptom": "gairah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 178.74441647529602,
+        "llm_duration": 2.437286376953125
+      }
+    ],
+    [
+      {
+        "symptom": "kepuasan seksual yang kuat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 181.1817078590393,
+        "llm_duration": 2.447502851486206
+      }
+    ],
+    [
+      {
+        "symptom": "perilaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 183.62921714782715,
+        "llm_duration": 2.465639114379883
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 186.09486198425293,
+        "llm_duration": 2.4360101222991943
+      }
+    ]
+  ],
+  "steps": 30,
+  "diseases": [
+    "Kelainan Seksual",
+    "Disfungsi Seksual",
+    "Eksibisionis"
+  ],
+  "duration": 222.8893051147461
+}

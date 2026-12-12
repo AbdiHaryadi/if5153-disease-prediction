@@ -1,0 +1,806 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHipnoterapi untuk mengurangi kebiasaan menggigit kuku apakah cukup efektif, Dok? Saya perempuan usia 32 tahun, saya sudah punya kebiasaan ini sejak remaja, terutama saat sedang cemas, banyak pikiran, atau menunggu sesuatu. Kuku jadi sering pendek, kulit sekitar kuku kadang perih, dan saya sulit berhenti meski sudah mencoba mengalihkan perhatian. Apakah hipnoterapi bisa membantu mengurangi kebiasaan ini?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "puting gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.076600074768066,
+        "llm_duration": 0.763880729675293
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.840485334396362,
+        "llm_duration": 1.3094923496246338
+      }
+    ],
+    [
+      {
+        "symptom": "parah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.149982690811157,
+        "llm_duration": 0.6861357688903809
+      }
+    ],
+    [
+      {
+        "symptom": "terbangun dari tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.836122751235962,
+        "llm_duration": 0.6999025344848633
+      }
+    ],
+    [
+      {
+        "symptom": "sulit tidur pada malam hari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.536029815673828,
+        "llm_duration": 0.6969807147979736
+      }
+    ],
+    [
+      {
+        "symptom": "kulit puting",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.233014822006226,
+        "llm_duration": 0.7079768180847168
+      }
+    ],
+    [
+      {
+        "symptom": "areola bersisik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.940996408462524,
+        "llm_duration": 1.3816990852355957
+      }
+    ],
+    [
+      {
+        "symptom": "berkerak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.32270073890686,
+        "llm_duration": 0.6916956901550293
+      }
+    ],
+    [
+      {
+        "symptom": "mengelupas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.01440167427063,
+        "llm_duration": 0.6887533664703369
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.70315980911255,
+        "llm_duration": 0.6957674026489258
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak di puting atau payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.398932456970215,
+        "llm_duration": 1.3142869472503662
+      }
+    ],
+    [
+      {
+        "symptom": "pengelupasan kulit di puting",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.7132248878479,
+        "llm_duration": 1.3012728691101074
+      }
+    ],
+    [
+      {
+        "symptom": "keluar nanah atau darah dari puting payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.01450228691101,
+        "llm_duration": 1.345139741897583
+      }
+    ],
+    [
+      {
+        "symptom": "puting payudara tertarik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.359646797180176,
+        "llm_duration": 1.3055906295776367
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.66524267196655,
+        "llm_duration": 0.6777002811431885
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan di bawah ketiak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.34294819831848,
+        "llm_duration": 1.3139960765838623
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.65694975852966,
+        "llm_duration": 0.67793869972229
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tajam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.33489418029785,
+        "llm_duration": 0.6900348663330078
+      }
+    ],
+    [
+      {
+        "symptom": "tertusuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.02493405342102,
+        "llm_duration": 0.6931173801422119
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.71805667877197,
+        "llm_duration": 0.6925787925720215
+      }
+    ],
+    [
+      {
+        "symptom": "kulit yang melepuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.410640478134155,
+        "llm_duration": 1.374326467514038
+      }
+    ],
+    [
+      {
+        "symptom": "luka bakar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.78497242927551,
+        "llm_duration": 0.6980462074279785
+      }
+    ],
+    [
+      {
+        "symptom": "perih di kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.48302388191223,
+        "llm_duration": 0.6773598194122314
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman pada mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.160388708114624,
+        "llm_duration": 0.7315030097961426
+      }
+    ],
+    [
+      {
+        "symptom": "reaksi sistem imun yang berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.891897678375244,
+        "llm_duration": 1.3294663429260254
+      }
+    ],
+    [
+      {
+        "symptom": "mati",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.22136974334717,
+        "llm_duration": 0.6793556213378906
+      }
+    ],
+    [
+      {
+        "symptom": "luka pada mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.90073084831238,
+        "llm_duration": 0.6989617347717285
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.599698543548584,
+        "llm_duration": 0.6912832260131836
+      }
+    ],
+    [
+      {
+        "symptom": "ketidakrataan warna kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.290987491607666,
+        "llm_duration": 1.2885663509368896
+      }
+    ],
+    [
+      {
+        "symptom": "pembekuan darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.57955980300903,
+        "llm_duration": 1.32444167137146
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.90400695800781,
+        "llm_duration": 0.6895143985748291
+      }
+    ],
+    [
+      {
+        "symptom": "kebutaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.59352707862854,
+        "llm_duration": 0.7226114273071289
+      }
+    ],
+    [
+      {
+        "symptom": "pernapasan yang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.31614422798157,
+        "llm_duration": 0.7075960636138916
+      }
+    ],
+    [
+      {
+        "symptom": "cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.02374625205994,
+        "llm_duration": 0.7247238159179688
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.74847650527954,
+        "llm_duration": 0.7544670104980469
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdegup cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.502949953079224,
+        "llm_duration": 0.742809534072876
+      }
+    ],
+    [
+      {
+        "symptom": "pusing",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.24576544761658,
+        "llm_duration": 0.7474524974822998
+      }
+    ],
+    [
+      {
+        "symptom": "pingsan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.99322462081909,
+        "llm_duration": 0.7382521629333496
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.7314829826355,
+        "llm_duration": 1.3906795978546143
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan keseimbangan asam dan basa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.12216854095459,
+        "llm_duration": 0.7207086086273193
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kualitas hidup",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.84288287162781,
+        "llm_duration": 0.720339298248291
+      }
+    ],
+    [
+      {
+        "symptom": "sesak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.56322908401489,
+        "llm_duration": 0.706592321395874
+      }
+    ],
+    [
+      {
+        "symptom": "cemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.26982760429382,
+        "llm_duration": 0.7285501956939697
+      }
+    ],
+    [
+      {
+        "symptom": "pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.6748046875,
+        "llm_duration": 0.7250552177429199
+      }
+    ],
+    [
+      {
+        "symptom": "ruam kulit yang gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.3998658657074,
+        "llm_duration": 1.3981783390045166
+      }
+    ],
+    [
+      {
+        "symptom": "debu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.79805088043213,
+        "llm_duration": 0.727294921875
+      }
+    ],
+    [
+      {
+        "symptom": "bulu hewan peliharaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.5253517627716,
+        "llm_duration": 0.7338526248931885
+      }
+    ],
+    [
+      {
+        "symptom": "kacang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.25921058654785,
+        "llm_duration": 0.7366015911102295
+      }
+    ],
+    [
+      {
+        "symptom": "serangga",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.99581861495972,
+        "llm_duration": 0.740154504776001
+      }
+    ],
+    [
+      {
+        "symptom": "bersin-bersin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.73597979545593,
+        "llm_duration": 0.7357800006866455
+      }
+    ],
+    [
+      {
+        "symptom": "hidung berair",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.47176671028137,
+        "llm_duration": 0.7426712512969971
+      }
+    ],
+    [
+      {
+        "symptom": "mata memerah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.21444416046143,
+        "llm_duration": 0.7353665828704834
+      }
+    ],
+    [
+      {
+        "symptom": "mata bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.94981718063354,
+        "llm_duration": 0.715522050857544
+      }
+    ],
+    [
+      {
+        "symptom": "ruam kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.66534614562988,
+        "llm_duration": 0.7267894744873047
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.3921422958374,
+        "llm_duration": 0.7199182510375977
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.11206650733948,
+        "llm_duration": 0.7428624629974365
+      }
+    ],
+    [
+      {
+        "symptom": "berdenyut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.85493516921997,
+        "llm_duration": 0.7395734786987305
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi seperti tertusuk pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.59451532363892,
+        "llm_duration": 0.7310304641723633
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata ringan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.32555270195007,
+        "llm_duration": 0.7036333084106445
+      }
+    ],
+    [
+      {
+        "symptom": "memerah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.02919220924377,
+        "llm_duration": 0.6888847351074219
+      }
+    ],
+    [
+      {
+        "symptom": "sensitif terhadap cahaya",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.71808362007141,
+        "llm_duration": 1.3501102924346924
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan buram",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.06820130348206,
+        "llm_duration": 0.7042388916015625
+      }
+    ],
+    [
+      {
+        "symptom": "mata berair",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.48431444168091,
+        "llm_duration": 0.7002520561218262
+      }
+    ],
+    [
+      {
+        "symptom": "kejang-kejang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.18457198143005,
+        "llm_duration": 0.7579665184020996
+      }
+    ],
+    [
+      {
+        "symptom": "tidak sadarkan diri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.94254541397095,
+        "llm_duration": 0.7412490844726562
+      }
+    ],
+    [
+      {
+        "symptom": "keracunan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.68380212783813,
+        "llm_duration": 1.3782744407653809
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.06208372116089,
+        "llm_duration": 1.3379836082458496
+      }
+    ],
+    [
+      {
+        "symptom": "racun",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.4000735282898,
+        "llm_duration": 0.7116613388061523
+      }
+    ],
+    [
+      {
+        "symptom": "gagal napas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.11174201965332,
+        "llm_duration": 0.7248907089233398
+      }
+    ],
+    [
+      {
+        "symptom": "kelumpuhan otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.83663892745972,
+        "llm_duration": 0.7094695568084717
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan konsentrasi dan daya ingat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.54611492156982,
+        "llm_duration": 0.7298769950866699
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kualitas sperma",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.27599835395813,
+        "llm_duration": 1.3738930225372314
+      }
+    ]
+  ],
+  "steps": 73,
+  "diseases": [
+    "Sakit Mata",
+    "Alergi",
+    "Keracunan Insektisida"
+  ],
+  "duration": 108.3764374256134
+}

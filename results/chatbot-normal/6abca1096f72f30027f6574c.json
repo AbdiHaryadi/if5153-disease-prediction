@@ -1,0 +1,333 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, apakah operasi katarak pada pasien diabetes aman dilakukan? Ayah saya usia 62 tahun, beliau punya diabetes sejak lama dan sekarang penglihatannya makin buram karena katarak. Gula darahnya kadang masih naik turun, jadi kami khawatir apakah operasi bisa tetap dilakukan atau harus menunggu gula darah stabil dulu.\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "gangguan pada mata untuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.181713104248047,
+        "llm_duration": 1.5988011360168457
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.780518531799316,
+        "llm_duration": 1.5321967601776123
+      }
+    ],
+    [
+      {
+        "symptom": "buram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.31272006034851,
+        "llm_duration": 1.5781302452087402
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan refraksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.890855073928833,
+        "llm_duration": 1.5544490814208984
+      }
+    ],
+    [
+      {
+        "symptom": "rabun jauh rabun jauh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.445310115814209,
+        "llm_duration": 1.5140581130981445
+      }
+    ],
+    [
+      {
+        "symptom": "refraksi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.95937728881836,
+        "llm_duration": 1.4595837593078613
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan menjadi samar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.418968439102173,
+        "llm_duration": 1.4271306991577148
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan kabur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.84610652923584,
+        "llm_duration": 1.4939587116241455
+      }
+    ],
+    [
+      {
+        "symptom": "tidak fokus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.340070247650146,
+        "llm_duration": 1.4144017696380615
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan ganda",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.754477977752686,
+        "llm_duration": 1.451852798461914
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.206337213516235,
+        "llm_duration": 1.4187605381011963
+      }
+    ],
+    [
+      {
+        "symptom": "sulit berkonsentrasi saat belajar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.625102519989014,
+        "llm_duration": 1.4496381282806396
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kemampuan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.074747323989868,
+        "llm_duration": 1.4748973846435547
+      }
+    ],
+    [
+      {
+        "symptom": "kadar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.549651622772217,
+        "llm_duration": 1.4408466815948486
+      }
+    ],
+    [
+      {
+        "symptom": "tingginya kadar gula di dalam darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.9905047416687,
+        "llm_duration": 1.452030897140503
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.228744983673096,
+        "llm_duration": 1.4946069717407227
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.72336149215698,
+        "llm_duration": 1.528364658355713
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.25173211097717,
+        "llm_duration": 1.4988055229187012
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.750545263290405,
+        "llm_duration": 1.5134730339050293
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.26402831077576,
+        "llm_duration": 1.4766936302185059
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.74072813987732,
+        "llm_duration": 1.5081145763397217
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.2488477230072,
+        "llm_duration": 1.475005865097046
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada organ hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.72386026382446,
+        "llm_duration": 1.4762616157531738
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.20012831687927,
+        "llm_duration": 1.5199761390686035
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.720114946365356,
+        "llm_duration": 1.487978458404541
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.208099365234375,
+        "llm_duration": 1.4806127548217773
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.68871879577637,
+        "llm_duration": 1.5321564674377441
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.22088146209717,
+        "llm_duration": 1.505828857421875
+      }
+    ],
+    [
+      {
+        "symptom": "penyakit kuning",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.72671675682068,
+        "llm_duration": 1.4982819557189941
+      }
+    ]
+  ],
+  "steps": 30,
+  "diseases": [
+    "Hepatitis E",
+    "Hepatitis",
+    "Hepatitis B"
+  ],
+  "duration": 61.009987592697144
+}

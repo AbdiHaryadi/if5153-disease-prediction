@@ -1,0 +1,278 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo Dokter, saya pria umur 30 tahun. Gusi saya sering berdarah saat menyikat gigi, lalu beberapa bulan ini terasa makin turun dan ada gigi yang mulai goyang. Dokter gigi sempat menyebut kemungkinan periodontitis progresif karena kerusakan gusinya cepat bertambah. Apakah kondisi seperti ini masih bisa dikendalikan agar gigi tidak tanggal?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "endapan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.04030895233154,
+        "llm_duration": 3.3770601749420166
+      }
+    ],
+    [
+      {
+        "symptom": "gigi goyang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.41737604141235,
+        "llm_duration": 2.829617977142334
+      }
+    ],
+    [
+      {
+        "symptom": "tanggal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.24700355529785,
+        "llm_duration": 4.385743618011475
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.63275361061096,
+        "llm_duration": 4.4726479053497314
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di gigi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.10540843009949,
+        "llm_duration": 3.296926259994507
+      }
+    ],
+    [
+      {
+        "symptom": "mulut kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.40234160423279,
+        "llm_duration": 4.334677696228027
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan plak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.737027168273926,
+        "llm_duration": 3.27011775970459
+      }
+    ],
+    [
+      {
+        "symptom": "karang gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.007152795791626,
+        "llm_duration": 4.388515472412109
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di gusi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.39567732810974,
+        "llm_duration": 3.354130506515503
+      }
+    ],
+    [
+      {
+        "symptom": "bakteri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.74981880187988,
+        "llm_duration": 4.372282028198242
+      }
+    ],
+    [
+      {
+        "symptom": "berlubang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.12210869789124,
+        "llm_duration": 4.346920728683472
+      }
+    ],
+    [
+      {
+        "symptom": "tidak rata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.46903681755066,
+        "llm_duration": 2.8005518913269043
+      }
+    ],
+    [
+      {
+        "symptom": "gusi berdarah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.26959776878357,
+        "llm_duration": 3.263414144515991
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gusi di sekitar gigi bungsu yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.53301954269409,
+        "llm_duration": 5.170832395553589
+      }
+    ],
+    [
+      {
+        "symptom": "tumbuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.70386147499084,
+        "llm_duration": 2.828766107559204
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.53264284133911,
+        "llm_duration": 4.397927761077881
+      }
+    ],
+    [
+      {
+        "symptom": "celah antara operkulum dan gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.930579662323,
+        "llm_duration": 5.005498886108398
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan di sekitar gigi geraham",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.93609142303467,
+        "llm_duration": 5.413585901260376
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada gusi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.10622787475586,
+        "llm_duration": 3.3180837631225586
+      }
+    ],
+    [
+      {
+        "symptom": "memerahnya gusi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.42432188987732,
+        "llm_duration": 3.297292709350586
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan gigi dan gusi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 145.7216227054596,
+        "llm_duration": 3.3737123012542725
+      }
+    ],
+    [
+      {
+        "symptom": "gusi bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 149.09534311294556,
+        "llm_duration": 4.9110612869262695
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan abnormal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 187.68439269065857,
+        "llm_duration": 4.459263801574707
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan pada fibroma",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 192.14366507530212,
+        "llm_duration": 4.882514715194702
+      }
+    ]
+  ],
+  "steps": 25,
+  "diseases": [
+    "Radang Gusi",
+    "Gusi Berdarah",
+    "Periodontitis"
+  ],
+  "duration": 230.86721992492676
+}

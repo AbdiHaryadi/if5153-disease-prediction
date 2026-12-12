@@ -1,0 +1,707 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eBerapa lama gips dipasang pada patah pergelangan tangan, Dok? Saya pria usia 36 tahun, saya baru 1 minggu pakai gips setelah jatuh dari motor dan hasil rontgen katanya ada retak di pergelangan. Nyeri sudah agak berkurang, tapi tangan masih terasa kaku dan sulit digerakkan. Saya ingin tahu kapan biasanya gips bisa dilepas dan apakah perlu rontgen ulang dulu?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.8365843296051,
+        "llm_duration": 0.7882611751556396
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.62484955787659,
+        "llm_duration": 1.4051291942596436
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.029983043670654,
+        "llm_duration": 1.4047479629516602
+      }
+    ],
+    [
+      {
+        "symptom": "lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.434736251831055,
+        "llm_duration": 0.7737576961517334
+      }
+    ],
+    [
+      {
+        "symptom": "terasa kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.20849895477295,
+        "llm_duration": 0.7736155986785889
+      }
+    ],
+    [
+      {
+        "symptom": "sulit diluruskan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.9821195602417,
+        "llm_duration": 0.8176069259643555
+      }
+    ],
+    [
+      {
+        "symptom": "lutut bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.79973125457764,
+        "llm_duration": 1.3996062278747559
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan sendi lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.199342489242554,
+        "llm_duration": 1.3678576946258545
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan bentuk tungkai",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.5672173500061,
+        "llm_duration": 0.7520041465759277
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.31922698020935,
+        "llm_duration": 0.8380641937255859
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.15729880332947,
+        "llm_duration": 0.7843794822692871
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.941683530807495,
+        "llm_duration": 1.4511585235595703
+      }
+    ],
+    [
+      {
+        "symptom": "lebam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.392847299575806,
+        "llm_duration": 0.7529523372650146
+      }
+    ],
+    [
+      {
+        "symptom": "pada",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.14580464363098,
+        "llm_duration": 0.7545697689056396
+      }
+    ],
+    [
+      {
+        "symptom": "kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.9003791809082,
+        "llm_duration": 1.439145565032959
+      }
+    ],
+    [
+      {
+        "symptom": "menjadi hangat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.339529514312744,
+        "llm_duration": 1.3979060649871826
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan pada bentuk sendi lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.737441062927246,
+        "llm_duration": 1.4169394969940186
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan gerak dan kaku pada lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.154386043548584,
+        "llm_duration": 1.4335911273956299
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.587982416152954,
+        "llm_duration": 0.7476117610931396
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit pada pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.335599422454834,
+        "llm_duration": 0.7514114379882812
+      }
+    ],
+    [
+      {
+        "symptom": "pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.087016105651855,
+        "llm_duration": 0.7467126846313477
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.83373427391052,
+        "llm_duration": 0.7598533630371094
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.59359288215637,
+        "llm_duration": 0.7559914588928223
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.349589347839355,
+        "llm_duration": 1.4062044620513916
+      }
+    ],
+    [
+      {
+        "symptom": "ruang kosong",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.75579905509949,
+        "llm_duration": 1.3831357955932617
+      }
+    ],
+    [
+      {
+        "symptom": "soket",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.13894081115723,
+        "llm_duration": 0.757305383682251
+      }
+    ],
+    [
+      {
+        "symptom": "gumpalan darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.8962516784668,
+        "llm_duration": 1.4135148525238037
+      }
+    ],
+    [
+      {
+        "symptom": "tulang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.30977249145508,
+        "llm_duration": 0.7395243644714355
+      }
+    ],
+    [
+      {
+        "symptom": "patah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.8626914024353,
+        "llm_duration": 0.7304365634918213
+      }
+    ],
+    [
+      {
+        "symptom": "retak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.59313440322876,
+        "llm_duration": 0.7397167682647705
+      }
+    ],
+    [
+      {
+        "symptom": "patah pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.33285689353943,
+        "llm_duration": 0.7745144367218018
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.10737776756287,
+        "llm_duration": 1.4452552795410156
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang pergelangan tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.55263924598694,
+        "llm_duration": 0.7592613697052002
+      }
+    ],
+    [
+      {
+        "symptom": "tulang menjadi lemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.31190729141235,
+        "llm_duration": 0.7665314674377441
+      }
+    ],
+    [
+      {
+        "symptom": "tulang lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.07844519615173,
+        "llm_duration": 1.418015718460083
+      }
+    ],
+    [
+      {
+        "symptom": "rapuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.49646711349487,
+        "llm_duration": 0.743889570236206
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan bentuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.24036288261414,
+        "llm_duration": 0.7578418254852295
+      }
+    ],
+    [
+      {
+        "symptom": "luka terbuka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.99821066856384,
+        "llm_duration": 1.430159330368042
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan saraf",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.4283766746521,
+        "llm_duration": 1.3804914951324463
+      }
+    ],
+    [
+      {
+        "symptom": "tangan patah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.65072798728943,
+        "llm_duration": 0.7361478805541992
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.38688206672668,
+        "llm_duration": 0.7602276802062988
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.1471164226532,
+        "llm_duration": 0.7645931243896484
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri hebat di tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.91171598434448,
+        "llm_duration": 1.4568042755126953
+      }
+    ],
+    [
+      {
+        "symptom": "bentuk tangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.36852645874023,
+        "llm_duration": 0.7576158046722412
+      }
+    ],
+    [
+      {
+        "symptom": "terlihat tidak normal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.12614917755127,
+        "llm_duration": 0.7506363391876221
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang di pergelangan tangan atau jari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.87679195404053,
+        "llm_duration": 1.3554189205169678
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan motor",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.23221731185913,
+        "llm_duration": 0.7256617546081543
+      }
+    ],
+    [
+      {
+        "symptom": "mobil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.95788598060608,
+        "llm_duration": 0.7455844879150391
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.70347690582275,
+        "llm_duration": 0.7466087341308594
+      }
+    ],
+    [
+      {
+        "symptom": "tulang tangan retak atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.45009207725525,
+        "llm_duration": 1.433722972869873
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan di lingkungan kerja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.88382196426392,
+        "llm_duration": 1.4424247741699219
+      }
+    ],
+    [
+      {
+        "symptom": "patah kaki dan tungkai",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.21593880653381,
+        "llm_duration": 0.7700533866882324
+      }
+    ],
+    [
+      {
+        "symptom": "kaki",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.9859983921051,
+        "llm_duration": 0.7678546905517578
+      }
+    ],
+    [
+      {
+        "symptom": "tungkai",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.75386023521423,
+        "llm_duration": 0.7614028453826904
+      }
+    ],
+    [
+      {
+        "symptom": "tulang lebih lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.51526975631714,
+        "llm_duration": 1.4454524517059326
+      }
+    ],
+    [
+      {
+        "symptom": "rentan patah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.96072936058044,
+        "llm_duration": 0.7439596652984619
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan bentuk kaki dan tungkai",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.70469641685486,
+        "llm_duration": 0.7506835460662842
+      }
+    ],
+    [
+      {
+        "symptom": "tungkai yang patah menjadi lebih pendek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 109.4553873538971,
+        "llm_duration": 0.7708868980407715
+      }
+    ],
+    [
+      {
+        "symptom": "mati rasa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.22628140449524,
+        "llm_duration": 1.4349379539489746
+      }
+    ],
+    [
+      {
+        "symptom": "kesemutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 111.66122603416443,
+        "llm_duration": 0.7303769588470459
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan warna pada kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 112.39161014556885,
+        "llm_duration": 1.3971154689788818
+      }
+    ],
+    [
+      {
+        "symptom": "bisa berjalan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.78873300552368,
+        "llm_duration": 0.7306444644927979
+      }
+    ],
+    [
+      {
+        "symptom": "sering menangis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.51938509941101,
+        "llm_duration": 1.4536917209625244
+      }
+    ]
+  ],
+  "steps": 64,
+  "diseases": [
+    "Patah Pergelangan Tangan",
+    "Tangan Patah",
+    "Patah Kaki dan Tungkai"
+  ],
+  "duration": 120.85819411277771
+}

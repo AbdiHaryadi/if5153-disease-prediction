@@ -1,0 +1,311 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat pagi, Dok, apakah stres bisa memicu asam urat kambuh? Saya pria usia 42 tahun, saya punya riwayat asam urat dan biasanya kambuh kalau makan jeroan atau seafood. Tapi beberapa hari ini saya sedang banyak pikiran dan kurang tidur, lalu tiba-tiba sendi jempol kaki terasa nyeri, bengkak, dan hangat. Apakah stres memang bisa berpengaruh, atau kemungkinan ada penyebab lain?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "nyeri sendi berat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.947036266326904,
+        "llm_duration": 1.0005643367767334
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.947610139846802,
+        "llm_duration": 1.8320584297180176
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.779675483703613,
+        "llm_duration": 0.9537613391876221
+      }
+    ],
+    [
+      {
+        "symptom": "rasa hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.733447790145874,
+        "llm_duration": 0.9766919612884521
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.710147142410278,
+        "llm_duration": 0.9771809577941895
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.68733525276184,
+        "llm_duration": 0.9684932231903076
+      }
+    ],
+    [
+      {
+        "symptom": "sakit lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.655836582183838,
+        "llm_duration": 0.958183765411377
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.614028453826904,
+        "llm_duration": 0.9727053642272949
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.58674144744873,
+        "llm_duration": 0.9728806018829346
+      }
+    ],
+    [
+      {
+        "symptom": "lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.559629201889038,
+        "llm_duration": 0.9432957172393799
+      }
+    ],
+    [
+      {
+        "symptom": "terasa kaku",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.50293254852295,
+        "llm_duration": 1.8651862144470215
+      }
+    ],
+    [
+      {
+        "symptom": "sulit diluruskan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.368135690689087,
+        "llm_duration": 0.9576718807220459
+      }
+    ],
+    [
+      {
+        "symptom": "lutut bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.325815200805664,
+        "llm_duration": 0.9408955574035645
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan sendi lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.266719102859497,
+        "llm_duration": 0.9929182529449463
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan bentuk tungkai",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.259644746780396,
+        "llm_duration": 0.9877407550811768
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.247393369674683,
+        "llm_duration": 0.9773914813995361
+      }
+    ],
+    [
+      {
+        "symptom": "lebam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.224793195724487,
+        "llm_duration": 1.8725152015686035
+      }
+    ],
+    [
+      {
+        "symptom": "pada",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.09731650352478,
+        "llm_duration": 0.9709959030151367
+      }
+    ],
+    [
+      {
+        "symptom": "kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.06832003593445,
+        "llm_duration": 0.9307024478912354
+      }
+    ],
+    [
+      {
+        "symptom": "menjadi hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.999037742614746,
+        "llm_duration": 0.9390347003936768
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan pada bentuk sendi lutut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.93808126449585,
+        "llm_duration": 0.9324216842651367
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan gerak dan kaku pada lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.8705108165741,
+        "llm_duration": 1.792172908782959
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan jangka panjang pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.58975601196289,
+        "llm_duration": 0.945439338684082
+      }
+    ],
+    [
+      {
+        "symptom": "radang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.5352041721344,
+        "llm_duration": 0.9885270595550537
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan fungsi sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.52374219894409,
+        "llm_duration": 0.9747166633605957
+      }
+    ],
+    [
+      {
+        "symptom": "sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.49846625328064,
+        "llm_duration": 0.9872710704803467
+      }
+    ],
+    [
+      {
+        "symptom": "kaku pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.48574495315552,
+        "llm_duration": 0.9797978401184082
+      }
+    ]
+  ],
+  "steps": 28,
+  "diseases": [
+    "Rheumatoid Arthritis",
+    "Reactive Arthritis",
+    "Nyeri Lutut"
+  ],
+  "duration": 49.31008577346802
+}

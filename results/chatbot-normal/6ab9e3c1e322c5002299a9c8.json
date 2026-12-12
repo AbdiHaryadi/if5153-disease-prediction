@@ -1,0 +1,300 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat siang, Dokter. Saya pria umur 29 tahun. Benjolan di bawah telinga saya membesar saat flu dan terasa nyeri kalau ditekan, Dok. Awalnya kecil, tapi sejak hidung mampet dan tenggorokan agak sakit, benjolannya jadi lebih terasa. Saya tidak demam tinggi, hanya badan agak meriang. Apakah ini bisa karena kelenjar getah bening yang bengkak akibat infeksi flu?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.8115713596344,
+        "llm_duration": 0.7821307182312012
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.59370684623718,
+        "llm_duration": 0.6982433795928955
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.291956424713135,
+        "llm_duration": 0.7200162410736084
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.01197791099548,
+        "llm_duration": 0.7095167636871338
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.721500635147095,
+        "llm_duration": 1.3626656532287598
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.08417272567749,
+        "llm_duration": 0.6909806728363037
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.775158405303955,
+        "llm_duration": 0.7496390342712402
+      }
+    ],
+    [
+      {
+        "symptom": "flu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.52480220794678,
+        "llm_duration": 0.74196457862854
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.26677179336548,
+        "llm_duration": 1.415571928024292
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.68234896659851,
+        "llm_duration": 0.7612075805664062
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.44356560707092,
+        "llm_duration": 1.3883421421051025
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.83191251754761,
+        "llm_duration": 1.370964527130127
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.202882289886475,
+        "llm_duration": 0.6878862380981445
+      }
+    ],
+    [
+      {
+        "symptom": "kering pada tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.8907744884491,
+        "llm_duration": 0.7016925811767578
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.59247183799744,
+        "llm_duration": 0.7213184833526611
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kering",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.31379532814026,
+        "llm_duration": 0.716397762298584
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.030197858810425,
+        "llm_duration": 1.3248255252838135
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.35502886772156,
+        "llm_duration": 1.3275485038757324
+      }
+    ],
+    [
+      {
+        "symptom": "batuk ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.68258261680603,
+        "llm_duration": 1.335184097290039
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.01777172088623,
+        "llm_duration": 0.7179884910583496
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan kelenjar leher",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.73576593399048,
+        "llm_duration": 0.7098596096038818
+      }
+    ],
+    [
+      {
+        "symptom": "suara serak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.44563031196594,
+        "llm_duration": 0.711754322052002
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.15739059448242,
+        "llm_duration": 0.738023042678833
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.685389280319214,
+        "llm_duration": 1.3816323280334473
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.067028760910034,
+        "llm_duration": 1.338078260421753
+      }
+    ],
+    [
+      {
+        "symptom": "cakaran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.40511274337769,
+        "llm_duration": 0.6910574436187744
+      }
+    ]
+  ],
+  "steps": 27,
+  "diseases": [
+    "Infeksi Kelenjar Getah Bening",
+    "Sakit Tenggorokan",
+    "Limfadenitis"
+  ],
+  "duration": 73.88072729110718
+}

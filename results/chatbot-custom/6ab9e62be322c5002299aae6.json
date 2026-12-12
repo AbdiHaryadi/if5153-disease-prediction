@@ -1,0 +1,586 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya ingin bertanya soal impotensi yang mungkin berhubungan dengan kebiasaan minum alkohol. Saya pria umur 35 tahun, saya sudah beberapa tahun sulit lepas dari minuman beralkohol, dan belakangan gairah seksual menurun serta ereksi tidak maksimal. Kalau saya mulai mengurangi atau berhenti minum, apakah fungsi ereksi bisa kembali normal, atau tetap perlu pengobatan khusus?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "terpuaskan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.360624074935913,
+        "llm_duration": 1.6486303806304932
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.009261846542358,
+        "llm_duration": 1.5596108436584473
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.568881273269653,
+        "llm_duration": 1.54006028175354
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.26055884361267,
+        "llm_duration": 0.8079433441162109
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.068515062332153,
+        "llm_duration": 1.5790462493896484
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.647578239440918,
+        "llm_duration": 1.5607714653015137
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.208356857299805,
+        "llm_duration": 1.5848045349121094
+      }
+    ],
+    [
+      {
+        "symptom": "dapat melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.975945711135864,
+        "llm_duration": 0.8198506832122803
+      }
+    ],
+    [
+      {
+        "symptom": "rusaknya saluran kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.795804023742676,
+        "llm_duration": 1.5836279392242432
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menunda buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.37944197654724,
+        "llm_duration": 1.5819249153137207
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan kuat untuk buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.96137595176697,
+        "llm_duration": 1.6270942687988281
+      }
+    ],
+    [
+      {
+        "symptom": "kelumpuhan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.777233839035034,
+        "llm_duration": 0.8179023265838623
+      }
+    ],
+    [
+      {
+        "symptom": "kedutan otot",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.59515380859375,
+        "llm_duration": 1.569859504699707
+      }
+    ],
+    [
+      {
+        "symptom": "otot melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.165021657943726,
+        "llm_duration": 0.8067431449890137
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan bicara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.971776723861694,
+        "llm_duration": 1.5593342781066895
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan untuk makankomplikasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.53111910820007,
+        "llm_duration": 1.566312551498413
+      }
+    ],
+    [
+      {
+        "symptom": "kekurangan nutrisi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.09744191169739,
+        "llm_duration": 1.5703496932983398
+      }
+    ],
+    [
+      {
+        "symptom": "cairan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.8495864868164,
+        "llm_duration": 1.594299554824829
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan daya ingat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.4439046382904,
+        "llm_duration": 1.5591621398925781
+      }
+    ],
+    [
+      {
+        "symptom": "kemampuan dalam membuat keputusan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.00307583808899,
+        "llm_duration": 1.5917093753814697
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan dalam bergerak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.59479403495789,
+        "llm_duration": 1.5363705158233643
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan bernapas atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.13117671012878,
+        "llm_duration": 1.5547027587890625
+      }
+    ],
+    [
+      {
+        "symptom": "hipoventilasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.68589520454407,
+        "llm_duration": 1.6049580574035645
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat digerakkan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.29086184501648,
+        "llm_duration": 1.5889012813568115
+      }
+    ],
+    [
+      {
+        "symptom": "kelemahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.87977242469788,
+        "llm_duration": 0.8144629001617432
+      }
+    ],
+    [
+      {
+        "symptom": "jantung melemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.69424796104431,
+        "llm_duration": 1.597752571105957
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.29201102256775,
+        "llm_duration": 0.8235151767730713
+      }
+    ],
+    [
+      {
+        "symptom": "tubuh terhimpit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.32280731201172,
+        "llm_duration": 1.5579948425292969
+      }
+    ],
+    [
+      {
+        "symptom": "amputasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.88082456588745,
+        "llm_duration": 0.8122117519378662
+      }
+    ],
+    [
+      {
+        "symptom": "kematian",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.69304728507996,
+        "llm_duration": 0.8075439929962158
+      }
+    ],
+    [
+      {
+        "symptom": "pasokan darah ke organ yang terhimpit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.5006115436554,
+        "llm_duration": 1.5418028831481934
+      }
+    ],
+    [
+      {
+        "symptom": "terhambat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.04243588447571,
+        "llm_duration": 0.8430171012878418
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan organ",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.88546442985535,
+        "llm_duration": 1.5656342506408691
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan kerja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.45111131668091,
+        "llm_duration": 1.5622985363006592
+      }
+    ],
+    [
+      {
+        "symptom": "mati rasa di bagian tubuh yang terhimpit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.0134289264679,
+        "llm_duration": 1.6157658100128174
+      }
+    ],
+    [
+      {
+        "symptom": "luka terbuka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 112.91206812858582,
+        "llm_duration": 1.541719913482666
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan permukaan kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.45380210876465,
+        "llm_duration": 1.5652656555175781
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 116.0190818309784,
+        "llm_duration": 1.5514397621154785
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang terbuka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 117.57053637504578,
+        "llm_duration": 1.5956389904022217
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan suhu tubuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 119.16618990898132,
+        "llm_duration": 1.615779161453247
+      }
+    ],
+    [
+      {
+        "symptom": "kulit pucat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 120.78198146820068,
+        "llm_duration": 1.5970933437347412
+      }
+    ],
+    [
+      {
+        "symptom": "bibir atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.37910962104797,
+        "llm_duration": 1.5514931678771973
+      }
+    ],
+    [
+      {
+        "symptom": "jari membiru",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 123.93061590194702,
+        "llm_duration": 1.5913543701171875
+      }
+    ],
+    [
+      {
+        "symptom": "urine berwarna merah atau coklat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 125.52198362350464,
+        "llm_duration": 1.5616097450256348
+      }
+    ],
+    [
+      {
+        "symptom": "denyut nadi melemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.08361601829529,
+        "llm_duration": 1.575345754623413
+      }
+    ],
+    [
+      {
+        "symptom": "hilang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 128.65897917747498,
+        "llm_duration": 0.8469834327697754
+      }
+    ],
+    [
+      {
+        "symptom": "putusnya bagian tubuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 129.5059781074524,
+        "llm_duration": 1.5845062732696533
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 131.09050130844116,
+        "llm_duration": 0.8386828899383545
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 131.92921996116638,
+        "llm_duration": 1.6132500171661377
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 133.54248881340027,
+        "llm_duration": 1.5750834941864014
+      }
+    ],
+    [
+      {
+        "symptom": "jaringan tubuh rusak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 135.1175892353058,
+        "llm_duration": 1.6020257472991943
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 145.99497389793396,
+        "llm_duration": 1.5472171306610107
+      }
+    ]
+  ],
+  "steps": 53,
+  "diseases": [
+    "Amyotrophic Lateral Sclerosis (ALS)",
+    "Amputasi",
+    "Crush Injury"
+  ],
+  "duration": 156.76521468162537
+}

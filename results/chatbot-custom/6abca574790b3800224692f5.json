@@ -1,0 +1,454 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya wanita usia 26 tahun, mau tanya seputar penggunaan dilator untuk vaginismus. Saya sedang terapi vaginismus dengan dilator karena selama ini nyeri saat berhubungan. Saya sudah beberapa kali latihan, tapi setelah memakai dilator vagina terasa ngilu dan tidak nyaman selama beberapa jam. Apakah ini efek yang masih normal, atau bisa menandakan iritasi atau teknik penggunaan dilator yang salah?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "otot vagina yang mengencang tanpa disadari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.14563798904419,
+        "llm_duration": 3.3743772506713867
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.52003216743469,
+        "llm_duration": 1.5042705535888672
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.0243170261383,
+        "llm_duration": 1.3800582885742188
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.40438318252563,
+        "llm_duration": 2.428858757019043
+      }
+    ],
+    [
+      {
+        "symptom": "gatal pada sekitar vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.83326125144958,
+        "llm_duration": 2.485968589782715
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat berhubungan seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.31924819946289,
+        "llm_duration": 1.3506598472595215
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.6699333190918,
+        "llm_duration": 2.6614763736724854
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.33142113685608,
+        "llm_duration": 2.853088617324829
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan pada vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.18451809883118,
+        "llm_duration": 2.4022789001464844
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan yang tidak biasa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 281.09026169776917,
+        "llm_duration": 9.18426775932312
+      }
+    ],
+    [
+      {
+        "symptom": "berbau busuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 290.27548456192017,
+        "llm_duration": 2.784215211868286
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 293.0597229003906,
+        "llm_duration": 2.7827610969543457
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 295.8425102233887,
+        "llm_duration": 2.5606138706207275
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 298.4031443595886,
+        "llm_duration": 2.7787365913391113
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pada vagina",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 301.18188881874084,
+        "llm_duration": 1.50301194190979
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan berkemih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 302.6849091053009,
+        "llm_duration": 1.3576560020446777
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menahan kencing",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 304.0425751209259,
+        "llm_duration": 2.5123443603515625
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri panggul kronis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 306.5549318790436,
+        "llm_duration": 2.8327486515045166
+      }
+    ],
+    [
+      {
+        "symptom": "keharmonisan dengan pasangan menurun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 309.3876898288727,
+        "llm_duration": 2.7988169193267822
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di area kelamin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 496.4726481437683,
+        "llm_duration": 1.6508355140686035
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika penis masuk vagina",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 498.1234972476959,
+        "llm_duration": 1.4130916595458984
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 499.53660917282104,
+        "llm_duration": 2.5129384994506836
+      }
+    ],
+    [
+      {
+        "symptom": "vagina",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 502.0495595932007,
+        "llm_duration": 1.5658023357391357
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat penis memasuki vagina",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 503.6154148578644,
+        "llm_duration": 1.5668692588806152
+      }
+    ],
+    [
+      {
+        "symptom": "vagina menipis",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 505.1823124885559,
+        "llm_duration": 1.4013473987579346
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 506.58367347717285,
+        "llm_duration": 1.4112439155578613
+      }
+    ],
+    [
+      {
+        "symptom": "tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 507.99492716789246,
+        "llm_duration": 1.4222917556762695
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 509.4172282218933,
+        "llm_duration": 2.4499034881591797
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri berkepanjangan di bagian luar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 511.8671419620514,
+        "llm_duration": 2.9131574630737305
+      }
+    ],
+    [
+      {
+        "symptom": "wanita",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 514.7803196907043,
+        "llm_duration": 1.4970006942749023
+      }
+    ],
+    [
+      {
+        "symptom": "vulva",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 516.2773342132568,
+        "llm_duration": 2.6036136150360107
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 518.8809742927551,
+        "llm_duration": 1.4504117965698242
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 520.3313963413239,
+        "llm_duration": 2.650360584259033
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman saat berhubungan seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 522.9817726612091,
+        "llm_duration": 1.4449105262756348
+      }
+    ],
+    [
+      {
+        "symptom": "seks",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 524.4266932010651,
+        "llm_duration": 1.431544303894043
+      }
+    ],
+    [
+      {
+        "symptom": "keintiman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 525.8582589626312,
+        "llm_duration": 1.489288330078125
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri seks",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 527.3475577831268,
+        "llm_duration": 1.5012643337249756
+      }
+    ],
+    [
+      {
+        "symptom": "hubungan yang tidak harmonis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 528.8488392829895,
+        "llm_duration": 2.5675249099731445
+      }
+    ],
+    [
+      {
+        "symptom": "luka di area vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 531.4163997173309,
+        "llm_duration": 2.4568419456481934
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan siklus menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 533.8732550144196,
+        "llm_duration": 2.533576011657715
+      }
+    ]
+  ],
+  "steps": 41,
+  "diseases": [
+    "Vaginismus",
+    "Dispareunia",
+    "Radang Vagina"
+  ],
+  "duration": 724.2076418399811
+}

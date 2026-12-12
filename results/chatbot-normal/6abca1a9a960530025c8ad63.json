@@ -1,0 +1,201 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat sore, Dok, saya perempuan usia 29 tahun. Saya sedang merencanakan kehamilan, tapi haid saya sering maju mundur setiap bulan. Bulan lalu siklus saya 28 hari, sebelumnya 34 hari, dan kadang datang lebih cepat. Saya jadi sulit menebak masa subur. Apakah ada cara yang lebih akurat untuk mengetahui masa subur kalau siklus haid tidak konsisten seperti ini?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "kekurangan oksigen",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.89675235748291,
+        "llm_duration": 1.6597347259521484
+      }
+    ],
+    [
+      {
+        "symptom": "kejang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.556493043899536,
+        "llm_duration": 0.8326683044433594
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan janin berkurang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.38916850090027,
+        "llm_duration": 1.5764477252960205
+      }
+    ],
+    [
+      {
+        "symptom": "cairan ketuban berkurang sangat banyak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.96562480926514,
+        "llm_duration": 1.514876365661621
+      }
+    ],
+    [
+      {
+        "symptom": "cairan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.480507373809814,
+        "llm_duration": 0.8788683414459229
+      }
+    ],
+    [
+      {
+        "symptom": "tidak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.359381675720215,
+        "llm_duration": 1.5184965133666992
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.877883434295654,
+        "llm_duration": 0.7988696098327637
+      }
+    ],
+    [
+      {
+        "symptom": "haid",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.676758766174316,
+        "llm_duration": 0.8092141151428223
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan siklus menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.48597764968872,
+        "llm_duration": 0.7970852851867676
+      }
+    ],
+    [
+      {
+        "symptom": "pembesaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.283079385757446,
+        "llm_duration": 1.5194530487060547
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya darah dari vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.54275631904602,
+        "llm_duration": 1.5838236808776855
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi tidak normal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.1265881061554,
+        "llm_duration": 0.7879457473754883
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika menjelang atau saat menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.91454029083252,
+        "llm_duration": 1.563072681427002
+      }
+    ],
+    [
+      {
+        "symptom": "jadwal haid tidak teratur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.47761869430542,
+        "llm_duration": 0.8478848934173584
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.32550883293152,
+        "llm_duration": 0.8337972164154053
+      }
+    ],
+    [
+      {
+        "symptom": "lendir kental atau cairan bening keluar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 109.15931439399719,
+        "llm_duration": 1.576841115951538
+      }
+    ],
+    [
+      {
+        "symptom": "lendir",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.73616099357605,
+        "llm_duration": 0.8440747261047363
+      }
+    ]
+  ],
+  "steps": 18,
+  "diseases": [
+    "Amenorrhea",
+    "Menstruasi",
+    "Keputihan"
+  ],
+  "duration": 157.35264945030212
+}

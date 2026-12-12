@@ -1,0 +1,399 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya laki-laki umur 32 tahun. Saya mengalami benjolan nyeri dekat anus yang terasa berdenyut sejak 3 hari terakhir. Sakitnya makin terasa saat duduk atau setelah BAB, dan area sekitarnya seperti agak bengkak. Saya khawatir ini abses anus atau wasir yang meradang. Kira-kira apa penyebab benjolan seperti ini, dan kapan harus segera diperiksa?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.452728033065796,
+        "llm_duration": 0.8083760738372803
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.26110887527466,
+        "llm_duration": 1.5100722312927246
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.77118635177612,
+        "llm_duration": 0.7856512069702148
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.5568425655365,
+        "llm_duration": 0.7994627952575684
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.35631084442139,
+        "llm_duration": 0.8058805465698242
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.16219663619995,
+        "llm_duration": 0.8224637508392334
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.98466515541077,
+        "llm_duration": 0.8254289627075195
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat buang kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.810099363327026,
+        "llm_duration": 0.8223392963409424
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan pada penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.63244438171387,
+        "llm_duration": 1.544759750366211
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya cairan yang berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.17720913887024,
+        "llm_duration": 1.5522024631500244
+      }
+    ],
+    [
+      {
+        "symptom": "kelenjar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.72941756248474,
+        "llm_duration": 0.7948813438415527
+      }
+    ],
+    [
+      {
+        "symptom": "di selangkangan membengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.524303913116455,
+        "llm_duration": 0.7825539112091064
+      }
+    ],
+    [
+      {
+        "symptom": "penis bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.3068630695343,
+        "llm_duration": 1.5344955921173096
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal pada penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.84136438369751,
+        "llm_duration": 1.5236690044403076
+      }
+    ],
+    [
+      {
+        "symptom": "panas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.36503887176514,
+        "llm_duration": 0.7936422824859619
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.15868663787842,
+        "llm_duration": 0.7874979972839355
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.946189880371094,
+        "llm_duration": 0.7997393608093262
+      }
+    ],
+    [
+      {
+        "symptom": "lecet",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.74593544006348,
+        "llm_duration": 0.7877311706542969
+      }
+    ],
+    [
+      {
+        "symptom": "testis membesar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.53367209434509,
+        "llm_duration": 1.5205636024475098
+      }
+    ],
+    [
+      {
+        "symptom": "memerah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.05424165725708,
+        "llm_duration": 1.5243873596191406
+      }
+    ],
+    [
+      {
+        "symptom": "berbentuk kantung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.57863521575928,
+        "llm_duration": 0.8101146221160889
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan di testis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.388755798339844,
+        "llm_duration": 1.5297834873199463
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.91854548454285,
+        "llm_duration": 0.7538454532623291
+      }
+    ],
+    [
+      {
+        "symptom": "testis bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.67239737510681,
+        "llm_duration": 1.4351391792297363
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.10754323005676,
+        "llm_duration": 0.7520451545715332
+      }
+    ],
+    [
+      {
+        "symptom": "panas,",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.81162142753601,
+        "llm_duration": 0.7681150436401367
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.5797426700592,
+        "llm_duration": 0.7872898578643799
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.36703848838806,
+        "llm_duration": 0.7903316020965576
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada saluran kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.1573760509491,
+        "llm_duration": 1.5285770893096924
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.68595910072327,
+        "llm_duration": 0.7819101810455322
+      }
+    ],
+    [
+      {
+        "symptom": "rasa terbakar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.46787595748901,
+        "llm_duration": 1.5132668018341064
+      }
+    ],
+    [
+      {
+        "symptom": "kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 146.93206429481506,
+        "llm_duration": 0.7566251754760742
+      }
+    ],
+    [
+      {
+        "symptom": "membengkak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.68869614601135,
+        "llm_duration": 0.761211633682251
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 148.4499146938324,
+        "llm_duration": 0.801755428314209
+      }
+    ],
+    [
+      {
+        "symptom": "kulup",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 149.25167679786682,
+        "llm_duration": 0.7879974842071533
+      }
+    ]
+  ],
+  "steps": 36,
+  "diseases": [
+    "Radang Kepala Penis",
+    "Infeksi Kelenjar Getah Bening",
+    "Kencing Sakit"
+  ],
+  "duration": 188.01929807662964
+}

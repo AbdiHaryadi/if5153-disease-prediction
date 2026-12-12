@@ -1,0 +1,300 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, mau tanya. Biasanya berapa lama flu Singapura bisa sembuh? Anak saya usia 5 tahun sudah 3 hari demam, muncul sariawan di mulut, dan ada bintik merah di telapak tangan serta kaki. Sekarang demamnya mulai turun, tapi anak masih susah makan karena mulutnya sakit. Kira-kira kondisi seperti ini normalnya membaik dalam berapa hari?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "luka lepuh di mulut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.863600969314575,
+        "llm_duration": 4.531695365905762
+      }
+    ],
+    [
+      {
+        "symptom": "ruam atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.39530038833618,
+        "llm_duration": 4.347697019577026
+      }
+    ],
+    [
+      {
+        "symptom": "bintik merah di tangan dan kaki",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.74300217628479,
+        "llm_duration": 2.883146286010742
+      }
+    ],
+    [
+      {
+        "symptom": "nanah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.62615346908569,
+        "llm_duration": 4.172147750854492
+      }
+    ],
+    [
+      {
+        "symptom": "luka lepuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.798306465148926,
+        "llm_duration": 4.366202354431152
+      }
+    ],
+    [
+      {
+        "symptom": "ruam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.16451382637024,
+        "llm_duration": 2.7847299575805664
+      }
+    ],
+    [
+      {
+        "symptom": "ruam di telapak tangan dan telapak kaki",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.94925117492676,
+        "llm_duration": 2.8576793670654297
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.806936740875244,
+        "llm_duration": 4.227746963500977
+      }
+    ],
+    [
+      {
+        "symptom": "sariawan di mulut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.03469157218933,
+        "llm_duration": 2.903303384780884
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.93800115585327,
+        "llm_duration": 2.750856637954712
+      }
+    ],
+    [
+      {
+        "symptom": "pilek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.68886280059814,
+        "llm_duration": 2.739874839782715
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.42874455451965,
+        "llm_duration": 2.8373913764953613
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.26614093780518,
+        "llm_duration": 2.809669256210327
+      }
+    ],
+    [
+      {
+        "symptom": "bersin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.07581758499146,
+        "llm_duration": 4.223223686218262
+      }
+    ],
+    [
+      {
+        "symptom": "batuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.29904675483704,
+        "llm_duration": 2.746690034866333
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.04574346542358,
+        "llm_duration": 2.7837860584259033
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.82953548431396,
+        "llm_duration": 4.252891778945923
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.08243322372437,
+        "llm_duration": 4.285069704055786
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.36750888824463,
+        "llm_duration": 4.199293375015259
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.56680941581726,
+        "llm_duration": 2.7592384815216064
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 101.32605338096619,
+        "llm_duration": 4.315213680267334
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.64127349853516,
+        "llm_duration": 4.375764608383179
+      }
+    ],
+    [
+      {
+        "symptom": "hidung tersumbat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 137.9545123577118,
+        "llm_duration": 2.983150005340576
+      }
+    ],
+    [
+      {
+        "symptom": "flu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 140.9376745223999,
+        "llm_duration": 2.8051304817199707
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.74281215667725,
+        "llm_duration": 4.306636095046997
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kesadaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 148.04945707321167,
+        "llm_duration": 4.239535093307495
+      }
+    ]
+  ],
+  "steps": 27,
+  "diseases": [
+    "Penyakit Tangan Kaki dan Mulut",
+    "Flu Singapura",
+    "Flu"
+  ],
+  "duration": 180.23323845863342
+}

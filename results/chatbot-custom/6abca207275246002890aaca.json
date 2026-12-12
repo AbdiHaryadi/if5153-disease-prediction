@@ -1,0 +1,190 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, mau tanya. Anak saya usia 5 tahun, tiba-tiba timbul beberapa bercak bulat yang gatal di area lengan dan kakinya. Awalnya cuma satu di betis, lalu beberapa hari kemudian muncul lagi di dekat siku. Kulitnya tampak kering, agak bersisik, dan anak jadi sering garuk sampai kemerahan. Apakah kondisi ini menular, dan apakah perlu salep khusus?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.81535315513611,
+        "llm_duration": 1.495849609375
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi di kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.311213493347168,
+        "llm_duration": 1.355997085571289
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.66721820831299,
+        "llm_duration": 1.3909204006195068
+      }
+    ],
+    [
+      {
+        "symptom": "kering",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.058146238327026,
+        "llm_duration": 1.4385521411895752
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.496707677841187,
+        "llm_duration": 1.3971443176269531
+      }
+    ],
+    [
+      {
+        "symptom": "bercak kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.893859386444092,
+        "llm_duration": 1.3568973541259766
+      }
+    ],
+    [
+      {
+        "symptom": "bentol",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.250766038894653,
+        "llm_duration": 1.5370266437530518
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.78779935836792,
+        "llm_duration": 1.3128173351287842
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.100623607635498,
+        "llm_duration": 1.7748377323150635
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.87547707557678,
+        "llm_duration": 0.8595049381256104
+      }
+    ],
+    [
+      {
+        "symptom": "ruam kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.73498892784119,
+        "llm_duration": 0.8647136688232422
+      }
+    ],
+    [
+      {
+        "symptom": "kulit bersisik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.5997097492218,
+        "llm_duration": 0.8365538120269775
+      }
+    ],
+    [
+      {
+        "symptom": "berlebihan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.436275005340576,
+        "llm_duration": 0.8494720458984375
+      }
+    ],
+    [
+      {
+        "symptom": "bintil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.55359601974487,
+        "llm_duration": 0.929997444152832
+      }
+    ],
+    [
+      {
+        "symptom": "luka lepuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.48360300064087,
+        "llm_duration": 0.8706281185150146
+      }
+    ],
+    [
+      {
+        "symptom": "terbakar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.35424208641052,
+        "llm_duration": 0.8744044303894043
+      }
+    ]
+  ],
+  "steps": 17,
+  "diseases": [
+    "Ruam Kulit",
+    "Dermatitis",
+    "Infeksi Jamur Kulit"
+  ],
+  "duration": 49.55424642562866
+}

@@ -1,0 +1,850 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 33 tahun. Keluhan saya setiap kali membaca buku cukup lama, penglihatan jadi ganda seperti tulisan bertumpuk. Mata juga terasa berat, agak perih, dan kadang kepala ikut pusing ringan. Keluhan ini tidak muncul terus-menerus, tapi cukup mengganggu saat belajar. Apakah kondisi seperti ini bisa disebabkan oleh mata kering atau perlu cek kacamata?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "pusing",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.87082767486572,
+        "llm_duration": 4.3490073680877686
+      }
+    ],
+    [
+      {
+        "symptom": "merasa dirinya atau sekelilingnya berputar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.21984362602234,
+        "llm_duration": 4.618245601654053
+      }
+    ],
+    [
+      {
+        "symptom": "anggota tubuh terasa lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.83809566497803,
+        "llm_duration": 4.3855299949646
+      }
+    ],
+    [
+      {
+        "symptom": "sulit berbicara atau berjalan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.22363233566284,
+        "llm_duration": 4.434967279434204
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan mata yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.45885133743286,
+        "llm_duration": 4.4234795570373535
+      }
+    ],
+    [
+      {
+        "symptom": "mati rasa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.88233804702759,
+        "llm_duration": 5.454779386520386
+      }
+    ],
+    [
+      {
+        "symptom": "kesemutan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.33712458610535,
+        "llm_duration": 3.743197441101074
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.08032965660095,
+        "llm_duration": 3.7312204837799072
+      }
+    ],
+    [
+      {
+        "symptom": "pusing berputar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.81155896186829,
+        "llm_duration": 5.4785826206207275
+      }
+    ],
+    [
+      {
+        "symptom": "vertigo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.29014825820923,
+        "llm_duration": 5.328177213668823
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pendengaran",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.61833333969116,
+        "llm_duration": 4.441998481750488
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi seperti melayang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 151.8939507007599,
+        "llm_duration": 4.4164817333221436
+      }
+    ],
+    [
+      {
+        "symptom": "berputar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 156.3104419708252,
+        "llm_duration": 5.375277757644653
+      }
+    ],
+    [
+      {
+        "symptom": "kliyengan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 161.68573641777039,
+        "llm_duration": 5.417187213897705
+      }
+    ],
+    [
+      {
+        "symptom": "akan pingsan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 167.10293292999268,
+        "llm_duration": 5.491269111633301
+      }
+    ],
+    [
+      {
+        "symptom": "sulit untuk bergerak dengan seimbang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 172.59421491622925,
+        "llm_duration": 4.544787168502808
+      }
+    ],
+    [
+      {
+        "symptom": "berjalan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 177.1390130519867,
+        "llm_duration": 5.280158519744873
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 182.41918087005615,
+        "llm_duration": 3.6200809478759766
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 186.03928136825562,
+        "llm_duration": 5.434907674789429
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 191.47419929504395,
+        "llm_duration": 3.6341569423675537
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 195.10836744308472,
+        "llm_duration": 5.35517144203186
+      }
+    ],
+    [
+      {
+        "symptom": "berdenyut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 200.4635570049286,
+        "llm_duration": 5.443144798278809
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi seperti tertusuk pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 205.90671038627625,
+        "llm_duration": 2.718064785003662
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata ringan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 208.62478613853455,
+        "llm_duration": 3.650416612625122
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 212.27521181106567,
+        "llm_duration": 3.5806052684783936
+      }
+    ],
+    [
+      {
+        "symptom": "mata bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 215.85583686828613,
+        "llm_duration": 4.443067312240601
+      }
+    ],
+    [
+      {
+        "symptom": "memerah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 220.29891419410706,
+        "llm_duration": 5.326334714889526
+      }
+    ],
+    [
+      {
+        "symptom": "sensitif terhadap cahaya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 225.6252589225769,
+        "llm_duration": 2.7493863105773926
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan buram",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 228.37465476989746,
+        "llm_duration": 2.731966018676758
+      }
+    ],
+    [
+      {
+        "symptom": "mata tidak mendapatkan pelumasan yang cukup dari air mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 264.8040494918823,
+        "llm_duration": 2.7848618030548096
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman di mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 267.5889210700989,
+        "llm_duration": 2.786839246749878
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 270.375773191452,
+        "llm_duration": 2.793062448501587
+      }
+    ],
+    [
+      {
+        "symptom": "mata kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 273.1688539981842,
+        "llm_duration": 5.33212685585022
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan produksi air mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 278.50099086761475,
+        "llm_duration": 4.429771661758423
+      }
+    ],
+    [
+      {
+        "symptom": "mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 282.93077301979065,
+        "llm_duration": 3.641160726547241
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan kelenjar air mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 286.57195353507996,
+        "llm_duration": 4.541585683822632
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan penguapan air mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 291.11355233192444,
+        "llm_duration": 2.708890438079834
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada kornea mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 293.82246136665344,
+        "llm_duration": 4.5483338832855225
+      }
+    ],
+    [
+      {
+        "symptom": "hambatan kelenjar minyak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 298.3708062171936,
+        "llm_duration": 4.543029546737671
+      }
+    ],
+    [
+      {
+        "symptom": "kebutaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 336.597758769989,
+        "llm_duration": 3.6983137130737305
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 340.29608488082886,
+        "llm_duration": 5.362881183624268
+      }
+    ],
+    [
+      {
+        "symptom": "memar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 345.6589777469635,
+        "llm_duration": 5.4540276527404785
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 351.11301708221436,
+        "llm_duration": 5.323530912399292
+      }
+    ],
+    [
+      {
+        "symptom": "patah pada tulang di sekitar mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 390.3106207847595,
+        "llm_duration": 4.7031569480896
+      }
+    ],
+    [
+      {
+        "symptom": "luka pada permukaan mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 395.01378989219666,
+        "llm_duration": 4.378941774368286
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan lalu lintas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 399.3927433490753,
+        "llm_duration": 2.708054780960083
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan saat bekerja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 402.1008107662201,
+        "llm_duration": 4.428459405899048
+      }
+    ],
+    [
+      {
+        "symptom": "pukulan pada mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 406.52929949760437,
+        "llm_duration": 5.336958169937134
+      }
+    ],
+    [
+      {
+        "symptom": "percikan api ke mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 411.86627316474915,
+        "llm_duration": 3.6177139282226562
+      }
+    ],
+    [
+      {
+        "symptom": "mata tergores kuku",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 415.48400044441223,
+        "llm_duration": 4.498070240020752
+      }
+    ],
+    [
+      {
+        "symptom": "tercakar binatang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 419.98208355903625,
+        "llm_duration": 4.457192897796631
+      }
+    ],
+    [
+      {
+        "symptom": "mata kemasukan benda kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 424.4393072128296,
+        "llm_duration": 4.434784889221191
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 462.76712131500244,
+        "llm_duration": 5.485647678375244
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tekan pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 468.2527959346771,
+        "llm_duration": 2.689805746078491
+      }
+    ],
+    [
+      {
+        "symptom": "kontraksi pada pupil mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 470.9426157474518,
+        "llm_duration": 4.436478137969971
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan pada mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 475.37910866737366,
+        "llm_duration": 3.6534833908081055
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 479.03260684013367,
+        "llm_duration": 3.6578726768493652
+      }
+    ],
+    [
+      {
+        "symptom": "bola mata",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 482.69050884246826,
+        "llm_duration": 3.627488851547241
+      }
+    ],
+    [
+      {
+        "symptom": "goresan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 486.3180150985718,
+        "llm_duration": 5.367044448852539
+      }
+    ],
+    [
+      {
+        "symptom": "luka kecil lainnya",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 491.6850748062134,
+        "llm_duration": 4.508265495300293
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang pada mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 496.1933801174164,
+        "llm_duration": 4.473962783813477
+      }
+    ],
+    [
+      {
+        "symptom": "cedera",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 534.4064373970032,
+        "llm_duration": 5.343266248703003
+      }
+    ],
+    [
+      {
+        "symptom": "mata tergores",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 539.7497255802155,
+        "llm_duration": 5.449906587600708
+      }
+    ],
+    [
+      {
+        "symptom": "mata memerah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 545.1996471881866,
+        "llm_duration": 5.393458127975464
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 550.5931258201599,
+        "llm_duration": 3.6788816452026367
+      }
+    ],
+    [
+      {
+        "symptom": "goresan pada mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 554.2720391750336,
+        "llm_duration": 5.426006078720093
+      }
+    ],
+    [
+      {
+        "symptom": "mengganjal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 559.6980600357056,
+        "llm_duration": 5.326848030090332
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 565.0249271392822,
+        "llm_duration": 3.6487133502960205
+      }
+    ],
+    [
+      {
+        "symptom": "mata tertusuk",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 568.6736645698547,
+        "llm_duration": 5.413154363632202
+      }
+    ],
+    [
+      {
+        "symptom": "mata terpercik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 574.0868344306946,
+        "llm_duration": 5.458765029907227
+      }
+    ],
+    [
+      {
+        "symptom": "luka bakar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 579.5456204414368,
+        "llm_duration": 5.332063913345337
+      }
+    ],
+    [
+      {
+        "symptom": "percikan bahan kimia di mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 618.7654709815979,
+        "llm_duration": 4.687943935394287
+      }
+    ],
+    [
+      {
+        "symptom": "luka yang tidak bersih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 623.4534358978271,
+        "llm_duration": 4.375902891159058
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 627.8293561935425,
+        "llm_duration": 5.281891822814941
+      }
+    ],
+    [
+      {
+        "symptom": "hilang penglihatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 633.1112954616547,
+        "llm_duration": 2.689699649810791
+      }
+    ],
+    [
+      {
+        "symptom": "buta",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 635.8010127544403,
+        "llm_duration": 5.253339529037476
+      }
+    ]
+  ],
+  "steps": 77,
+  "diseases": [
+    "Sakit Mata",
+    "Mata Kering",
+    "Cedera Mata"
+  ],
+  "duration": 674.7903263568878
+}

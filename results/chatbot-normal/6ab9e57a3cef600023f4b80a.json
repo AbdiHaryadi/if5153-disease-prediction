@@ -1,0 +1,652 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat pagi, Dokter. Saya perempuan usia 31 tahun. Izin bertanya di sini. Perut saya membesar dan terasa begah selama sebulan terakhir, Dok. Rasanya cepat penuh walau makan tidak banyak, kadang disertai sering sendawa dan perut terasa kencang. BAB masih ada, tapi tidak selalu lancar. Saya khawatir ini hanya masuk angin biasa, gangguan lambung, atau ada penyebab lain yang perlu diperiksa?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "otot perut tegang atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.85696029663086,
+        "llm_duration": 4.128150701522827
+      }
+    ],
+    [
+      {
+        "symptom": "melilit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.98511528968811,
+        "llm_duration": 2.653402805328369
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.638524532318115,
+        "llm_duration": 1.706350564956665
+      }
+    ],
+    [
+      {
+        "symptom": "perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.344879388809204,
+        "llm_duration": 0.9414079189300537
+      }
+    ],
+    [
+      {
+        "symptom": "kram otot saluran cerna dan perut kembung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.286295890808105,
+        "llm_duration": 1.7087175846099854
+      }
+    ],
+    [
+      {
+        "symptom": "kram perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.995023250579834,
+        "llm_duration": 0.9729933738708496
+      }
+    ],
+    [
+      {
+        "symptom": "perut hebat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.968021392822266,
+        "llm_duration": 0.9494152069091797
+      }
+    ],
+    [
+      {
+        "symptom": "perut tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.91744112968445,
+        "llm_duration": 0.9369003772735596
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut kembung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.85434651374817,
+        "llm_duration": 1.65830659866333
+      }
+    ],
+    [
+      {
+        "symptom": "banyak sendawa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.51265811920166,
+        "llm_duration": 0.940786600112915
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.45344948768616,
+        "llm_duration": 1.706192970275879
+      }
+    ],
+    [
+      {
+        "symptom": "sembelit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.1596474647522,
+        "llm_duration": 0.9556212425231934
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi terbakar di dada",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.11527371406555,
+        "llm_duration": 1.692983627319336
+      }
+    ],
+    [
+      {
+        "symptom": "sulit buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.80826234817505,
+        "llm_duration": 1.6570827960968018
+      }
+    ],
+    [
+      {
+        "symptom": "demam hilang nafsu makan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.46535062789917,
+        "llm_duration": 1.7075603008270264
+      }
+    ],
+    [
+      {
+        "symptom": "nafsu makan menurun drastis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.17291617393494,
+        "llm_duration": 1.700859785079956
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan menurun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.87378096580505,
+        "llm_duration": 1.6352849006652832
+      }
+    ],
+    [
+      {
+        "symptom": "sakit saat buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.5090708732605,
+        "llm_duration": 1.6628551483154297
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.17193174362183,
+        "llm_duration": 1.680525541305542
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan di luar masa menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.85246300697327,
+        "llm_duration": 1.6591031551361084
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan dari anus atau saat buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.51157140731812,
+        "llm_duration": 1.6918447017669678
+      }
+    ],
+    [
+      {
+        "symptom": "kram perut hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.20342087745667,
+        "llm_duration": 1.6593215465545654
+      }
+    ],
+    [
+      {
+        "symptom": "perut sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.86274743080139,
+        "llm_duration": 0.9336256980895996
+      }
+    ],
+    [
+      {
+        "symptom": "tidak bisa buang air kecil,",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.79637789726257,
+        "llm_duration": 1.6470403671264648
+      }
+    ],
+    [
+      {
+        "symptom": "buang air besar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.44342303276062,
+        "llm_duration": 0.9283137321472168
+      }
+    ],
+    [
+      {
+        "symptom": "buang angin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.37174224853516,
+        "llm_duration": 0.9503931999206543
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dada",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.32214045524597,
+        "llm_duration": 1.7152400016784668
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.03738784790039,
+        "llm_duration": 1.7517340183258057
+      }
+    ],
+    [
+      {
+        "symptom": "pusing",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.78912687301636,
+        "llm_duration": 1.73207688331604
+      }
+    ],
+    [
+      {
+        "symptom": "akan pingsan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.5212094783783,
+        "llm_duration": 1.725527048110962
+      }
+    ],
+    [
+      {
+        "symptom": "kram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.246741771698,
+        "llm_duration": 1.7703003883361816
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.01704835891724,
+        "llm_duration": 1.785175085067749
+      }
+    ],
+    [
+      {
+        "symptom": "kurangnya gerakan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.80222940444946,
+        "llm_duration": 1.7317898273468018
+      }
+    ],
+    [
+      {
+        "symptom": "air ketuban yang keruh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.53402471542358,
+        "llm_duration": 1.756993055343628
+      }
+    ],
+    [
+      {
+        "symptom": "janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.29102396965027,
+        "llm_duration": 1.7823295593261719
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.0733597278595,
+        "llm_duration": 0.9968559741973877
+      }
+    ],
+    [
+      {
+        "symptom": "pasokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 98.07022595405579,
+        "llm_duration": 0.982841968536377
+      }
+    ],
+    [
+      {
+        "symptom": "dan nutrisi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.05307340621948,
+        "llm_duration": 1.7619235515594482
+      }
+    ],
+    [
+      {
+        "symptom": "berkurang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.81500339508057,
+        "llm_duration": 1.776904821395874
+      }
+    ],
+    [
+      {
+        "symptom": "kontraksi yang terlalu cepat dan kuat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.59191393852234,
+        "llm_duration": 1.7756969928741455
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan janin berkurang secara drastis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.36761713027954,
+        "llm_duration": 1.7640142440795898
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan lemak di dalam pembuluh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.13163805007935,
+        "llm_duration": 1.7789382934570312
+      }
+    ],
+    [
+      {
+        "symptom": "koroner",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.91058278083801,
+        "llm_duration": 0.9761867523193359
+      }
+    ],
+    [
+      {
+        "symptom": "dada sering berdebar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.8867757320404,
+        "llm_duration": 1.773435115814209
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan di kaki",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.66021704673767,
+        "llm_duration": 1.7528553009033203
+      }
+    ],
+    [
+      {
+        "symptom": "penuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 119.03739190101624,
+        "llm_duration": 0.982968807220459
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman di perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 120.02036762237549,
+        "llm_duration": 0.9739115238189697
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat ditekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 120.9942855834961,
+        "llm_duration": 1.7615008354187012
+      }
+    ],
+    [
+      {
+        "symptom": "perut terlihat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.75579333305359,
+        "llm_duration": 1.7710907459259033
+      }
+    ],
+    [
+      {
+        "symptom": "membesar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.52689099311829,
+        "llm_duration": 0.9744212627410889
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 125.50131869316101,
+        "llm_duration": 1.0066511631011963
+      }
+    ],
+    [
+      {
+        "symptom": "kram perut yang berulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 126.5079755783081,
+        "llm_duration": 1.7538118362426758
+      }
+    ],
+    [
+      {
+        "symptom": "kembung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 128.26179480552673,
+        "llm_duration": 0.9892067909240723
+      }
+    ],
+    [
+      {
+        "symptom": "perut terasa penuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 135.9461271762848,
+        "llm_duration": 0.9745883941650391
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas di perut bagian atas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 136.92072248458862,
+        "llm_duration": 1.7765495777130127
+      }
+    ],
+    [
+      {
+        "symptom": "perut kembung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 138.697279214859,
+        "llm_duration": 1.005096673965454
+      }
+    ],
+    [
+      {
+        "symptom": "sakit maag",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.70238256454468,
+        "llm_duration": 1.010101556777954
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 140.71248960494995,
+        "llm_duration": 1.7515199184417725
+      }
+    ]
+  ],
+  "steps": 59,
+  "diseases": [
+    "Perut Kembung",
+    "Sakit Maag",
+    "Sindrom Iritasi Usus Besar"
+  ],
+  "duration": 149.1082935333252
+}

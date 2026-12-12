@@ -1,0 +1,256 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 46 tahun, saya pasien penyakit ginjal kronis dan hasil lab terakhir menunjukkan kalium saya tinggi. Beberapa hari ini saya merasa badan lemas dan kadang jantung berdebar, tapi tidak sampai sesak. Apakah kalium tinggi pada pasien penyakit ginjal kronis berbahaya, dan apa yang sebaiknya saya lakukan sambil menunggu jadwal kontrol ke dokter?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "denyut jantung tidak beraturan dan cepat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.85080122947693,
+        "llm_duration": 5.080744743347168
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.931551456451416,
+        "llm_duration": 2.2307868003845215
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdebar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.162343978881836,
+        "llm_duration": 2.194267749786377
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.356616497039795,
+        "llm_duration": 3.867105722427368
+      }
+    ],
+    [
+      {
+        "symptom": "kadar kolesterol, ldl, hdl,",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.2237274646759,
+        "llm_duration": 4.086520433425903
+      }
+    ],
+    [
+      {
+        "symptom": "trigliserida yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.310258626937866,
+        "llm_duration": 4.046296119689941
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan kuning di sekitar mata dan kelopak mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.35656094551086,
+        "llm_duration": 4.121483564376831
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dada hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.47804999351501,
+        "llm_duration": 4.026952028274536
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.50500774383545,
+        "llm_duration": 4.075010776519775
+      }
+    ],
+    [
+      {
+        "symptom": "keringat dingin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.5800268650055,
+        "llm_duration": 4.073252201080322
+      }
+    ],
+    [
+      {
+        "symptom": "kelemahan secara tiba-tiba",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.65328764915466,
+        "llm_duration": 4.08153510093689
+      }
+    ],
+    [
+      {
+        "symptom": "berbicara pelo secara mendadak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.73482775688171,
+        "llm_duration": 4.08829140663147
+      }
+    ],
+    [
+      {
+        "symptom": "kadar kalium dalam darah terlalu tinggi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.82312560081482,
+        "llm_duration": 2.261251926422119
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan kadar kalium dalam darah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.08438372612,
+        "llm_duration": 2.254061698913574
+      }
+    ],
+    [
+      {
+        "symptom": "kadar kalsium dalam darah terlalu tinggi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 136.9986960887909,
+        "llm_duration": 2.2754831314086914
+      }
+    ],
+    [
+      {
+        "symptom": "penipisan tulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.27418518066406,
+        "llm_duration": 3.881826877593994
+      }
+    ],
+    [
+      {
+        "symptom": "batu ginjal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.15601921081543,
+        "llm_duration": 3.9431710243225098
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada kerja jantung dan otak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.099200963974,
+        "llm_duration": 2.251479387283325
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 149.35068607330322,
+        "llm_duration": 3.8915958404541016
+      }
+    ],
+    [
+      {
+        "symptom": "muntah-muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 153.24229216575623,
+        "llm_duration": 3.940229654312134
+      }
+    ],
+    [
+      {
+        "symptom": "kalium",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 157.18253421783447,
+        "llm_duration": 2.130211591720581
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 159.31275391578674,
+        "llm_duration": 3.8692896366119385
+      }
+    ]
+  ],
+  "steps": 23,
+  "diseases": [
+    "Hiperkalemia",
+    "Hiperkalsemia",
+    "Hipokalemia"
+  ],
+  "duration": 204.81322932243347
+}

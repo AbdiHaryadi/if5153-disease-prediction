@@ -1,0 +1,498 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eAlo, selamat siang, Dok. Saya sedang hamil 18 minggu dan mengalami keputihan berbau sejak beberapa hari terakhir. Warnanya agak putih kekuningan, jumlahnya lebih banyak dari biasanya, dan kadang terasa gatal ringan. Apakah keputihan berbau saat hamil seperti ini berbahaya untuk janin, atau bisa karena infeksi yang perlu diobati?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "puting gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.688193321228027,
+        "llm_duration": 1.0352485179901123
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.723447322845459,
+        "llm_duration": 0.972881555557251
+      }
+    ],
+    [
+      {
+        "symptom": "parah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.696333169937134,
+        "llm_duration": 0.9599857330322266
+      }
+    ],
+    [
+      {
+        "symptom": "terbangun dari tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.6563241481781,
+        "llm_duration": 1.0026535987854004
+      }
+    ],
+    [
+      {
+        "symptom": "sulit tidur pada malam hari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.658982753753662,
+        "llm_duration": 0.9532582759857178
+      }
+    ],
+    [
+      {
+        "symptom": "kulit puting",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.61224627494812,
+        "llm_duration": 0.9908497333526611
+      }
+    ],
+    [
+      {
+        "symptom": "areola bersisik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.603101968765259,
+        "llm_duration": 1.8765411376953125
+      }
+    ],
+    [
+      {
+        "symptom": "berkerak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.479653120040894,
+        "llm_duration": 0.9337172508239746
+      }
+    ],
+    [
+      {
+        "symptom": "mengelupas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.41337513923645,
+        "llm_duration": 1.8540716171264648
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.267451763153076,
+        "llm_duration": 1.8169894218444824
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak di puting atau payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.084447860717773,
+        "llm_duration": 1.7974159717559814
+      }
+    ],
+    [
+      {
+        "symptom": "pengelupasan kulit di puting",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.881868839263916,
+        "llm_duration": 1.8291079998016357
+      }
+    ],
+    [
+      {
+        "symptom": "keluar nanah atau darah dari puting payudara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.710981845855713,
+        "llm_duration": 1.8243927955627441
+      }
+    ],
+    [
+      {
+        "symptom": "puting payudara tertarik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.53538417816162,
+        "llm_duration": 1.8606281280517578
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.3960177898407,
+        "llm_duration": 1.8286211490631104
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan di bawah ketiak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.22464394569397,
+        "llm_duration": 1.8396127223968506
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.06426239013672,
+        "llm_duration": 1.8532912731170654
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tajam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.91756200790405,
+        "llm_duration": 1.8555653095245361
+      }
+    ],
+    [
+      {
+        "symptom": "tertusuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.773133277893066,
+        "llm_duration": 0.9342029094696045
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.707348346710205,
+        "llm_duration": 1.8421571254730225
+      }
+    ],
+    [
+      {
+        "symptom": "tumbuhnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.549511194229126,
+        "llm_duration": 0.9405956268310547
+      }
+    ],
+    [
+      {
+        "symptom": "bintil di kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.49011278152466,
+        "llm_duration": 0.9260308742523193
+      }
+    ],
+    [
+      {
+        "symptom": "bintil-bintil molluscum contagiosum",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.416149616241455,
+        "llm_duration": 1.8586606979370117
+      }
+    ],
+    [
+      {
+        "symptom": "jerawat di kelamin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.274816036224365,
+        "llm_duration": 0.9458181858062744
+      }
+    ],
+    [
+      {
+        "symptom": "berwarna seperti warna kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.22063994407654,
+        "llm_duration": 0.9406173229217529
+      }
+    ],
+    [
+      {
+        "symptom": "kecil berwarna putih kekuningan di tengah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.16126489639282,
+        "llm_duration": 0.9679806232452393
+      }
+    ],
+    [
+      {
+        "symptom": "bintil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.12925434112549,
+        "llm_duration": 0.9384510517120361
+      }
+    ],
+    [
+      {
+        "symptom": "bintil-bintil moluskum",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.06771183013916,
+        "llm_duration": 0.9284176826477051
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.996134996414185,
+        "llm_duration": 0.9344058036804199
+      }
+    ],
+    [
+      {
+        "symptom": "pecah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.930546283721924,
+        "llm_duration": 1.8494431972503662
+      }
+    ],
+    [
+      {
+        "symptom": "mengeluarkan cairan berwarna putih kekuningan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.77999782562256,
+        "llm_duration": 0.8857889175415039
+      }
+    ],
+    [
+      {
+        "symptom": "ruam kecil berwarna merah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.66579556465149,
+        "llm_duration": 1.7925934791564941
+      }
+    ],
+    [
+      {
+        "symptom": "perih atau menyengat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.45839715003967,
+        "llm_duration": 1.834059238433838
+      }
+    ],
+    [
+      {
+        "symptom": "ruam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.29246234893799,
+        "llm_duration": 0.9373025894165039
+      }
+    ],
+    [
+      {
+        "symptom": "kelenjar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.22977137565613,
+        "llm_duration": 0.9453067779541016
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada ruam yang parah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.17508578300476,
+        "llm_duration": 1.852625846862793
+      }
+    ],
+    [
+      {
+        "symptom": "biang keringat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.027724742889404,
+        "llm_duration": 0.9287528991699219
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di kulit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.60567331314087,
+        "llm_duration": 0.9291455745697021
+      }
+    ],
+    [
+      {
+        "symptom": "ruam berbintik yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.53482532501221,
+        "llm_duration": 1.8223094940185547
+      }
+    ],
+    [
+      {
+        "symptom": "jerawat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.35714101791382,
+        "llm_duration": 0.943408727645874
+      }
+    ],
+    [
+      {
+        "symptom": "lepuhan kecil bersisik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 65.30055904388428,
+        "llm_duration": 0.9296486377716064
+      }
+    ],
+    [
+      {
+        "symptom": "bercak kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.86104154586792,
+        "llm_duration": 1.9100580215454102
+      }
+    ],
+    [
+      {
+        "symptom": "luka lepuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.77110719680786,
+        "llm_duration": 0.9509978294372559
+      }
+    ],
+    [
+      {
+        "symptom": "terbakar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.72212219238281,
+        "llm_duration": 1.8250789642333984
+      }
+    ]
+  ],
+  "steps": 45,
+  "diseases": [
+    "Molluscum Contagiosum",
+    "Kudis",
+    "Ruam Kulit"
+  ],
+  "duration": 78.14559197425842
+}

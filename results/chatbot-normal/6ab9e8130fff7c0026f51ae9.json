@@ -1,0 +1,487 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, hasil pemeriksaan saya positif chlamydia, tapi saya juga pernah membaca gejalanya mirip dengan gonore. Saya sempat mengalami nyeri saat kencing dan cairan tidak normal dari kemaluan. Apakah seseorang bisa terkena chlamydia dan gonore bersamaan, dan apakah pengobatannya berbeda?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.33179569244385,
+        "llm_duration": 1.6014289855957031
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.933228492736816,
+        "llm_duration": 1.364292860031128
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.29752564430237,
+        "llm_duration": 1.395050048828125
+      }
+    ],
+    [
+      {
+        "symptom": "penis gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.692580699920654,
+        "llm_duration": 1.45123291015625
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.143818855285645,
+        "llm_duration": 0.7420334815979004
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.88585686683655,
+        "llm_duration": 1.4170677661895752
+      }
+    ],
+    [
+      {
+        "symptom": "kutil kelamin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.302929639816284,
+        "llm_duration": 1.4070026874542236
+      }
+    ],
+    [
+      {
+        "symptom": "penis lecet",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.70993733406067,
+        "llm_duration": 1.3836281299591064
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.093570709228516,
+        "llm_duration": 0.7251548767089844
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.81873059272766,
+        "llm_duration": 1.3783881664276123
+      }
+    ],
+    [
+      {
+        "symptom": "di saluran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.19712424278259,
+        "llm_duration": 0.6989974975585938
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.89612650871277,
+        "llm_duration": 0.7266390323638916
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.6227707862854,
+        "llm_duration": 0.7011899948120117
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.32396578788757,
+        "llm_duration": 1.3818473815917969
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.70581817626953,
+        "llm_duration": 1.4273521900177002
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.13317608833313,
+        "llm_duration": 0.7203609943389893
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.85354232788086,
+        "llm_duration": 0.7191879749298096
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.57273530960083,
+        "llm_duration": 1.4176905155181885
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di saluran pencernaan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.9752049446106,
+        "llm_duration": 1.4015347957611084
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.37674641609192,
+        "llm_duration": 0.7330083847045898
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.10976028442383,
+        "llm_duration": 0.7461075782775879
+      }
+    ],
+    [
+      {
+        "symptom": "diare berkepanjangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 90.85587310791016,
+        "llm_duration": 1.455611228942871
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 92.31148982048035,
+        "llm_duration": 1.4092183113098145
+      }
+    ],
+    [
+      {
+        "symptom": "bab berdarah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 93.72071409225464,
+        "llm_duration": 1.4138829708099365
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan turun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.1346025466919,
+        "llm_duration": 1.3897924423217773
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.52440071105957,
+        "llm_duration": 1.3977694511413574
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 97.9221761226654,
+        "llm_duration": 1.427060842514038
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit dan tidak nyaman pada sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.34924268722534,
+        "llm_duration": 1.433570146560669
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tumpul, tajam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 100.78281903266907,
+        "llm_duration": 1.3863654136657715
+      }
+    ],
+    [
+      {
+        "symptom": "kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.16919112205505,
+        "llm_duration": 0.7413148880004883
+      }
+    ],
+    [
+      {
+        "symptom": "atau",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.91051197052002,
+        "llm_duration": 0.7163276672363281
+      }
+    ],
+    [
+      {
+        "symptom": "panas di sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.62684559822083,
+        "llm_duration": 1.4238665103912354
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada bantalan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 105.05071830749512,
+        "llm_duration": 1.3447084426879883
+      }
+    ],
+    [
+      {
+        "symptom": "hambatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.395432472229,
+        "llm_duration": 0.7205362319946289
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan kenyamanan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.11597466468811,
+        "llm_duration": 0.729262113571167
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.84524273872375,
+        "llm_duration": 1.4549140930175781
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan bentuk atau ukuran sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 109.30016279220581,
+        "llm_duration": 1.4014201164245605
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan dan tukak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.70952916145325,
+        "llm_duration": 0.7060372829437256
+      }
+    ],
+    [
+      {
+        "symptom": "luka pada lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.4155728816986,
+        "llm_duration": 1.372342586517334
+      }
+    ],
+    [
+      {
+        "symptom": "gas karbondioksida",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.78792214393616,
+        "llm_duration": 1.3925378322601318
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 146.18046641349792,
+        "llm_duration": 1.3703091144561768
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.5507824420929,
+        "llm_duration": 1.399005651473999
+      }
+    ],
+    [
+      {
+        "symptom": "luka pada dinding lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 148.94979453086853,
+        "llm_duration": 1.3971116542816162
+      }
+    ]
+  ],
+  "steps": 44,
+  "diseases": [
+    "Nyeri Sendi",
+    "Infeksi Lambung",
+    "Infeksi Kelenjar Getah Bening"
+  ],
+  "duration": 182.3517463207245
+}

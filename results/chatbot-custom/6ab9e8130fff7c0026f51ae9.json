@@ -1,0 +1,322 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, hasil pemeriksaan saya positif chlamydia, tapi saya juga pernah membaca gejalanya mirip dengan gonore. Saya sempat mengalami nyeri saat kencing dan cairan tidak normal dari kemaluan. Apakah seseorang bisa terkena chlamydia dan gonore bersamaan, dan apakah pengobatannya berbeda?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.783100605010986,
+        "llm_duration": 4.0276100635528564
+      }
+    ],
+    [
+      {
+        "symptom": "gatal-gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.81071925163269,
+        "llm_duration": 3.3068926334381104
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.117618560791016,
+        "llm_duration": 3.23136568069458
+      }
+    ],
+    [
+      {
+        "symptom": "sanitasinya buruk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.91955924034119,
+        "llm_duration": 2.052227020263672
+      }
+    ],
+    [
+      {
+        "symptom": "kematian ibu dan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.97179317474365,
+        "llm_duration": 3.2060723304748535
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada hati atau liver",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.17787718772888,
+        "llm_duration": 3.366623640060425
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan di jaringan hati",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.544508934021,
+        "llm_duration": 3.272752046585083
+      }
+    ],
+    [
+      {
+        "symptom": "dapat melemah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 123.39041137695312,
+        "llm_duration": 2.055236577987671
+      }
+    ],
+    [
+      {
+        "symptom": "rusaknya saluran kemih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 125.44565653800964,
+        "llm_duration": 2.050140857696533
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menunda buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.49580931663513,
+        "llm_duration": 3.2076385021209717
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan kuat untuk buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.7034568786621,
+        "llm_duration": 3.280082941055298
+      }
+    ],
+    [
+      {
+        "symptom": "tinja dapat keluar secara tiba-tiba atau tanpa disadari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 133.98354840278625,
+        "llm_duration": 3.310361385345459
+      }
+    ],
+    [
+      {
+        "symptom": "di saluran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 170.83986258506775,
+        "llm_duration": 2.058290481567383
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 172.89816045761108,
+        "llm_duration": 2.128648281097412
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 175.02681636810303,
+        "llm_duration": 2.098539352416992
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada dinding lambung dan usus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 177.12536883354187,
+        "llm_duration": 3.3310322761535645
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 180.45641684532166,
+        "llm_duration": 3.2535400390625
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 183.70998549461365,
+        "llm_duration": 3.287285566329956
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di kandung kemih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 220.6384880542755,
+        "llm_duration": 2.1704838275909424
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika buang air kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 222.8089828491211,
+        "llm_duration": 2.171924591064453
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 224.98091793060303,
+        "llm_duration": 2.0820367336273193
+      }
+    ],
+    [
+      {
+        "symptom": "panas,",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 227.06297183036804,
+        "llm_duration": 2.0831480026245117
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 229.14613103866577,
+        "llm_duration": 3.2816216945648193
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 232.42776823043823,
+        "llm_duration": 2.107077121734619
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 234.53486156463623,
+        "llm_duration": 3.443420886993408
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada saluran kemih",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 237.97829937934875,
+        "llm_duration": 2.0985169410705566
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 240.0768256187439,
+        "llm_duration": 3.2456471920013428
+      }
+    ],
+    [
+      {
+        "symptom": "rasa terbakar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 243.32250046730042,
+        "llm_duration": 3.269259214401245
+      }
+    ]
+  ],
+  "steps": 29,
+  "diseases": [
+    "Infeksi Saluran Kemih",
+    "Cystitis",
+    "Kencing Sakit"
+  ],
+  "duration": 280.2165439128876
+}

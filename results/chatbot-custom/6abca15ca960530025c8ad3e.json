@@ -1,0 +1,333 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat siang, Dok. Saya perempuan usia 40 tahun. Jantung saya sering berdebar hilang timbul saat stres, terutama kalau sedang banyak pekerjaan atau kurang tidur. Debarnya kadang terasa cepat beberapa menit lalu reda sendiri, tapi membuat saya jadi kepikiran. Apakah ini bisa karena cemas saja, atau perlu diperiksa untuk memastikan tidak ada gangguan jantung?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "rasa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.759562253952026,
+        "llm_duration": 1.604501485824585
+      }
+    ],
+    [
+      {
+        "symptom": "cemas atau khawatir yang berlebihan dan tidak terkendali",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.36407232284546,
+        "llm_duration": 1.1192677021026611
+      }
+    ],
+    [
+      {
+        "symptom": "banyak berkeringat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.48334860801697,
+        "llm_duration": 2.03124737739563
+      }
+    ],
+    [
+      {
+        "symptom": "sulit bernapas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.51460385322571,
+        "llm_duration": 1.0365197658538818
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdebar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.55113172531128,
+        "llm_duration": 1.0418121814727783
+      }
+    ],
+    [
+      {
+        "symptom": "cemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.59295129776001,
+        "llm_duration": 1.088942527770996
+      }
+    ],
+    [
+      {
+        "symptom": "khawatir yang berlebihan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.681904315948486,
+        "llm_duration": 1.06955885887146
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan cemas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.75147342681885,
+        "llm_duration": 1.0600757598876953
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.811556816101074,
+        "llm_duration": 1.0158183574676514
+      }
+    ],
+    [
+      {
+        "symptom": "pernapasan yang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.82738280296326,
+        "llm_duration": 1.0570802688598633
+      }
+    ],
+    [
+      {
+        "symptom": "cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.88447070121765,
+        "llm_duration": 1.0510647296905518
+      }
+    ],
+    [
+      {
+        "symptom": "sesak napas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.935542583465576,
+        "llm_duration": 1.0826964378356934
+      }
+    ],
+    [
+      {
+        "symptom": "jantung berdegup cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.0182466506958,
+        "llm_duration": 1.0709030628204346
+      }
+    ],
+    [
+      {
+        "symptom": "pusing",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.08915829658508,
+        "llm_duration": 2.1169939041137695
+      }
+    ],
+    [
+      {
+        "symptom": "pingsan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.2061607837677,
+        "llm_duration": 1.06522536277771
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.27139377593994,
+        "llm_duration": 2.069425582885742
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan keseimbangan asam dan basa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.34082913398743,
+        "llm_duration": 2.0669310092926025
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan kualitas hidup",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.4077684879303,
+        "llm_duration": 1.0371603965759277
+      }
+    ],
+    [
+      {
+        "symptom": "sesak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.44493770599365,
+        "llm_duration": 2.113847255706787
+      }
+    ],
+    [
+      {
+        "symptom": "tekanan darah menurun secara",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.55879259109497,
+        "llm_duration": 2.0870206356048584
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.645822525024414,
+        "llm_duration": 2.0212979316711426
+      }
+    ],
+    [
+      {
+        "symptom": "takut atau gelisah yang berlebihan secara tiba-tiba tanpa sebab yang jelas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.70531058311462,
+        "llm_duration": 2.1040992736816406
+      }
+    ],
+    [
+      {
+        "symptom": "detak jantung yang bertambah cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.80941724777222,
+        "llm_duration": 1.0801081657409668
+      }
+    ],
+    [
+      {
+        "symptom": "napas pendek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.88953852653503,
+        "llm_duration": 1.0829486846923828
+      }
+    ],
+    [
+      {
+        "symptom": "tegang otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.97250270843506,
+        "llm_duration": 1.0631287097930908
+      }
+    ],
+    [
+      {
+        "symptom": "gemetar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.035640001297,
+        "llm_duration": 2.071037769317627
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan suasana secara tiba-tiba maupun mengalami",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.10668540000916,
+        "llm_duration": 1.0876977443695068
+      }
+    ],
+    [
+      {
+        "symptom": "overload",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.19439172744751,
+        "llm_duration": 1.0692875385284424
+      }
+    ],
+    [
+      {
+        "symptom": "serangan panik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.26368808746338,
+        "llm_duration": 1.0339303016662598
+      }
+    ]
+  ],
+  "steps": 30,
+  "diseases": [
+    "Serangan Panik",
+    "Gangguan Kecemasan Umum",
+    "Hiperventilasi"
+  ],
+  "duration": 86.29947900772095
+}

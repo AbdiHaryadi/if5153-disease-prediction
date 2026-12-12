@@ -1,0 +1,113 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSiang, Dok, mau bertanya. Saya laki-laki umur 42 tahun, saya didiagnosis hiperkalemia dan sedang diminta membatasi makanan tinggi kalium. Masalahnya, saya sering membeli makanan kemasan karena praktis, tapi bingung membaca label gizinya. Bagaimana tips memilih makanan kemasan bagi penderita hiperkalemia agar tidak salah pilih, terutama untuk melihat kandungan kalium, natrium, atau bahan tambahan tertentu?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "kadar kalium dalam darah terlalu tinggi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.044575691223145,
+        "llm_duration": 2.8053138256073
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan kadar kalium dalam darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.849902868270874,
+        "llm_duration": 4.17357611656189
+      }
+    ],
+    [
+      {
+        "symptom": "diare",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.02348732948303,
+        "llm_duration": 4.1713244915008545
+      }
+    ],
+    [
+      {
+        "symptom": "muntah-muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.194820404052734,
+        "llm_duration": 4.236299991607666
+      }
+    ],
+    [
+      {
+        "symptom": "kadar kalsium dalam darah terlalu tinggi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.0853488445282,
+        "llm_duration": 4.162339210510254
+      }
+    ],
+    [
+      {
+        "symptom": "penipisan tulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.24769759178162,
+        "llm_duration": 4.151945114135742
+      }
+    ],
+    [
+      {
+        "symptom": "batu ginjal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.3996524810791,
+        "llm_duration": 4.1502978801727295
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada kerja jantung dan otak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 95.5499587059021,
+        "llm_duration": 4.181053400039673
+      }
+    ],
+    [
+      {
+        "symptom": "kadar magnesium dalam darah terlalu tinggi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.73102045059204,
+        "llm_duration": 4.149917364120483
+      }
+    ]
+  ],
+  "steps": 10,
+  "diseases": [
+    "Hiperkalemia",
+    "Hipermagnesemia",
+    "Hiperkalsemia"
+  ],
+  "duration": 137.52610540390015
+}

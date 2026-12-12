@@ -1,0 +1,388 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 45 tahun, baru menjalani tindakan pengangkatan keratosis seboroik sekitar 1 minggu lalu. Awalnya luka bekas operasi tampak mengering, tapi sekarang muncul nanah pada bekas operasi keratosis seboroik dan area sekitarnya agak merah serta nyeri kalau tersentuh. Apakah ini tanda infeksi luka operasi, dan apakah perlu segera kontrol lagi?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.78391432762146,
+        "llm_duration": 2.1719677448272705
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada satu atau beberapa kelenjar getah bening",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.955886363983154,
+        "llm_duration": 2.687795877456665
+      }
+    ],
+    [
+      {
+        "symptom": "bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.64368724822998,
+        "llm_duration": 2.737739086151123
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.38143229484558,
+        "llm_duration": 0.7825019359588623
+      }
+    ],
+    [
+      {
+        "symptom": "merah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.163941383361816,
+        "llm_duration": 0.7668201923370361
+      }
+    ],
+    [
+      {
+        "symptom": "teraba hangat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.93076729774475,
+        "llm_duration": 1.8655915260314941
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.796363830566406,
+        "llm_duration": 2.5901260375976562
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan seperti",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.38649463653564,
+        "llm_duration": 2.5513856410980225
+      }
+    ],
+    [
+      {
+        "symptom": "kutil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.93789029121399,
+        "llm_duration": 1.5185766220092773
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan seperti kutil di kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.456472158432,
+        "llm_duration": 2.580247640609741
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.03672480583191,
+        "llm_duration": 2.55487060546875
+      }
+    ],
+    [
+      {
+        "symptom": "berwarna lebih gelap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.5916051864624,
+        "llm_duration": 2.5761756896972656
+      }
+    ],
+    [
+      {
+        "symptom": "kecokelatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.16778588294983,
+        "llm_duration": 1.8225467205047607
+      }
+    ],
+    [
+      {
+        "symptom": "kehitaman",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 77.99033761024475,
+        "llm_duration": 2.5637590885162354
+      }
+    ],
+    [
+      {
+        "symptom": "berbentuk bulat atau lonjong",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.55410313606262,
+        "llm_duration": 2.580885410308838
+      }
+    ],
+    [
+      {
+        "symptom": "bertekstur kasar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.13499307632446,
+        "llm_duration": 2.553295612335205
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.68829369544983,
+        "llm_duration": 1.5238330364227295
+      }
+    ],
+    [
+      {
+        "symptom": "infeksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 87.21213173866272,
+        "llm_duration": 1.8157920837402344
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.02793002128601,
+        "llm_duration": 2.537463426589966
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan berwarna gelap di kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.56541228294373,
+        "llm_duration": 2.5464303493499756
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada jari-jari tangan atau kaki",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 94.11184906959534,
+        "llm_duration": 2.552126407623291
+      }
+    ],
+    [
+      {
+        "symptom": "membengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 96.66398072242737,
+        "llm_duration": 2.5558626651763916
+      }
+    ],
+    [
+      {
+        "symptom": "jari-jari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.21984839439392,
+        "llm_duration": 1.8646140098571777
+      }
+    ],
+    [
+      {
+        "symptom": "meradang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 101.084468126297,
+        "llm_duration": 2.606750726699829
+      }
+    ],
+    [
+      {
+        "symptom": "sulit digerakkan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 103.69122457504272,
+        "llm_duration": 2.5604586601257324
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada tendon jari dan selaput pembungkusnya",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 106.25168871879578,
+        "llm_duration": 2.6495068073272705
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pada sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.90120148658752,
+        "llm_duration": 2.587890863418579
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 111.4891037940979,
+        "llm_duration": 0.8043785095214844
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan tidur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 112.29348731040955,
+        "llm_duration": 2.614722728729248
+      }
+    ],
+    [
+      {
+        "symptom": "jari kaku",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.90821576118469,
+        "llm_duration": 2.620915651321411
+      }
+    ],
+    [
+      {
+        "symptom": "sulit bergerak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 117.5291383266449,
+        "llm_duration": 2.5372626781463623
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan beraktivitas atau bekerja menggunakan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 120.06640696525574,
+        "llm_duration": 2.577575206756592
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 173.1140239238739,
+        "llm_duration": 2.6014463901519775
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 175.71547937393188,
+        "llm_duration": 1.8381667137145996
+      }
+    ]
+  ],
+  "steps": 35,
+  "diseases": [
+    "Infeksi Kelenjar Getah Bening",
+    "Daktilitis",
+    "Reactive Arthritis"
+  ],
+  "duration": 227.97114992141724
+}

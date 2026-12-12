@@ -1,0 +1,531 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, selamat pagi, Dokter. Saya pria usia 41 tahun. Nyeri otot menyebar karena fibromyalgia saya sering kambuh, terutama setelah aktivitas agak berat atau saat kurang tidur. Saya ingin mencoba yoga ringan di rumah supaya tubuh tidak kaku dan tidur lebih nyaman, tapi takut gerakannya malah memperparah nyeri. Apakah yoga aman untuk penderita fibromyalgia yang sering pegal dan mudah lelah?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "nyeri otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.94899368286133,
+        "llm_duration": 2.715207099914551
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat buang air kecil atau buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.66421365737915,
+        "llm_duration": 4.1824562549591064
+      }
+    ],
+    [
+      {
+        "symptom": "tidak mampu menahan buang air kecil atau buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.84667706489563,
+        "llm_duration": 4.186091423034668
+      }
+    ],
+    [
+      {
+        "symptom": "kaku di area leher",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.032777547836304,
+        "llm_duration": 2.6193814277648926
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.65216660499573,
+        "llm_duration": 2.6043078899383545
+      }
+    ],
+    [
+      {
+        "symptom": "kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.25648212432861,
+        "llm_duration": 2.5783443450927734
+      }
+    ],
+    [
+      {
+        "symptom": "lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.834834575653076,
+        "llm_duration": 4.082890748977661
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di sekujur tubuh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.9177348613739,
+        "llm_duration": 2.64021897315979
+      }
+    ],
+    [
+      {
+        "symptom": "rasa lelah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.55797004699707,
+        "llm_duration": 2.5985076427459717
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan tidur",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.156487464904785,
+        "llm_duration": 2.6103975772857666
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.7668924331665,
+        "llm_duration": 4.050803184509277
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dan kaku pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.81770515441895,
+        "llm_duration": 2.590834856033325
+      }
+    ],
+    [
+      {
+        "symptom": "cedera",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.40855503082275,
+        "llm_duration": 4.059763193130493
+      }
+    ],
+    [
+      {
+        "symptom": "sulit melakukan aktivitas sehari-hari",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.46833348274231,
+        "llm_duration": 2.6519312858581543
+      }
+    ],
+    [
+      {
+        "symptom": "sulit makan dan minum",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.12027263641357,
+        "llm_duration": 4.150681495666504
+      }
+    ],
+    [
+      {
+        "symptom": "tersedak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.27096176147461,
+        "llm_duration": 4.014094829559326
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri punggung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 119.9920175075531,
+        "llm_duration": 2.631237030029297
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit atau kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 122.62326288223267,
+        "llm_duration": 2.626894235610962
+      }
+    ],
+    [
+      {
+        "symptom": "tiba-tiba",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 125.25016570091248,
+        "llm_duration": 2.5998618602752686
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri punggung ringan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.85004115104675,
+        "llm_duration": 2.6241111755371094
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.47416281700134,
+        "llm_duration": 2.647684097290039
+      }
+    ],
+    [
+      {
+        "symptom": "timbul",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 133.1218559741974,
+        "llm_duration": 4.094736099243164
+      }
+    ],
+    [
+      {
+        "symptom": "sakit punggung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 137.21660041809082,
+        "llm_duration": 2.592419385910034
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.80902981758118,
+        "llm_duration": 4.071958065032959
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada tulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 143.88099908828735,
+        "llm_duration": 4.1031317710876465
+      }
+    ],
+    [
+      {
+        "symptom": "kelemahan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.98414301872253,
+        "llm_duration": 2.5708847045898438
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 150.55503678321838,
+        "llm_duration": 2.5202767848968506
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit dan tidak nyaman pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 153.07532334327698,
+        "llm_duration": 2.564579725265503
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tumpul, tajam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 155.63991713523865,
+        "llm_duration": 4.0216169357299805
+      }
+    ],
+    [
+      {
+        "symptom": "atau",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 159.66154980659485,
+        "llm_duration": 3.9279448986053467
+      }
+    ],
+    [
+      {
+        "symptom": "panas di sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 163.58950328826904,
+        "llm_duration": 2.528388023376465
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada bantalan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 166.11791396141052,
+        "llm_duration": 4.009008169174194
+      }
+    ],
+    [
+      {
+        "symptom": "hambatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 170.12693738937378,
+        "llm_duration": 2.5331954956054688
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan kenyamanan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 172.66015076637268,
+        "llm_duration": 2.5811870098114014
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 175.24134731292725,
+        "llm_duration": 4.017921447753906
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan bentuk atau ukuran sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 179.2592809200287,
+        "llm_duration": 4.054123878479004
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri dan kaku di area bahu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 183.31342887878418,
+        "llm_duration": 2.6350574493408203
+      }
+    ],
+    [
+      {
+        "symptom": "menggerakkan sendi bahu atau lengan atas",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 185.94850754737854,
+        "llm_duration": 2.5920627117156982
+      }
+    ],
+    [
+      {
+        "symptom": "menjadi kaku dan mengeras",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 188.54057931900024,
+        "llm_duration": 2.556185722351074
+      }
+    ],
+    [
+      {
+        "symptom": "bahu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 191.09677505493164,
+        "llm_duration": 2.5108821392059326
+      }
+    ],
+    [
+      {
+        "symptom": "digerakkan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 193.60766696929932,
+        "llm_duration": 2.5423693656921387
+      }
+    ],
+    [
+      {
+        "symptom": "patah tulang lengan atau selangka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 196.15004634857178,
+        "llm_duration": 4.014516115188599
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri bahu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 233.8862898349762,
+        "llm_duration": 2.522317409515381
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 236.40862011909485,
+        "llm_duration": 2.5513064861297607
+      }
+    ],
+    [
+      {
+        "symptom": "kaku atau tegang pada area bahu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 238.95994424819946,
+        "llm_duration": 2.529892921447754
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 241.4898612499237,
+        "llm_duration": 4.026175260543823
+      }
+    ],
+    [
+      {
+        "symptom": "berat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 245.51605081558228,
+        "llm_duration": 3.9943864345550537
+      }
+    ]
+  ],
+  "steps": 48,
+  "diseases": [
+    "Nyeri Punggung",
+    "Nyeri Sendi",
+    "Nyeri Bahu"
+  ],
+  "duration": 283.23710203170776
+}

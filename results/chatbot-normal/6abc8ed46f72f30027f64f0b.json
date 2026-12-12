@@ -1,0 +1,267 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, selamat siang, Dok, mau tanya. Saya pria usia 30 tahun, beberapa minggu ini sedang banyak tekanan pekerjaan dan tidur juga kurang teratur. Saat berhubungan dengan pasangan, awalnya masih bisa ereksi, tapi cepat melemah dan saya jadi makin kepikiran. Saya merasa takut tidak bisa memuaskan pasangan. Apakah ini bisa karena stres, atau perlu diperiksa ke dokter?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "terpuaskan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.0918710231781,
+        "llm_duration": 0.8601810932159424
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.952056884765625,
+        "llm_duration": 0.7922098636627197
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.744271278381348,
+        "llm_duration": 1.515516757965088
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan kerja organ jantung",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.259793281555176,
+        "llm_duration": 0.7845749855041504
+      }
+    ],
+    [
+      {
+        "symptom": "hilangnya hasrat seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.04437279701233,
+        "llm_duration": 0.7930150032043457
+      }
+    ],
+    [
+      {
+        "symptom": "kehilangan atau turunnya hasrat untuk berhubungan seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.837393522262573,
+        "llm_duration": 0.835669994354248
+      }
+    ],
+    [
+      {
+        "symptom": "laki-laki",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.673076391220093,
+        "llm_duration": 0.7863919734954834
+      }
+    ],
+    [
+      {
+        "symptom": "ereksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.459473133087158,
+        "llm_duration": 0.7944316864013672
+      }
+    ],
+    [
+      {
+        "symptom": "ejakulasi terlalu cepat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.253909826278687,
+        "llm_duration": 0.7645106315612793
+      }
+    ],
+    [
+      {
+        "symptom": "ejakulasi dini",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.018431425094604,
+        "llm_duration": 0.7638678550720215
+      }
+    ],
+    [
+      {
+        "symptom": "terlalu lama",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.78230381011963,
+        "llm_duration": 0.7912695407867432
+      }
+    ],
+    [
+      {
+        "symptom": "berhubungan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.573579788208008,
+        "llm_duration": 0.7775921821594238
+      }
+    ],
+    [
+      {
+        "symptom": "penis",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.351177215576172,
+        "llm_duration": 0.7538485527038574
+      }
+    ],
+    [
+      {
+        "symptom": "tidak bisa ereksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.10503125190735,
+        "llm_duration": 0.765845537185669
+      }
+    ],
+    [
+      {
+        "symptom": "tidak mampu mempertahankan ereksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.870882272720337,
+        "llm_duration": 0.7534403800964355
+      }
+    ],
+    [
+      {
+        "symptom": "psikologis",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.624327898025513,
+        "llm_duration": 0.7748408317565918
+      }
+    ],
+    [
+      {
+        "symptom": "masalah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.399178504943848,
+        "llm_duration": 0.8018805980682373
+      }
+    ],
+    [
+      {
+        "symptom": "melengkungnya penis secara abnormal saat ereksi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.2010657787323,
+        "llm_duration": 0.7934563159942627
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.994532108306885,
+        "llm_duration": 0.7967700958251953
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan saat berhubungan intim",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.79131245613098,
+        "llm_duration": 0.779242753982544
+      }
+    ],
+    [
+      {
+        "symptom": "sulit buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.570561170578,
+        "llm_duration": 1.5705244541168213
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan saat berhubungan seksual",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.141093015670776,
+        "llm_duration": 0.7830235958099365
+      }
+    ],
+    [
+      {
+        "symptom": "ereksi sementara",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.92412781715393,
+        "llm_duration": 0.7656710147857666
+      }
+    ]
+  ],
+  "steps": 24,
+  "diseases": [
+    "Disfungsi Seksual",
+    "Impotensi",
+    "Penis Bengkok"
+  ],
+  "duration": 54.136324644088745
+}

@@ -1,0 +1,410 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eBayi saya sering cegukan dalam kandungan, Dok, terutama saat usia kehamilan masuk 32 minggu. Rasanya seperti kedutan teratur di perut selama beberapa menit, lalu berhenti sendiri. Kadang dalam sehari bisa terasa beberapa kali. Apakah cegukan janin seperti ini normal, atau ada tanda yang perlu saya waspadai?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "berhentinya kehamilan secara spontan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 4.8772454261779785,
+        "llm_duration": 0.9525673389434814
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 5.829816818237305,
+        "llm_duration": 1.536360740661621
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.3661816120147705,
+        "llm_duration": 0.7704041004180908
+      }
+    ],
+    [
+      {
+        "symptom": "bercak darah dari vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 8.136592626571655,
+        "llm_duration": 1.5652339458465576
+      }
+    ],
+    [
+      {
+        "symptom": "keguguran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.701831340789795,
+        "llm_duration": 0.8647119998931885
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.56655502319336,
+        "llm_duration": 0.8156008720397949
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.382160663604736,
+        "llm_duration": 0.8049840927124023
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.1871497631073,
+        "llm_duration": 1.52996826171875
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di perut bagian bawah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.717122793197632,
+        "llm_duration": 0.7867672443389893
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.50389814376831,
+        "llm_duration": 1.5121791362762451
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.016082048416138,
+        "llm_duration": 1.5737082958221436
+      }
+    ],
+    [
+      {
+        "symptom": "syok",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.58979558944702,
+        "llm_duration": 0.7862780094146729
+      }
+    ],
+    [
+      {
+        "symptom": "sedih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.376084327697754,
+        "llm_duration": 1.5999603271484375
+      }
+    ],
+    [
+      {
+        "symptom": "marah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.976049423217773,
+        "llm_duration": 1.5538246631622314
+      }
+    ],
+    [
+      {
+        "symptom": "kurangnya gerakan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.529884099960327,
+        "llm_duration": 1.5432071685791016
+      }
+    ],
+    [
+      {
+        "symptom": "air ketuban yang keruh",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.07309579849243,
+        "llm_duration": 0.7762720584869385
+      }
+    ],
+    [
+      {
+        "symptom": "janin",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.849374771118164,
+        "llm_duration": 0.7966923713684082
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.646071672439575,
+        "llm_duration": 0.776587724685669
+      }
+    ],
+    [
+      {
+        "symptom": "pasokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.422664880752563,
+        "llm_duration": 0.8069241046905518
+      }
+    ],
+    [
+      {
+        "symptom": "dan nutrisi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.229593992233276,
+        "llm_duration": 0.7875809669494629
+      }
+    ],
+    [
+      {
+        "symptom": "berkurang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.01718544960022,
+        "llm_duration": 0.7930474281311035
+      }
+    ],
+    [
+      {
+        "symptom": "kontraksi yang terlalu cepat dan kuat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.810237884521484,
+        "llm_duration": 1.5326855182647705
+      }
+    ],
+    [
+      {
+        "symptom": "gerakan janin berkurang secara drastis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.34293007850647,
+        "llm_duration": 1.587137222290039
+      }
+    ],
+    [
+      {
+        "symptom": "bunyi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.93007254600525,
+        "llm_duration": 0.8119790554046631
+      }
+    ],
+    [
+      {
+        "symptom": "hik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.742056608200073,
+        "llm_duration": 0.7996764183044434
+      }
+    ],
+    [
+      {
+        "symptom": "mengambil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.54173946380615,
+        "llm_duration": 0.7976183891296387
+      }
+    ],
+    [
+      {
+        "symptom": "kontraksi diafragma",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.33936285972595,
+        "llm_duration": 1.5814099311828613
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.912720918655396,
+        "llm_duration": 1.5587430000305176
+      }
+    ],
+    [
+      {
+        "symptom": "tekanan darah menurun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.47146987915039,
+        "llm_duration": 1.6091926097869873
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.080668926239014,
+        "llm_duration": 1.5721943378448486
+      }
+    ],
+    [
+      {
+        "symptom": "tinggi anak yang lebih pendek",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.669652700424194,
+        "llm_duration": 0.7980027198791504
+      }
+    ],
+    [
+      {
+        "symptom": "kekurangan nutrisi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.46766233444214,
+        "llm_duration": 1.5052523612976074
+      }
+    ],
+    [
+      {
+        "symptom": "gizi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.9729208946228,
+        "llm_duration": 0.7792177200317383
+      }
+    ],
+    [
+      {
+        "symptom": "batuk lebih dari 2 minggu",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.7521448135376,
+        "llm_duration": 1.5248947143554688
+      }
+    ],
+    [
+      {
+        "symptom": "diare berulang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.277050256729126,
+        "llm_duration": 0.8037431240081787
+      }
+    ],
+    [
+      {
+        "symptom": "stunting",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.08080220222473,
+        "llm_duration": 1.5705158710479736
+      }
+    ]
+  ],
+  "steps": 37,
+  "diseases": [
+    "Keguguran",
+    "Stunting",
+    "Fetal Distress (Gawat Janin)"
+  ],
+  "duration": 61.69200277328491
+}

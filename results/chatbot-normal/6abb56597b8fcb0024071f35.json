@@ -1,0 +1,377 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya perempuan umur 35 tahun. Berat badan saya turun setelah operasi usus sekitar 1 bulan yang lalu. Nafsu makan sebenarnya mulai membaik, tapi porsi makan masih sedikit karena cepat kenyang dan kadang perut terasa begah. Apakah penurunan berat badan setelah operasi usus termasuk normal, atau perlu diperiksa lagi? Bagaimana cara memastikan asupan nutrisi tetap cukup dan adakah makanan khusus yang sebaiknya diberikan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.54914355278015,
+        "llm_duration": 0.9322655200958252
+      }
+    ],
+    [
+      {
+        "symptom": "rasa takut yang berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.48141384124756,
+        "llm_duration": 1.594205617904663
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.07562494277954,
+        "llm_duration": 0.819852352142334
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.895482301712036,
+        "llm_duration": 0.8435688018798828
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan pada anggota keluarga",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.739057064056396,
+        "llm_duration": 1.577977180480957
+      }
+    ],
+    [
+      {
+        "symptom": "makan dan suasana",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.31703996658325,
+        "llm_duration": 0.8483216762542725
+      }
+    ],
+    [
+      {
+        "symptom": "pengalaman buruk terhadap makanan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.165366649627686,
+        "llm_duration": 1.5592379570007324
+      }
+    ],
+    [
+      {
+        "symptom": "perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.72461795806885,
+        "llm_duration": 0.8547906875610352
+      }
+    ],
+    [
+      {
+        "symptom": "penuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 35.57942080497742,
+        "llm_duration": 1.579484462738037
+      }
+    ],
+    [
+      {
+        "symptom": "kram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.15891075134277,
+        "llm_duration": 1.5749447345733643
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman di perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.733861684799194,
+        "llm_duration": 0.8486084938049316
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat ditekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.582475900650024,
+        "llm_duration": 1.5999367237091064
+      }
+    ],
+    [
+      {
+        "symptom": "perut terlihat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.18242931365967,
+        "llm_duration": 1.6072871685028076
+      }
+    ],
+    [
+      {
+        "symptom": "membesar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.78972268104553,
+        "llm_duration": 1.6300439834594727
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan melebihi ukuran berat badan normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.41977286338806,
+        "llm_duration": 1.6316123008728027
+      }
+    ],
+    [
+      {
+        "symptom": "menurunkan berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.05139470100403,
+        "llm_duration": 0.8191943168640137
+      }
+    ],
+    [
+      {
+        "symptom": "khawatir",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.87060189247131,
+        "llm_duration": 0.8363134860992432
+      }
+    ],
+    [
+      {
+        "symptom": "penurunan berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.70692038536072,
+        "llm_duration": 0.8545889854431152
+      }
+    ],
+    [
+      {
+        "symptom": "peningkatan aktivitas fisik",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.561517000198364,
+        "llm_duration": 1.605353832244873
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di saluran pencernaan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.91650652885437,
+        "llm_duration": 1.6548762321472168
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.57138895988464,
+        "llm_duration": 1.6015896797180176
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.17298436164856,
+        "llm_duration": 1.6088244915008545
+      }
+    ],
+    [
+      {
+        "symptom": "diare berkepanjangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.78181672096252,
+        "llm_duration": 1.583418369293213
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.36524176597595,
+        "llm_duration": 1.5940003395080566
+      }
+    ],
+    [
+      {
+        "symptom": "bab berdarah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.95924878120422,
+        "llm_duration": 1.5993459224700928
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan turun",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.55860090255737,
+        "llm_duration": 0.8092372417449951
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.36784434318542,
+        "llm_duration": 1.6252825260162354
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan lemak di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 111.60989046096802,
+        "llm_duration": 1.5948200225830078
+      }
+    ],
+    [
+      {
+        "symptom": "kelebihan berat badan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.20471620559692,
+        "llm_duration": 1.6474874019622803
+      }
+    ],
+    [
+      {
+        "symptom": "perut buncit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.85220980644226,
+        "llm_duration": 1.6140098571777344
+      }
+    ],
+    [
+      {
+        "symptom": "perut membesar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 116.46622562408447,
+        "llm_duration": 1.5618290901184082
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 118.0280659198761,
+        "llm_duration": 1.5702595710754395
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan menurun",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.3143594264984,
+        "llm_duration": 0.8335795402526855
+      }
+    ]
+  ],
+  "steps": 34,
+  "diseases": [
+    "Anoreksia Nervosa",
+    "Berat Badan Berlebih",
+    "Refeeding Syndrome"
+  ],
+  "duration": 169.8008885383606
+}

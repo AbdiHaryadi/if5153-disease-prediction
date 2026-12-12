@@ -1,0 +1,443 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo Dokter, saya laki-laki umur 35 tahun. Saya ingin bertanya. Sakit kepala sering muncul saat bangun tidur, Dok, terutama di bagian belakang kepala dan leher terasa kaku. Biasanya membaik setelah beberapa jam, tapi beberapa hari ini terasa cukup mengganggu aktivitas pagi. Saya juga sering tidur larut dan posisi tidur mungkin kurang nyaman. Apakah ini bisa karena kurang tidur, tegang otot, atau perlu diperiksa?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.41770100593567,
+        "llm_duration": 1.6400763988494873
+      }
+    ],
+    [
+      {
+        "symptom": "leher",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.05778193473816,
+        "llm_duration": 1.568558692932129
+      }
+    ],
+    [
+      {
+        "symptom": "kaku dan tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.626344919204712,
+        "llm_duration": 1.6182208061218262
+      }
+    ],
+    [
+      {
+        "symptom": "tegang otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.244577169418335,
+        "llm_duration": 1.6123392581939697
+      }
+    ],
+    [
+      {
+        "symptom": "sakit lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.856923818588257,
+        "llm_duration": 2.898430585861206
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 31.755367279052734,
+        "llm_duration": 2.7680583000183105
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.52343010902405,
+        "llm_duration": 1.6949405670166016
+      }
+    ],
+    [
+      {
+        "symptom": "lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.21837592124939,
+        "llm_duration": 1.6761550903320312
+      }
+    ],
+    [
+      {
+        "symptom": "terasa kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 37.89453649520874,
+        "llm_duration": 0.847752571105957
+      }
+    ],
+    [
+      {
+        "symptom": "sulit diluruskan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.742295265197754,
+        "llm_duration": 0.8567187786102295
+      }
+    ],
+    [
+      {
+        "symptom": "lutut bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.599018573760986,
+        "llm_duration": 1.691098690032959
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan sendi lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.290133237838745,
+        "llm_duration": 1.6683952808380127
+      }
+    ],
+    [
+      {
+        "symptom": "perubahan bentuk tungkai",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.9585337638855,
+        "llm_duration": 1.6863722801208496
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.64491081237793,
+        "llm_duration": 0.8514482975006104
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.49636435508728,
+        "llm_duration": 1.6338541507720947
+      }
+    ],
+    [
+      {
+        "symptom": "kemerahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.130223751068115,
+        "llm_duration": 1.6612529754638672
+      }
+    ],
+    [
+      {
+        "symptom": "lebam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.791481733322144,
+        "llm_duration": 1.6340925693511963
+      }
+    ],
+    [
+      {
+        "symptom": "pada",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.42558169364929,
+        "llm_duration": 0.8359384536743164
+      }
+    ],
+    [
+      {
+        "symptom": "kulit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.26153373718262,
+        "llm_duration": 1.696652889251709
+      }
+    ],
+    [
+      {
+        "symptom": "menjadi hangat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.958192348480225,
+        "llm_duration": 1.7044293880462646
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan pada bentuk sendi lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.66262698173523,
+        "llm_duration": 1.6965200901031494
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan gerak dan kaku pada lutut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.35915231704712,
+        "llm_duration": 1.6807506084442139
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri otot",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.03991079330444,
+        "llm_duration": 0.8543796539306641
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat buang air kecil atau buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.89429497718811,
+        "llm_duration": 1.6504638195037842
+      }
+    ],
+    [
+      {
+        "symptom": "tidak mampu menahan buang air kecil atau buang air besar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.544763803482056,
+        "llm_duration": 1.6936278343200684
+      }
+    ],
+    [
+      {
+        "symptom": "kaku di area leher",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 62.23839855194092,
+        "llm_duration": 0.8478314876556396
+      }
+    ],
+    [
+      {
+        "symptom": "kaku",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.0862352848053,
+        "llm_duration": 0.8402988910675049
+      }
+    ],
+    [
+      {
+        "symptom": "lemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.92653965950012,
+        "llm_duration": 1.6502230167388916
+      }
+    ],
+    [
+      {
+        "symptom": "kepala tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.85345196723938,
+        "llm_duration": 0.8629665374755859
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ringan sampai sedang di kepala dan leher",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.71642446517944,
+        "llm_duration": 0.8489205837249756
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala tegang",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.56535243988037,
+        "llm_duration": 0.8649537563323975
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.43031167984009,
+        "llm_duration": 0.8681640625
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di kepala",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.29848146438599,
+        "llm_duration": 0.8417909145355225
+      }
+    ],
+    [
+      {
+        "symptom": "berat",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.14027810096741,
+        "llm_duration": 0.8812458515167236
+      }
+    ],
+    [
+      {
+        "symptom": "sakit kepala primer",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.02153015136719,
+        "llm_duration": 0.8901996612548828
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri bahu",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.91173601150513,
+        "llm_duration": 1.7518548965454102
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.66359758377075,
+        "llm_duration": 0.8499908447265625
+      }
+    ],
+    [
+      {
+        "symptom": "kaku atau tegang pada area bahu",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.51360440254211,
+        "llm_duration": 1.6738803386688232
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.187490940094,
+        "llm_duration": 1.6348533630371094
+      }
+    ]
+  ],
+  "steps": 40,
+  "diseases": [
+    "Sakit Kepala",
+    "Sakit Kepala Tegang",
+    "Cervicogenic Headache"
+  ],
+  "duration": 88.09647750854492
+}

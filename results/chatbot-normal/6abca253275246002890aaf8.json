@@ -1,0 +1,641 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eSelamat siang, Dok, saya pria usia 30 tahun. Saya sedang mempertimbangkan menjadi pendonor sumsum tulang untuk keluarga yang membutuhkan. Saya ingin tahu apa saja efek samping donor sumsum tulang pada pendonor, baik yang muncul setelah tindakan maupun beberapa hari setelahnya. Apakah nyeri tulang, lemas, atau risiko infeksi bisa terjadi, dan biasanya pemulihannya berapa lama?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 7.192301511764526,
+        "llm_duration": 3.6379618644714355
+      }
+    ],
+    [
+      {
+        "symptom": "berkeringat di malam hari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.830267667770386,
+        "llm_duration": 2.609612226486206
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.439884185791016,
+        "llm_duration": 2.501633644104004
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.941527128219604,
+        "llm_duration": 2.5113234519958496
+      }
+    ],
+    [
+      {
+        "symptom": "tekanan darah menurun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.452855587005615,
+        "llm_duration": 2.473430871963501
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.926291465759277,
+        "llm_duration": 1.1990132331848145
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan pada tulang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.125309705734253,
+        "llm_duration": 2.5073139667510986
+      }
+    ],
+    [
+      {
+        "symptom": "keringat pada malam hari",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.632628679275513,
+        "llm_duration": 2.4034805297851562
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.55140829086304,
+        "llm_duration": 2.5564229488372803
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit pada pergelangan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.10783648490906,
+        "llm_duration": 2.5026681423187256
+      }
+    ],
+    [
+      {
+        "symptom": "pergelangan tangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.61051034927368,
+        "llm_duration": 2.4985666275024414
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.10908269882202,
+        "llm_duration": 1.2605671882629395
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pergelangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.36965537071228,
+        "llm_duration": 2.3959202766418457
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.76558232307434,
+        "llm_duration": 1.2433102130889893
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit dan tidak nyaman pada sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.00889825820923,
+        "llm_duration": 2.474327802658081
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tumpul, tajam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.48323702812195,
+        "llm_duration": 2.5739259719848633
+      }
+    ],
+    [
+      {
+        "symptom": "kaku",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.05716896057129,
+        "llm_duration": 2.4750380516052246
+      }
+    ],
+    [
+      {
+        "symptom": "atau",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.53221392631531,
+        "llm_duration": 1.2114474773406982
+      }
+    ],
+    [
+      {
+        "symptom": "panas di sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.743666887283325,
+        "llm_duration": 2.3928146362304688
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada bantalan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.13648796081543,
+        "llm_duration": 2.365194797515869
+      }
+    ],
+    [
+      {
+        "symptom": "hambatan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.501688957214355,
+        "llm_duration": 1.2281930446624756
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan kenyamanan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.72988820075989,
+        "llm_duration": 1.2145750522613525
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri hebat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.944469690322876,
+        "llm_duration": 2.4303643703460693
+      }
+    ],
+    [
+      {
+        "symptom": "kelainan bentuk atau ukuran sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.374844789505,
+        "llm_duration": 2.4956514835357666
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.87050223350525,
+        "llm_duration": 2.3976669311523438
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.26817846298218,
+        "llm_duration": 2.4273428916931152
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.69552707672119,
+        "llm_duration": 2.456594944000244
+      }
+    ],
+    [
+      {
+        "symptom": "berdenyut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.15212941169739,
+        "llm_duration": 2.546879529953003
+      }
+    ],
+    [
+      {
+        "symptom": "sensasi seperti tertusuk pada mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.69901537895203,
+        "llm_duration": 2.4182262420654297
+      }
+    ],
+    [
+      {
+        "symptom": "sakit mata ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 79.11724758148193,
+        "llm_duration": 2.340833902359009
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pada mata",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.45808911323547,
+        "llm_duration": 2.3629393577575684
+      }
+    ],
+    [
+      {
+        "symptom": "mata bengkak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.82103443145752,
+        "llm_duration": 2.38625431060791
+      }
+    ],
+    [
+      {
+        "symptom": "memerah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 86.20729517936707,
+        "llm_duration": 2.450366973876953
+      }
+    ],
+    [
+      {
+        "symptom": "sensitif terhadap cahaya",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.65766859054565,
+        "llm_duration": 2.4318346977233887
+      }
+    ],
+    [
+      {
+        "symptom": "penglihatan buram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 91.0895140171051,
+        "llm_duration": 2.3598830699920654
+      }
+    ],
+    [
+      {
+        "symptom": "darah dalam sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 99.99246406555176,
+        "llm_duration": 2.4045472145080566
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan yang",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 102.39701724052429,
+        "llm_duration": 2.418416976928711
+      }
+    ],
+    [
+      {
+        "symptom": "banyak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 104.81544399261475,
+        "llm_duration": 2.4626028537750244
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 107.27805376052856,
+        "llm_duration": 1.2300441265106201
+      }
+    ],
+    [
+      {
+        "symptom": "kerusakan pada tulang rawan sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 108.5081045627594,
+        "llm_duration": 2.3903257846832275
+      }
+    ],
+    [
+      {
+        "symptom": "lemah pada otot di sekitar sendi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 110.89843702316284,
+        "llm_duration": 2.429359197616577
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 113.32780337333679,
+        "llm_duration": 1.1902332305908203
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 114.51804304122925,
+        "llm_duration": 1.2272346019744873
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan pada sendi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 115.74528384208679,
+        "llm_duration": 1.1944475173950195
+      }
+    ],
+    [
+      {
+        "symptom": "berubah secara permanen",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 116.93973779678345,
+        "llm_duration": 2.4383914470672607
+      }
+    ],
+    [
+      {
+        "symptom": "kecelakaan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 119.37813568115234,
+        "llm_duration": 1.265230655670166
+      }
+    ],
+    [
+      {
+        "symptom": "kering pada tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 120.64337277412415,
+        "llm_duration": 2.364443063735962
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 123.00782299041748,
+        "llm_duration": 1.2267708778381348
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 124.23461818695068,
+        "llm_duration": 1.2140343189239502
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kering",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 125.44865942001343,
+        "llm_duration": 2.3718838691711426
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 127.82055044174194,
+        "llm_duration": 2.3637590408325195
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 130.18431639671326,
+        "llm_duration": 2.4087672233581543
+      }
+    ],
+    [
+      {
+        "symptom": "batuk ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 132.5930950641632,
+        "llm_duration": 2.3638200759887695
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 134.956928730011,
+        "llm_duration": 2.5506746768951416
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan kelenjar leher",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 137.50761103630066,
+        "llm_duration": 2.4766979217529297
+      }
+    ],
+    [
+      {
+        "symptom": "suara serak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 139.9843201637268,
+        "llm_duration": 2.406440496444702
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.39076685905457,
+        "llm_duration": 2.484565258026123
+      }
+    ]
+  ],
+  "steps": 58,
+  "diseases": [
+    "Nyeri Sendi",
+    "Hemarthrosis",
+    "Sakit Tenggorokan"
+  ],
+  "duration": 151.50696229934692
+}

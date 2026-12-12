@@ -1,0 +1,399 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya perempuan umur 35 tahun. Berat badan saya turun setelah operasi usus sekitar 1 bulan yang lalu. Nafsu makan sebenarnya mulai membaik, tapi porsi makan masih sedikit karena cepat kenyang dan kadang perut terasa begah. Apakah penurunan berat badan setelah operasi usus termasuk normal, atau perlu diperiksa lagi? Bagaimana cara memastikan asupan nutrisi tetap cukup dan adakah makanan khusus yang sebaiknya diberikan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.365080118179321,
+        "llm_duration": 0.9630749225616455
+      }
+    ],
+    [
+      {
+        "symptom": "rasa takut yang berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.328168392181396,
+        "llm_duration": 1.6333539485931396
+      }
+    ],
+    [
+      {
+        "symptom": "berat badan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.961531162261963,
+        "llm_duration": 0.8992569446563721
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.860884189605713,
+        "llm_duration": 0.836857795715332
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan pada anggota keluarga",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.697757482528687,
+        "llm_duration": 1.568540096282959
+      }
+    ],
+    [
+      {
+        "symptom": "makan dan suasana",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.266304969787598,
+        "llm_duration": 0.8736329078674316
+      }
+    ],
+    [
+      {
+        "symptom": "pengalaman buruk terhadap makanan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.139945030212402,
+        "llm_duration": 1.6117446422576904
+      }
+    ],
+    [
+      {
+        "symptom": "perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.75170135498047,
+        "llm_duration": 0.8140370845794678
+      }
+    ],
+    [
+      {
+        "symptom": "penuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.565749645233154,
+        "llm_duration": 1.5477361679077148
+      }
+    ],
+    [
+      {
+        "symptom": "kram",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 20.113495588302612,
+        "llm_duration": 1.6244690418243408
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman di perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.737973928451538,
+        "llm_duration": 0.8558552265167236
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri saat ditekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.593843698501587,
+        "llm_duration": 1.7142000198364258
+      }
+    ],
+    [
+      {
+        "symptom": "perut terlihat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 24.30805253982544,
+        "llm_duration": 1.640723466873169
+      }
+    ],
+    [
+      {
+        "symptom": "membesar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.948785543441772,
+        "llm_duration": 1.529627799987793
+      }
+    ],
+    [
+      {
+        "symptom": "perut terasa penuh",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.692394495010376,
+        "llm_duration": 1.5288877487182617
+      }
+    ],
+    [
+      {
+        "symptom": "rasa panas di perut bagian atas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.221290588378906,
+        "llm_duration": 1.6083688735961914
+      }
+    ],
+    [
+      {
+        "symptom": "perut kembung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 39.82967162132263,
+        "llm_duration": 1.5759987831115723
+      }
+    ],
+    [
+      {
+        "symptom": "sakit maag",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.40567874908447,
+        "llm_duration": 1.567584753036499
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.97327160835266,
+        "llm_duration": 1.6231999397277832
+      }
+    ],
+    [
+      {
+        "symptom": "perilaku makan yang tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.59648036956787,
+        "llm_duration": 1.6008741855621338
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan emosi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 46.19736647605896,
+        "llm_duration": 1.600806713104248
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan makan berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.79818272590637,
+        "llm_duration": 1.5803134441375732
+      }
+    ],
+    [
+      {
+        "symptom": "eating disorder",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 49.37851595878601,
+        "llm_duration": 1.5795903205871582
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.95811581611633,
+        "llm_duration": 1.5279667377471924
+      }
+    ],
+    [
+      {
+        "symptom": "rasa lapar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 52.48609137535095,
+        "llm_duration": 0.8315331935882568
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan untuk makan secara berlebihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.31763553619385,
+        "llm_duration": 1.5957543849945068
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di saluran pencernaan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.91340160369873,
+        "llm_duration": 1.6096904277801514
+      }
+    ],
+    [
+      {
+        "symptom": "iritasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.52310132980347,
+        "llm_duration": 1.572652816772461
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.3272294998169,
+        "llm_duration": 1.6067287921905518
+      }
+    ],
+    [
+      {
+        "symptom": "rasa ingin muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.93397188186646,
+        "llm_duration": 1.7745370864868164
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman di perut",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.70851945877075,
+        "llm_duration": 0.8376069068908691
+      }
+    ],
+    [
+      {
+        "symptom": "muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.54613637924194,
+        "llm_duration": 1.5951800346374512
+      }
+    ],
+    [
+      {
+        "symptom": "asam lambung",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.14133048057556,
+        "llm_duration": 1.6036708354949951
+      }
+    ],
+    [
+      {
+        "symptom": "isi perut naik",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.7450156211853,
+        "llm_duration": 0.832791805267334
+      }
+    ],
+    [
+      {
+        "symptom": "rasa",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.57782006263733,
+        "llm_duration": 0.8184635639190674
+      }
+    ]
+  ],
+  "steps": 36,
+  "diseases": [
+    "Sakit Maag",
+    "Perut Kembung",
+    "Mual"
+  ],
+  "duration": 85.63875579833984
+}

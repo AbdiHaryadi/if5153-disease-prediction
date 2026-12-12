@@ -1,0 +1,311 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003ePantangan saat menjalani pengobatan gonore apa saja ya, Dok? Saya pria usia 34 tahun, sedang minum antibiotik dari dokter karena keluar cairan dari kemaluan dan nyeri saat buang air kecil. Keluhan mulai berkurang, tapi saya masih bingung apakah boleh berhubungan intim, konsumsi minuman beralkohol, atau makan makanan tertentu selama pengobatan?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "keluarnya nanah dari penis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.605231046676636,
+        "llm_duration": 1.4809513092041016
+      }
+    ],
+    [
+      {
+        "symptom": "sakit saat buang air kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.086190700531006,
+        "llm_duration": 0.7685043811798096
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan yang terus-menerus",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.854703903198242,
+        "llm_duration": 1.4102716445922852
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan di luar masa menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 13.264981985092163,
+        "llm_duration": 1.4558830261230469
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan untuk lebih sering buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.720872163772583,
+        "llm_duration": 1.483266830444336
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan di kandung kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 26.277729988098145,
+        "llm_duration": 1.4929537773132324
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika buang air kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.770692586898804,
+        "llm_duration": 0.7748830318450928
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 28.545592069625854,
+        "llm_duration": 0.7910017967224121
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 29.33660340309143,
+        "llm_duration": 1.5343132019042969
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.870925664901733,
+        "llm_duration": 1.512237310409546
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan pada uretra",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 32.3831729888916,
+        "llm_duration": 1.4835054874420166
+      }
+    ],
+    [
+      {
+        "symptom": "panas,",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 43.95099186897278,
+        "llm_duration": 1.4919507503509521
+      }
+    ],
+    [
+      {
+        "symptom": "perih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.44295120239258,
+        "llm_duration": 1.5646564960479736
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 47.00763201713562,
+        "llm_duration": 1.5915236473083496
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.59917330741882,
+        "llm_duration": 1.5505378246307373
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada saluran kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.14971947669983,
+        "llm_duration": 1.500260591506958
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 51.64999008178711,
+        "llm_duration": 1.547278881072998
+      }
+    ],
+    [
+      {
+        "symptom": "rasa terbakar",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.197282552719116,
+        "llm_duration": 1.531019687652588
+      }
+    ],
+    [
+      {
+        "symptom": "peradangan pada uretra",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.728312969207764,
+        "llm_duration": 0.7759313583374023
+      }
+    ],
+    [
+      {
+        "symptom": "sulit buang air kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.50426650047302,
+        "llm_duration": 0.7604691982269287
+      }
+    ],
+    [
+      {
+        "symptom": "uretra menyempit",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.3121509552002,
+        "llm_duration": 1.5061969757080078
+      }
+    ],
+    [
+      {
+        "symptom": "penyempitan uretra",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.81835699081421,
+        "llm_duration": 1.5764844417572021
+      }
+    ],
+    [
+      {
+        "symptom": "luka",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 69.39485311508179,
+        "llm_duration": 1.5266904830932617
+      }
+    ],
+    [
+      {
+        "symptom": "dapat melemah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 80.98354363441467,
+        "llm_duration": 1.5366487503051758
+      }
+    ],
+    [
+      {
+        "symptom": "rusaknya saluran kemih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 82.52020692825317,
+        "llm_duration": 1.4897208213806152
+      }
+    ],
+    [
+      {
+        "symptom": "tidak dapat menunda buang air kecil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.00994157791138,
+        "llm_duration": 0.7608816623687744
+      }
+    ],
+    [
+      {
+        "symptom": "dorongan kuat untuk buang air kecil",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 84.77084016799927,
+        "llm_duration": 1.4919211864471436
+      }
+    ]
+  ],
+  "steps": 28,
+  "diseases": [
+    "Uretritis",
+    "Cystitis",
+    "Inkontinensia Urine"
+  ],
+  "duration": 96.31207513809204
+}

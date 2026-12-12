@@ -1,0 +1,289 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eBayi saya sering cegukan dalam kandungan, Dok, terutama saat usia kehamilan masuk 32 minggu. Rasanya seperti kedutan teratur di perut selama beberapa menit, lalu berhenti sendiri. Kadang dalam sehari bisa terasa beberapa kali. Apakah cegukan janin seperti ini normal, atau ada tanda yang perlu saya waspadai?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "berhentinya kehamilan secara spontan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 9.04945182800293,
+        "llm_duration": 1.0046439170837402
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 10.054104328155518,
+        "llm_duration": 1.677215576171875
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 11.731328010559082,
+        "llm_duration": 0.9883170127868652
+      }
+    ],
+    [
+      {
+        "symptom": "bercak darah dari vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 12.719653606414795,
+        "llm_duration": 1.844972848892212
+      }
+    ],
+    [
+      {
+        "symptom": "keguguran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 14.564635038375854,
+        "llm_duration": 0.855377197265625
+      }
+    ],
+    [
+      {
+        "symptom": "demam",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 15.420020818710327,
+        "llm_duration": 0.866889238357544
+      }
+    ],
+    [
+      {
+        "symptom": "menggigil",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 16.28692078590393,
+        "llm_duration": 0.8382315635681152
+      }
+    ],
+    [
+      {
+        "symptom": "keputihan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 17.125159740447998,
+        "llm_duration": 1.7261683940887451
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di perut bagian bawah",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 18.851334810256958,
+        "llm_duration": 0.8128218650817871
+      }
+    ],
+    [
+      {
+        "symptom": "perdarahan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 19.6641685962677,
+        "llm_duration": 1.5917890071868896
+      }
+    ],
+    [
+      {
+        "symptom": "anemia",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 21.25597047805786,
+        "llm_duration": 1.6433541774749756
+      }
+    ],
+    [
+      {
+        "symptom": "syok",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 22.89933180809021,
+        "llm_duration": 0.8195700645446777
+      }
+    ],
+    [
+      {
+        "symptom": "sedih",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 23.718910932540894,
+        "llm_duration": 1.6983423233032227
+      }
+    ],
+    [
+      {
+        "symptom": "marah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 25.41726326942444,
+        "llm_duration": 1.6798286437988281
+      }
+    ],
+    [
+      {
+        "symptom": "kurangnya gerakan janin",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 27.097100973129272,
+        "llm_duration": 1.7372667789459229
+      }
+    ],
+    [
+      {
+        "symptom": "lemas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.8145477771759,
+        "llm_duration": 1.7973754405975342
+      }
+    ],
+    [
+      {
+        "symptom": "tekanan darah menurun",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 38.61193346977234,
+        "llm_duration": 1.6077399253845215
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.21968603134155,
+        "llm_duration": 1.5252206325531006
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.74492120742798,
+        "llm_duration": 0.7780609130859375
+      }
+    ],
+    [
+      {
+        "symptom": "keluarnya darah dari vagina",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.522990703582764,
+        "llm_duration": 1.5897972583770752
+      }
+    ],
+    [
+      {
+        "symptom": "menstruasi tidak normal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 44.11280012130737,
+        "llm_duration": 1.6476633548736572
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri ketika menjelang atau saat menstruasi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.7604718208313,
+        "llm_duration": 1.577864646911621
+      }
+    ],
+    [
+      {
+        "symptom": "jadwal haid tidak teratur",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.22314143180847,
+        "llm_duration": 1.7339739799499512
+      }
+    ],
+    [
+      {
+        "symptom": "tidak",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.95713663101196,
+        "llm_duration": 1.6991381645202637
+      }
+    ],
+    [
+      {
+        "symptom": "haid",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 58.656283140182495,
+        "llm_duration": 0.8083417415618896
+      }
+    ]
+  ],
+  "steps": 26,
+  "diseases": [
+    "Keguguran",
+    "Menstruasi",
+    "Amenorrhea"
+  ],
+  "duration": 67.25686073303223
+}

@@ -1,0 +1,245 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eHalo, Dokter, saya pria umur 33 tahun, mau tanya soal buang air besar. BAB saya terasa tidak tuntas setiap hari, Dok. Setelah buang air besar, rasanya masih ada yang mengganjal dan ingin BAB lagi, tapi yang keluar sedikit atau tidak keluar sama sekali. Kondisi ini sudah berlangsung sekitar 2 minggu, kadang disertai perut kembung. Apakah ini termasuk sembelit, wasir, atau ada gangguan pencernaan lain?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sulit buang air besar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 30.406083822250366,
+        "llm_duration": 3.028954029083252
+      }
+    ],
+    [
+      {
+        "symptom": "sembelit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 33.43504571914673,
+        "llm_duration": 1.4441616535186768
+      }
+    ],
+    [
+      {
+        "symptom": "konstipasi",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 34.87921977043152,
+        "llm_duration": 1.7539153099060059
+      }
+    ],
+    [
+      {
+        "symptom": "darah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 36.63315510749817,
+        "llm_duration": 3.4143595695495605
+      }
+    ],
+    [
+      {
+        "symptom": "buang air besar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 40.0475218296051,
+        "llm_duration": 1.3454291820526123
+      }
+    ],
+    [
+      {
+        "symptom": "rasa sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 41.39296269416809,
+        "llm_duration": 1.3363237380981445
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri tekan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 42.72929525375366,
+        "llm_duration": 2.9538345336914062
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 45.6831374168396,
+        "llm_duration": 2.985783338546753
+      }
+    ],
+    [
+      {
+        "symptom": "benjolan di perut",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 48.66892886161804,
+        "llm_duration": 3.0744848251342773
+      }
+    ],
+    [
+      {
+        "symptom": "bab)",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 55.37082648277283,
+        "llm_duration": 1.2108583450317383
+      }
+    ],
+    [
+      {
+        "symptom": "frekuensi bab yang lebih sedikit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.581692934036255,
+        "llm_duration": 1.1835100650787354
+      }
+    ],
+    [
+      {
+        "symptom": "sulit mengeluarkan tinja",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 57.76521158218384,
+        "llm_duration": 1.3980154991149902
+      }
+    ],
+    [
+      {
+        "symptom": "frekuensi buang air besar",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.163235902786255,
+        "llm_duration": 1.5082433223724365
+      }
+    ],
+    [
+      {
+        "symptom": "sakit saat mengeluarkan tinja",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 60.67148780822754,
+        "llm_duration": 2.769780397415161
+      }
+    ],
+    [
+      {
+        "symptom": "keinginan untuk buang air besar (bab",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 63.44127941131592,
+        "llm_duration": 1.3286373615264893
+      }
+    ],
+    [
+      {
+        "symptom": "anus tidak bisa",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.76992750167847,
+        "llm_duration": 2.7346534729003906
+      }
+    ],
+    [
+      {
+        "symptom": "trauma saat melakukan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 67.50458860397339,
+        "llm_duration": 3.28141450881958
+      }
+    ],
+    [
+      {
+        "symptom": "stres",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.78601741790771,
+        "llm_duration": 1.362952709197998
+      }
+    ],
+    [
+      {
+        "symptom": "malas",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 72.14898109436035,
+        "llm_duration": 2.552292823791504
+      }
+    ],
+    [
+      {
+        "symptom": "terhadap sesuatu",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.70128417015076,
+        "llm_duration": 1.2408595085144043
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan psikologis",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 75.94215273857117,
+        "llm_duration": 3.1054651737213135
+      }
+    ]
+  ],
+  "steps": 22,
+  "diseases": [
+    "Konstipasi",
+    "Sembelit",
+    "Encopresis"
+  ],
+  "duration": 82.75504350662231
+}

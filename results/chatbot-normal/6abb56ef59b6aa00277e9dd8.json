@@ -1,0 +1,311 @@
+{
+  "complaint": "\"\\u003cp\\u003e\u00c2\u00a0\\u003c/p\\u003e\\n\\u003cp\\u003eDok, saya pria umur 33 tahun. Saya sedang flu sudah 4 hari, lalu muncul benjolan di bawah telinga sebelah kanan yang terasa nyeri. Benjolannya seperti membesar dibanding kemarin, terutama saat saya menoleh atau mengunyah. Saya jadi khawatir apakah ini cuma reaksi tubuh karena infeksi, atau bisa tanda gondongan atau infeksi telinga?\\u003c/p\\u003e\"",
+  "seed": 120,
+  "yes_prob_when_unanswerable": 0.5,
+  "symptom_history": [
+    [
+      {
+        "symptom": "sakit di telinga",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 50.85236096382141,
+        "llm_duration": 2.4066150188446045
+      }
+    ],
+    [
+      {
+        "symptom": "telinga berair",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 53.25898838043213,
+        "llm_duration": 1.6726446151733398
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan pendengaran",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 54.93163847923279,
+        "llm_duration": 1.5333173274993896
+      }
+    ],
+    [
+      {
+        "symptom": "demam dengan suhu 39 oc",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 56.4649612903595,
+        "llm_duration": 3.5134804248809814
+      }
+    ],
+    [
+      {
+        "symptom": "penumpukan cairan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 59.97844624519348,
+        "llm_duration": 1.4065778255462646
+      }
+    ],
+    [
+      {
+        "symptom": "pertumbuhan dan perkembangan bicara anak terhambat",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 61.38502860069275,
+        "llm_duration": 3.3886375427246094
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 64.77367115020752,
+        "llm_duration": 1.4005520343780518
+      }
+    ],
+    [
+      {
+        "symptom": "gatal",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 66.17422771453857,
+        "llm_duration": 2.6610381603240967
+      }
+    ],
+    [
+      {
+        "symptom": "tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 68.83527565002441,
+        "llm_duration": 1.4540693759918213
+      }
+    ],
+    [
+      {
+        "symptom": "kering pada tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 70.28934979438782,
+        "llm_duration": 1.4304077625274658
+      }
+    ],
+    [
+      {
+        "symptom": "sakit tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 71.71976327896118,
+        "llm_duration": 1.4071388244628906
+      }
+    ],
+    [
+      {
+        "symptom": "rasa tidak nyaman",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 73.12690830230713,
+        "llm_duration": 1.4637255668640137
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri kering",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 74.59063982963562,
+        "llm_duration": 1.4212160110473633
+      }
+    ],
+    [
+      {
+        "symptom": "gatal di tenggorokan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 76.01186561584473,
+        "llm_duration": 2.571972608566284
+      }
+    ],
+    [
+      {
+        "symptom": "napas berbau tidak sedap",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 78.58384442329407,
+        "llm_duration": 2.5758438110351562
+      }
+    ],
+    [
+      {
+        "symptom": "batuk ringan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 81.1596941947937,
+        "llm_duration": 2.5872609615325928
+      }
+    ],
+    [
+      {
+        "symptom": "kesulitan menelan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 83.74696087837219,
+        "llm_duration": 1.428626537322998
+      }
+    ],
+    [
+      {
+        "symptom": "pembengkakan kelenjar leher",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 85.17559361457825,
+        "llm_duration": 3.407559394836426
+      }
+    ],
+    [
+      {
+        "symptom": "suara serak",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 88.5831606388092,
+        "llm_duration": 1.3964600563049316
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri di tenggorokan",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 89.9796257019043,
+        "llm_duration": 1.4205961227416992
+      }
+    ],
+    [
+      {
+        "symptom": "mual",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 142.1312792301178,
+        "llm_duration": 2.599426031112671
+      }
+    ],
+    [
+      {
+        "symptom": "vertigo",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 144.73071146011353,
+        "llm_duration": 2.6398468017578125
+      }
+    ],
+    [
+      {
+        "symptom": "muntah-muntah",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 147.3705666065216,
+        "llm_duration": 2.7170937061309814
+      }
+    ],
+    [
+      {
+        "symptom": "gangguan penglihatan",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 150.08766651153564,
+        "llm_duration": 2.821303606033325
+      }
+    ],
+    [
+      {
+        "symptom": "sakit",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 204.48074173927307,
+        "llm_duration": 1.5394747257232666
+      }
+    ],
+    [
+      {
+        "symptom": "nyeri memburuk",
+        "answer": true,
+        "raw_answer": "YA",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 206.02022647857666,
+        "llm_duration": 1.6169767379760742
+      }
+    ],
+    [
+      {
+        "symptom": "sakit gigi",
+        "answer": false,
+        "raw_answer": "TIDAK",
+        "expected_answer": true,
+        "doubt": false,
+        "timestamp": 207.63720989227295,
+        "llm_duration": 2.8339340686798096
+      }
+    ]
+  ],
+  "steps": 28,
+  "diseases": [
+    "Sakit Tenggorokan",
+    "Infeksi Telinga",
+    "Sakit Gigi"
+  ],
+  "duration": 261.38766407966614
+}
